@@ -57,26 +57,6 @@
       "publicado_em": "2026-10-31T19:15:18+00:00",
       "motivo": "tanda"
     },
-    "AQUITEMTECH": {
-      "detectado_em": "2026-10-30T13:00:39+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "GANHOUPROMO": {
-      "detectado_em": "2026-10-30T13:00:39+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "GANHOUOFF": {
-      "detectado_em": "2026-10-30T13:00:39+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "ESPECIALMELI": {
-      "detectado_em": "2026-10-30T13:00:39+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "COMPRAS": {
       "detectado_em": "2026-10-30T18:00:10+00:00",
       "publicado_em": null,
@@ -521,11 +501,6 @@
       "detectado_em": "2026-11-06T15:00:28+00:00",
       "publicado_em": null,
       "motivo": "detectado hace 75h (> 24h)"
-    },
-    "CLIENTEVIP": {
-      "detectado_em": "2026-10-30T17:02:57+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 241h (> 24h)"
     },
     "COMPRAPREFERIDA": {
       "detectado_em": "2026-11-02T12:03:21+00:00",
@@ -1322,11 +1297,6 @@
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
     },
-    "QUEROOFF": {
-      "detectado_em": "2026-10-30T13:00:39+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 626h (> 24h)"
-    },
     "ECONOMIZE": {
       "detectado_em": "2026-11-04T19:02:24+00:00",
       "publicado_em": null,
@@ -1622,11 +1592,6 @@
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
     },
-    "ESQUENTA": {
-      "detectado_em": "2026-10-30T17:02:57+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 674h (> 24h)"
-    },
     "ESPECIAL": {
       "detectado_em": "2026-11-03T19:03:42+00:00",
       "publicado_em": null,
@@ -1706,7 +1671,27 @@
       "detectado_em": "2026-11-24T16:02:14+00:00",
       "publicado_em": null,
       "motivo": "detectado hace 99h (> 24h)"
+    },
+    "PROMONOML30": {
+      "detectado_em": "2026-11-29T13:01:10+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "SUPERPROMO15": {
+      "detectado_em": "2026-11-29T13:01:10+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "PROMOFLASH15": {
+      "detectado_em": "2026-11-29T13:01:10+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "VALEAPENANOMELI25": {
+      "detectado_em": "2026-11-29T13:01:10+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
     }
   },
-  "actualizado": "2026-11-29T08:12:15+00:00"
+  "actualizado": "2026-11-29T17:22:20+00:00"
 }
