@@ -57,16 +57,6 @@
       "publicado_em": "2026-10-31T19:15:18+00:00",
       "motivo": "tanda"
     },
-    "COMPRAS": {
-      "detectado_em": "2026-10-30T18:00:10+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "OFERTASAQUI": {
-      "detectado_em": "2026-10-30T18:00:10+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "OFFNOTECH": {
       "detectado_em": "2026-10-31T12:01:02+00:00",
       "publicado_em": null,
@@ -1691,7 +1681,12 @@
       "detectado_em": "2026-11-29T13:01:10+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
+    },
+    "GANHOUOFF": {
+      "detectado_em": "2026-11-06T15:00:28+00:00",
+      "publicado_em": null,
+      "motivo": "detectado hace 556h (> 24h)"
     }
   },
-  "actualizado": "2026-11-29T17:22:20+00:00"
+  "actualizado": "2026-11-29T19:02:46+00:00"
 }
