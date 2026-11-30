@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T14:30:06+00:00",
+  "actualizado": "2026-11-30T14:37:09+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,7 +9,7 @@
       "precio_ref": null,
       "categoria": "Cupons",
       "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "purina friskies racao umida carne ao molho para",
@@ -17,7 +17,7 @@
       "precio_ref": 31.9,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "oral b pasta de dente 3d white brilliant",
@@ -25,7 +25,7 @@
       "precio_ref": 10.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
@@ -33,7 +33,7 @@
       "precio_ref": 64.8,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "bebedouro para gatos 3l fonte gato inox comedouros",
@@ -41,7 +41,7 @@
       "precio_ref": 95.06,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "placa mae asus tuf gaming b550m plus am4",
@@ -49,7 +49,7 @@
       "precio_ref": 739.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "vitafor omegafor plus 240 capsulas pureza e qualidade",
@@ -57,7 +57,7 @@
       "precio_ref": 170.24,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "the legend of zelda tears of the kingdom",
@@ -65,63 +65,7 @@
       "precio_ref": 329.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
-      "nombre": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testa",
-      "precio_ref": 39.18,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 33.99,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
-      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
-      "precio_ref": 38.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "lava roupas em po omo todo ciclo tamanho",
-      "nombre": "Lava-Roupas em Pó Omo Todo Ciclo, Tamanho Família, 4kg",
-      "precio_ref": 43.84,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
-      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
-      "precio_ref": 44.17,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
-      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
-      "precio_ref": 9.59,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "colgate tripla acao menta original creme dental 6x90g",
-      "nombre": "Colgate Tripla Ação Menta Original Creme Dental, 6x90g",
-      "precio_ref": 22.06,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "churu petisco para gato sabor atum 4 tubos",
@@ -129,7 +73,55 @@
       "precio_ref": 17.35,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 33.99,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "lava roupas em po omo todo ciclo tamanho",
+      "nombre": "Lava-Roupas em Pó Omo Todo Ciclo, Tamanho Família, 4kg",
+      "precio_ref": 43.84,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
+      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+      "precio_ref": 9.59,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
+      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
+      "precio_ref": 38.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "colgate tripla acao menta original creme dental 6x90g",
+      "nombre": "Colgate Tripla Ação Menta Original Creme Dental, 6x90g",
+      "precio_ref": 22.06,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
+      "nombre": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testa",
+      "precio_ref": 39.18,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "downy verao tropical amaciante liquido concentrado 3l rende",
@@ -137,7 +129,7 @@
       "precio_ref": 37.88,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "colgate luminous white carvao ativado creme dental clareador",
@@ -145,7 +137,7 @@
       "precio_ref": 18.29,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
@@ -153,7 +145,7 @@
       "precio_ref": 15.39,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "kingston flash drive usb exodia s 64 gb",
@@ -161,23 +153,7 @@
       "precio_ref": 53.55,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "philips oneblade barbeador e aparador eletrico raspa apara",
-      "nombre": "Philips OneBlade Barbeador e Aparador Elétrico: Raspa, Apara e Contorna | Barbeia e apara sem irritar a pele | Uso a Seco ou",
-      "precio_ref": 120.6,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
-      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
-      "precio_ref": 85.79,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "colgate total whitening fresh mint creme dental clareador",
@@ -185,39 +161,7 @@
       "precio_ref": 58.9,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "fralda pampers pants ajuste total tamanho xxxg 108",
-      "nombre": "Fralda Pampers Pants Ajuste Total Tamanho XXXG,108 Unidades",
-      "precio_ref": 109.88,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
-      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
-      "precio_ref": 69.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "street fighter 6 year 1 2 fighters edition",
-      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
-      "precio_ref": 119.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "fralda pampers premium care tamanho p 40 unidades",
-      "nombre": "Fralda Pampers Premium Care Tamanho P 40 Unidades",
-      "precio_ref": 55.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "philips oneblade qp220 51 laminas de reposicao masculinas",
@@ -225,7 +169,47 @@
       "precio_ref": 89.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
+      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
+      "precio_ref": 69.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
+      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
+      "precio_ref": 85.79,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "fralda pampers pants ajuste total tamanho xxxg 108",
+      "nombre": "Fralda Pampers Pants Ajuste Total Tamanho XXXG,108 Unidades",
+      "precio_ref": 109.88,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
+      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
+      "precio_ref": 44.17,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "fralda pampers premium care tamanho p 40 unidades",
+      "nombre": "Fralda Pampers Premium Care Tamanho P 40 Unidades",
+      "precio_ref": 55.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "tablet lenovo idea tab octa core 8gb ramb",
@@ -233,31 +217,7 @@
       "precio_ref": 1899.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "controles nintendo switch joy con vermelho neon e",
-      "nombre": "Controles Nintendo Switch Joy-Con Vermelho Neon e Azul Neon",
-      "precio_ref": 365.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a37 5g 128gb 6gb ram",
-      "nombre": "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera 50MP (Preto)",
-      "precio_ref": 1737.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
-    },
-    {
-      "busqueda": "tcl tablet tab 10l gen 3 64gb rom",
-      "nombre": "TCL TABLET TAB 10L GEN 3-64GB ROM - 4GB RAM - WIFI - Octacore 2.2Ghz - 10.1\"",
-      "precio_ref": 789.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "super mario bros wonder nintendo switch",
@@ -265,7 +225,31 @@
       "precio_ref": 279.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a37 5g 128gb 6gb ram",
+      "nombre": "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera 50MP (Preto)",
+      "precio_ref": 1737.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "tcl tablet tab 10l gen 3 64gb rom",
+      "nombre": "TCL TABLET TAB 10L GEN 3-64GB ROM - 4GB RAM - WIFI - Octacore 2.2Ghz - 10.1\"",
+      "precio_ref": 789.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "street fighter 6 year 1 2 fighters edition",
+      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+      "precio_ref": 119.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "galaxy tab s10 lite 128gb tela 10 9",
@@ -273,7 +257,7 @@
       "precio_ref": 2200.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "tablet com caneta e teclado xixaomiro s8 android",
@@ -281,7 +265,7 @@
       "precio_ref": 766.99,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "lg ultragear monitor gamer 24 ips 144hz nativo",
@@ -289,7 +273,7 @@
       "precio_ref": 599.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "monitor gamer curvo samsung odyssey 34 ultra wqhd",
@@ -297,7 +281,7 @@
       "precio_ref": 199900.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "tablet lenovo idea tab 11 90hz octa core",
@@ -305,7 +289,7 @@
       "precio_ref": 1449.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "mouse sem fio logitech mx master 4 com",
@@ -313,7 +297,7 @@
       "precio_ref": 699.9,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "tablet vaio tl10 4gb ram 64gb 4g teclado",
@@ -321,7 +305,7 @@
       "precio_ref": 1019.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
@@ -329,15 +313,15 @@
       "precio_ref": 989.07,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
-      "busqueda": "pneu 175 65r14 goodyear kelly edge touring 2",
-      "nombre": "PNEU 175/65R14 GOODYEAR KELLY EDGE TOURING 2 86H",
-      "precio_ref": 309.9,
-      "categoria": "Automotivo",
+      "busqueda": "coleira antipulgas e carrapatos para caes acima de",
+      "nombre": "Coleira Antipulgas e Carrapatos para Cães acima de 8kg Seresto | Sem cheiro, uso exterior, até 8 meses de proteção contínua,",
+      "precio_ref": 127.48,
+      "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "processador amd ryzen 7 5700g box am4 8",
@@ -345,7 +329,7 @@
       "precio_ref": 1499.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "tablet infantil positivo vision tab 7 minions octa",
@@ -353,7 +337,7 @@
       "precio_ref": 469.41,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "monitor aoc 21 22b30hm23 fhd 120hz 1ms preto",
@@ -361,7 +345,7 @@
       "precio_ref": 359.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "apple iphone 15 128 gb azul",
@@ -369,7 +353,7 @@
       "precio_ref": 3799.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "fone de ouvido headset havit h2015 pro black",
@@ -377,7 +361,7 @@
       "precio_ref": 329.0,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "cartao nintendo switch 2 samsung microsd express 256",
@@ -385,15 +369,15 @@
       "precio_ref": 373.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
-      "busqueda": "dux human health whey protein concentrado 900g chocolate",
-      "nombre": "DUX HUMAN HEALTH Whey Protein Concentrado 900g Chocolate – 23g de Proteína e 5g de BCAAs por Porção",
-      "precio_ref": 192.68,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "controles nintendo switch joy con vermelho neon e",
+      "nombre": "Controles Nintendo Switch Joy-Con Vermelho Neon e Azul Neon",
+      "precio_ref": 365.9,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "monitor aoc 27 120hz 1ms gaming ips adaptive",
@@ -401,7 +385,7 @@
       "precio_ref": 81550.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "tablet positivo vision tab 7 processador octa core",
@@ -409,7 +393,7 @@
       "precio_ref": 429.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "samsung notebook galaxy book4 windows 11 home intel",
@@ -417,7 +401,7 @@
       "precio_ref": 4498.99,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "samsung smart tv 65 crystal uhd 4k u8000h",
@@ -425,7 +409,7 @@
       "precio_ref": 3199.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "samsung tablet galaxy tab s10 lite 5g 256gb",
@@ -433,15 +417,15 @@
       "precio_ref": 2799.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
-      "busqueda": "fralda pampers confort sec tamanho m 196 unidades",
-      "nombre": "Fralda Pampers Confort Sec Tamanho M 196 Unidades",
-      "precio_ref": 229.99,
+      "busqueda": "fralda pampers premium care pants tamanho xg facil",
+      "nombre": "Fralda Pampers Premium Care Pants Tamanho XG, Fácil de Vestir, 96 Unidades",
+      "precio_ref": 142.48,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "tablet huawei matepad se 11 4 128gb tela",
@@ -449,7 +433,7 @@
       "precio_ref": 890.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "tablet positivo vision tab 7 moana processador octa",
@@ -457,7 +441,7 @@
       "precio_ref": 494.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
@@ -465,7 +449,7 @@
       "precio_ref": 509.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "monitor gamer samsung 24 fhd 100 hz hdmi",
@@ -473,7 +457,7 @@
       "precio_ref": 529.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     },
     {
       "busqueda": "controle sem fio playstation dualsensetm branco",
@@ -481,7 +465,23 @@
       "precio_ref": 414.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-11-30T14:30:06+00:00"
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "philips oneblade barbeador e aparador eletrico raspa apara",
+      "nombre": "Philips OneBlade Barbeador e Aparador Elétrico: Raspa, Apara e Contorna | Barbeia e apara sem irritar a pele | Uso a Seco ou",
+      "precio_ref": 120.6,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
+    },
+    {
+      "busqueda": "tablet xiaomi redmi pad 2 8gb de ram",
+      "nombre": "Tablet Xiaomi Redmi Pad 2 8gb de ram 256gb de armazenamento 11 polegadas cor verde (min green)",
+      "precio_ref": 179800.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-11-30T14:37:09+00:00"
     }
   ]
 }
