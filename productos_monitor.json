@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T13:43:48+00:00",
+  "actualizado": "2026-12-01T13:51:12+00:00",
   "total": 30,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,15 +9,7 @@
       "precio_ref": 749.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
-      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
-      "precio_ref": 69.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
       "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
@@ -25,103 +17,15 @@
       "precio_ref": 120.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
-      "busqueda": "notebook lenovo ideapad slim 3 15 3 touch",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Touch Screen - Luna Grey - Intel Core i5-13420H, 8GB RAM, 512GB SSD, Windows 11",
-      "precio_ref": 4899.9,
+      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
+      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
+      "precio_ref": 69.99,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "notebook yoga slim 7i intel core ultra 5",
-      "nombre": "Notebook Yoga Slim 7i Intel Core Ultra 5, 16GB, 512GB SSD Intel Arc Graphics, 14\" OLED, W11, 1.39kg, 83GM0003BR",
-      "precio_ref": 1039002.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire go 15 ag15 71p 5939",
-      "nombre": "Notebook Acer Aspire Go 15 AG15-71P-5939 Intel core I5 13ª Geração 8GB RAM 256GB SSD Full HD TN Windows 11 Home",
-      "precio_ref": 3899.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "unionsine disco rigido externo portatil ultrafino de 500",
-      "nombre": "UnionSine Disco rígido externo portátil ultrafino de 500 GB, 2,5 polegadas, HDD-USB 3.0 para PC, Mac, laptop, PS4, Xbox one,",
-      "precio_ref": 349.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "samsung smart tv 65 crystal uhd 4k u8000h",
-      "nombre": "Samsung Smart TV 65\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
-      "precio_ref": 3399.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "notebook predator helios neo 16 ia 5070 ultra",
-      "nombre": "Notebook Predator Helios Neo 16 IA 5070 Ultra 7 16GB 512GB PHN16-73-76TF | Placa RTX 5070 de 8GB, CPU Intel Core Ultra 7, 16G",
-      "precio_ref": 1399900.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
-      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
-      "precio_ref": 221.11,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "notebook samsung galaxy book go windows 11 home",
-      "nombre": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon | Windows 11 Home, 4GB RAM, 128GB UFS, 1.38kg",
-      "precio_ref": 2160.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "processador amd ryzen 5 5600 3 5ghz turbo",
-      "nombre": "PROCESSADOR AMD RYZEN 5 5600 3.5GHz (TURBO 4.4GHz) 32MB CACHE AM4 100-100000927BOX, Cerâmica cinza",
-      "precio_ref": 970.48,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "kingston flash drive usb exodia s 64 gb",
-      "nombre": "Kingston Flash Drive USB Exodia S 64 GB | USB 3.2 Geração 1 com tampa giratória e capacidade de 512 GB para documentos, vídeo",
-      "precio_ref": 7000.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "amd processador de desktop ryzen 7 7800x3d 8",
-      "nombre": "AMD Processador de desktop Ryzen 7 7800X3D 8 núcleos, 16 threads",
-      "precio_ref": 1976.46,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "asus tuf gaming f16 intel core 5 rtx",
-      "nombre": "ASUS TUF Gaming F16 Intel Core 5, RTX 4050, 8 GB, 512 GB SSD, KeepOS/Linux,16.0'' FHD, Mecha Gray - FX607VU-RL054",
-      "precio_ref": 6463.83,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
       "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
@@ -129,47 +33,39 @@
       "precio_ref": 1998.89,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
-      "busqueda": "processador amd ryzen 7 5700g box am4 8",
-      "nombre": "Processador AMD Ryzen 7 5700G Box (AM4 / 8 Cores/16 Threads/4.6GHz /16MB Cache/Wraith Stealth/Vega 8) - 100-100000263BOX",
-      "precio_ref": 1588.22,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "gabinete gamer redragon wideload pro ca 604b pro",
-      "nombre": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
-      "precio_ref": 339.99,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "notebook dell inspiron i15 i1300 a60p 15 6",
-      "nombre": "Notebook Dell Inspiron I15-I1300-A60P 15.6\" Full HD 13ª Gen Intel Core i5 16GB 1TB SSD Win 11 Preto Carbono",
-      "precio_ref": 5318.17,
+      "busqueda": "notebook lenovo ideapad slim 3 15 3 touch",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Touch Screen - Luna Grey - Intel Core i5-13420H, 8GB RAM, 512GB SSD, Windows 11",
+      "precio_ref": 4899.9,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
-      "busqueda": "notebook lenovo ideapad slim 3 ryzen 7 8840hs",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300",
-      "precio_ref": 3699.0,
+      "busqueda": "notebook yoga slim 7i intel core ultra 5",
+      "nombre": "Notebook Yoga Slim 7i Intel Core Ultra 5, 16GB, 512GB SSD Intel Arc Graphics, 14\" OLED, W11, 1.39kg, 83GM0003BR",
+      "precio_ref": 1039002.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
-      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Preto",
-      "precio_ref": 5332.0,
+      "busqueda": "notebook acer aspire go 15 ag15 71p 5939",
+      "nombre": "Notebook Acer Aspire Go 15 AG15-71P-5939 Intel core I5 13ª Geração 8GB RAM 256GB SSD Full HD TN Windows 11 Home",
+      "precio_ref": 3899.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "notebook predator helios neo 16 ia 5070 ultra",
+      "nombre": "Notebook Predator Helios Neo 16 IA 5070 Ultra 7 16GB 512GB PHN16-73-76TF | Placa RTX 5070 de 8GB, CPU Intel Core Ultra 7, 16G",
+      "precio_ref": 1399900.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
       "busqueda": "celular samsung galaxy a17 5g 128gb 4gb 50mp",
@@ -177,7 +73,63 @@
       "precio_ref": 1299.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "notebook samsung galaxy book go windows 11 home",
+      "nombre": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon | Windows 11 Home, 4GB RAM, 128GB UFS, 1.38kg",
+      "precio_ref": 2160.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
+      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
+      "precio_ref": 221.11,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "kingston flash drive usb exodia s 64 gb",
+      "nombre": "Kingston Flash Drive USB Exodia S 64 GB | USB 3.2 Geração 1 com tampa giratória e capacidade de 512 GB para documentos, vídeo",
+      "precio_ref": 7000.0,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "processador amd ryzen 7 5700g box am4 8",
+      "nombre": "Processador AMD Ryzen 7 5700G Box (AM4 / 8 Cores/16 Threads/4.6GHz /16MB Cache/Wraith Stealth/Vega 8) - 100-100000263BOX",
+      "precio_ref": 1588.22,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "amd processador de desktop ryzen 7 7800x3d 8",
+      "nombre": "AMD Processador de desktop Ryzen 7 7800X3D 8 núcleos, 16 threads",
+      "precio_ref": 1976.46,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "processador amd ryzen 5 5600 3 5ghz turbo",
+      "nombre": "PROCESSADOR AMD RYZEN 5 5600 3.5GHz (TURBO 4.4GHz) 32MB CACHE AM4 100-100000927BOX, Cerâmica cinza",
+      "precio_ref": 970.48,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "asus tuf gaming f16 intel core 5 rtx",
+      "nombre": "ASUS TUF Gaming F16 Intel Core 5, RTX 4050, 8 GB, 512 GB SSD, KeepOS/Linux,16.0'' FHD, Mecha Gray - FX607VU-RL054",
+      "precio_ref": 6463.83,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
       "busqueda": "apple iphone 15 128 gb azul",
@@ -185,31 +137,39 @@
       "precio_ref": 3799.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
-      "busqueda": "notebook acer aspire go 15 core 5 8gb",
-      "nombre": "Notebook Acer Aspire Go 15 Core 5 8GB SSD 512GB 15.3\" Win 11 AG15-51P-52BH | Processador Intel Core 5 120U, memória de 8GB DD",
-      "precio_ref": 3980.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "gabinete gamer redragon wideload pro ca 604b pro",
+      "nombre": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
+      "precio_ref": 339.99,
+      "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
-      "busqueda": "notebook acer nitro v 15 rtx 4050 i5",
-      "nombre": "Notebook Acer Nitro V 15 RTX 4050 i5 16GB 512GB SSD Win 11 ANV15-52-51E4",
-      "precio_ref": 6399.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "unionsine disco rigido externo portatil ultrafino de 500",
+      "nombre": "UnionSine Disco rígido externo portátil ultrafino de 500 GB, 2,5 polegadas, HDD-USB 3.0 para PC, Mac, laptop, PS4, Xbox one,",
+      "precio_ref": 349.0,
+      "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
-      "busqueda": "notebook asus vivobook 15 intel core i5 16",
-      "nombre": "Notebook ASUS Vivobook 15, Intel Core i5, 16 GB, 512 GB SSD W11 Home, 15.6'' FHD, Quiet Blue -X1504VA-NJ1745W",
-      "precio_ref": 4999.0,
+      "busqueda": "notebook dell inspiron i15 i1300 a60p 15 6",
+      "nombre": "Notebook Dell Inspiron I15-I1300-A60P 15.6\" Full HD 13ª Gen Intel Core i5 16GB 1TB SSD Win 11 Preto Carbono",
+      "precio_ref": 5318.17,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "notebook lenovo ideapad slim 3 ryzen 7 8840hs",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300",
+      "precio_ref": 3699.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
       "busqueda": "smart tv lg 55 4k uhd nano ai",
@@ -217,7 +177,47 @@
       "precio_ref": 2299.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
+      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Preto",
+      "precio_ref": 5332.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "samsung smart tv 65 crystal uhd 4k u8000h",
+      "nombre": "Samsung Smart TV 65\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "precio_ref": 3399.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "notebook acer aspire go 15 core 5 8gb",
+      "nombre": "Notebook Acer Aspire Go 15 Core 5 8GB SSD 512GB 15.3\" Win 11 AG15-51P-52BH | Processador Intel Core 5 120U, memória de 8GB DD",
+      "precio_ref": 3980.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "notebook acer nitro v 15 rtx 4050 i5",
+      "nombre": "Notebook Acer Nitro V 15 RTX 4050 i5 16GB 512GB SSD Win 11 ANV15-52-51E4",
+      "precio_ref": 6399.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "notebook asus vivobook 15 intel core i5 16",
+      "nombre": "Notebook ASUS Vivobook 15, Intel Core i5, 16 GB, 512 GB SSD W11 Home, 15.6'' FHD, Quiet Blue -X1504VA-NJ1745W",
+      "precio_ref": 4999.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
       "busqueda": "celular samsung galaxy a37 5g 128gb 6gb ram",
@@ -225,15 +225,7 @@
       "precio_ref": 1700.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire go 15 ag15 51p 39mu",
-      "nombre": "Notebook Acer Aspire Go 15 AG15-51P-39MU Intel i3 13ª 256GB SSD | Tela 15,3\" IPS WUXGA, Windows 11 Home, Wi-Fi 6 e Bluetooth",
-      "precio_ref": 2899.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     },
     {
       "busqueda": "acer notebook gamer nitro v16 core 7 240h",
@@ -241,7 +233,15 @@
       "precio_ref": 10999.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T13:43:48+00:00"
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
+    },
+    {
+      "busqueda": "notebook acer aspire go 15 ag15 51p 39mu",
+      "nombre": "Notebook Acer Aspire Go 15 AG15-51P-39MU Intel i3 13ª 256GB SSD | Tela 15,3\" IPS WUXGA, Windows 11 Home, Wi-Fi 6 e Bluetooth",
+      "precio_ref": 2899.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T13:51:12+00:00"
     }
   ]
 }
