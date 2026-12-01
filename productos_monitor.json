@@ -1,335 +1,159 @@
 {
-  "actualizado": "2026-12-01T15:23:17+00:00",
-  "total": 60,
+  "actualizado": "2026-12-01T15:28:27+00:00",
+  "total": 50,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "projetor 8k profesional 80000 lumens projetor portatil hy300pro",
-      "nombre": "Projetor 8k Profesional 80000 Lúmens Projetor portatil Hy300Pro+ 1080p Full Hd Android 13 Smart Tv 270° Rotação Bluetooth 5.4 WiFi 6/5G/2.4G Hdmi para Celular Cinema/Casa/Theater Dispositivos",
-      "precio_ref": 249.99,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "placa mae asus tuf gaming b550m plus am4",
-      "nombre": "Placa-Mãe ASUS TUF Gaming B550M-PLUS AM4 mATX — Suporte Ryzen, PCIe 4.0, M.2 NVMe, DDR4, HDMI/DP, LAN Gigabit, Durabilidade M",
-      "precio_ref": 749.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "personal vip papel higienico folha dupla 12 unidades",
+      "nombre": "Personal VIP - Papel Higiênico, Folha Dupla, 12 unidades (Embalagem pode variar)",
+      "precio_ref": 21.75,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "controle sem fio bluetooth para p4 joystick gamepad",
-      "nombre": "Controle Sem Fio Bluetooth Para P4 Joystick Gamepad Manete Gamer Compatível PC Notebook Smart TV Android Celular Touchpad Vibração Bateria Recarregável Entrada P2 Preto Gatão",
-      "precio_ref": 49.41,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
-      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
-      "precio_ref": 69.99,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "oral b pasta de dente 3d white brilliant",
+      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
+      "precio_ref": 16.99,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "hub usb c tantsa 8 em 1 para",
-      "nombre": "Hub USB-C Tantsa 8 em 1 para Notebook e MacBook com HDMI 4K, RJ45 e USB 3.0",
-      "precio_ref": 36.85,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook acer nitro v 15 rtx 4050 i5",
-      "nombre": "Notebook Acer Nitro V 15 RTX 4050 i5 16GB 512GB SSD Win 11 ANV15-52-51E4",
-      "precio_ref": 6399.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "colgate tripla acao menta original creme dental 6x90g",
+      "nombre": "Colgate Tripla Ação Menta Original Creme Dental, 6x90g",
+      "precio_ref": 35.34,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "mochila de viagem expansivel masculina feminina preto liso",
-      "nombre": "Mochila De Viagem Expansivel Masculina Feminina Preto Liso",
-      "precio_ref": 89.23,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook dell inspiron i15 i1300 a60p 15 6",
-      "nombre": "Notebook Dell Inspiron I15-I1300-A60P 15.6\" Full HD 13ª Gen Intel Core i5 16GB 1TB SSD Win 11 Preto Carbono",
-      "precio_ref": 5318.17,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "papel toalha scala plus multipicote 2 rolos 100",
+      "nombre": "Papel Toalha Scala Plus Multipicote, 2 Rolos | 100 Toalhas Cada Rolo, Reciclável",
+      "precio_ref": 7.09,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "monitor gamer novantes de 20 com 75hz 5ms",
-      "nombre": "Monitor Gamer Novantes De 20\" Com 75hz, 5ms E Alto-falantes Integrados Preto",
-      "precio_ref": 274.55,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "unionsine disco rigido externo portatil ultrafino de 500",
-      "nombre": "UnionSine Disco rígido externo portátil ultrafino de 500 GB, 2,5 polegadas, HDD-USB 3.0 para PC, Mac, laptop, PS4, Xbox one,",
-      "precio_ref": 349.0,
-      "categoria": "Notebooks & PCs",
+      "busqueda": "growth supplements creatina 500g pouch treino musculacao dieta",
+      "nombre": "Growth Supplements - Creatina 500g Pouch Treino Musculação Dieta Alta Performance - Growth Supplements",
+      "precio_ref": 69.9,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "monitor gamer philips evnia 27 200hz 0 3ms",
-      "nombre": "Monitor Gamer Philips Evnia 27'' 200hz 0,3ms Ips Full Hd Preto",
-      "precio_ref": 680.4,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "samsung smart tv 65 crystal uhd 4k u8000h",
-      "nombre": "Samsung Smart TV 65\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
-      "precio_ref": 3399.0,
-      "categoria": "Games & Gift Cards",
+      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
+      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
+      "precio_ref": 19.9,
+      "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "controle gamepad gamesir x5 lite usb c android",
-      "nombre": "Controle Gamepad GameSir X5 Lite USB-C Android iPhone 15/16 Mobile Hall Effect Turbo Leve Preto",
-      "precio_ref": 134.55,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook lenovo ideapad slim 3 ryzen 7 8840hs",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300",
-      "precio_ref": 3699.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 33.99,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "projetor portatil 4k hd android 11 0 smart",
-      "nombre": "Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth Branco 127/220v",
-      "precio_ref": 165.51,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "smart tv lg 55 4k uhd nano ai",
-      "nombre": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
-      "precio_ref": 2299.0,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
+      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Dentes mais brancos com carvão",
+      "precio_ref": 16.49,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "galaxy tab a11 64gb 4gb ram tela de",
-      "nombre": "Galaxy Tab A11, 64gb, 4gb Ram, Tela De 8.7 , Bateria 5.100ma Cinza",
-      "precio_ref": 941.49,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
-      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
-      "precio_ref": 221.11,
-      "categoria": "Games & Gift Cards",
+      "busqueda": "downy verao tropical amaciante liquido concentrado 3l rende",
+      "nombre": "Downy Verão Tropical Amaciante Líquido Concentrado 3L (Rende 12L)",
+      "precio_ref": 64.4,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "monitor gamer phillips 24 evnia ips 144hz 0",
-      "nombre": "Monitor Gamer Phillips 24 Evnia Ips 144hz 0.5ms Wide Fullhd Preto 127/220v",
-      "precio_ref": 557.1,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook asus vivobook 15 intel core i5 16",
-      "nombre": "Notebook ASUS Vivobook 15, Intel Core i5, 16 GB, 512 GB SSD W11 Home, 15.6'' FHD, Quiet Blue -X1504VA-NJ1745W",
-      "precio_ref": 4999.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
+      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
+      "precio_ref": 15.39,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "monitor gamer portatil 15 6 1080p fhd ips",
-      "nombre": "Monitor Gamer Portátil 15.6 1080p Fhd Ips Com Hdmi Usb Preto 127/220v",
-      "precio_ref": 360.97,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire go 15 core 5 8gb",
-      "nombre": "Notebook Acer Aspire Go 15 Core 5 8GB SSD 512GB 15.3\" Win 11 AG15-51P-52BH | Processador Intel Core 5 120U, memória de 8GB DD",
-      "precio_ref": 3980.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3x90g",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3x90g | Alívio imediato da sensibilidade",
+      "precio_ref": 25.4,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "ssd 1tb m 2 nvme pcie 4 0",
-      "nombre": "SSD 1TB M.2 NVMe PCIe 4.0 Western Digital Sn3000 Velocidade de Leitura e Gravação 5000/4200 MB/s WDS100T4G0E-00CPS0",
-      "precio_ref": 1096.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook yoga slim 7i intel core ultra 5",
-      "nombre": "Notebook Yoga Slim 7i Intel Core Ultra 5, 16GB, 512GB SSD Intel Arc Graphics, 14\" OLED, W11, 1.39kg, 83GM0003BR",
-      "precio_ref": 1039002.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
+      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+      "precio_ref": 9.59,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "cadeira de escritorio gamer alpha racer ergonomica couro",
-      "nombre": "Cadeira de Escritório Gamer Alpha Racer Ergonômica Couro Sintético Reclinável Altura Ajustável com Apoio para Pés Preta Vincere Brasil",
-      "precio_ref": 481.73,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "acer notebook gamer nitro v16 core 7 240h",
-      "nombre": "Acer Notebook Gamer Nitro V16 Core 7 240H RTX 5060 16GB SSD 512GB | Tela 16 pol WUXGA IPS 165Hz, GPU 8GB GDDR7, Wi-Fi 6, Thun",
-      "precio_ref": 10999.0,
-      "categoria": "Monitores & Displays",
+      "busqueda": "colgate total antitartaro creme dental com fluor 3x90g",
+      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3x90g",
+      "precio_ref": 22.32,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "projetor portatil full hd 4k t15 pro 10000lm",
-      "nombre": "Projetor Portátil Full Hd 4k T15 Pro 10000lm Cores Fortes Hd Preto 127/220v",
-      "precio_ref": 291.44,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "amd processador de desktop ryzen 7 7800x3d 8",
-      "nombre": "AMD Processador de desktop Ryzen 7 7800X3D 8 núcleos, 16 threads",
-      "precio_ref": 1976.46,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
+      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
+      "precio_ref": 20.99,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "projetor vlx hy320 mini 4k wi fi preto",
-      "nombre": "Projetor Vlx Hy320 Mini 4k Wi-fi Preto Bluetooth Android Preto 127/220v",
-      "precio_ref": 198.75,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook lenovo ideapad slim 3 15 3 touch",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Touch Screen - Luna Grey - Intel Core i5-13420H, 8GB RAM, 512GB SSD, Windows 11",
-      "precio_ref": 4899.9,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "ype amaciante tradicional ultra aconchego 5l embalagem pode",
+      "nombre": "Ypê Amaciante Tradicional Ultra Aconchego 5L (Embalagem pode variar)",
+      "precio_ref": 34.99,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "tablet positivo vision tab 7 processador octa core",
-      "nombre": "Tablet Positivo Vision TAB 7 - Processador Octa-Core 3GB RAM 64GB Armazenamento Tela 7” IPS Bateria 3100mAh, Android 14 Go, Wi-fi - Preto",
-      "precio_ref": 436.05,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook predator helios neo 16 ia 5070 ultra",
-      "nombre": "Notebook Predator Helios Neo 16 IA 5070 Ultra 7 16GB 512GB PHN16-73-76TF | Placa RTX 5070 de 8GB, CPU Intel Core Ultra 7, 16G",
-      "precio_ref": 1399900.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "papel higienico neve supreme folha tripla leve 24",
+      "nombre": "Papel Higiênico Neve Supreme Folha Tripla Leve 24 Pague 21 20 Metros",
+      "precio_ref": 55.97,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "cadeira gamer e escritorio x ray fit com",
-      "nombre": "Cadeira gamer e escritório x-ray fit com led rgb ergonômica cor preta material do estofamento couro sintético",
-      "precio_ref": 584.11,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
-      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Preto",
-      "precio_ref": 5332.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "omo sabao liquido puro cuidado 5l tampa pode",
+      "nombre": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
+      "precio_ref": 78.99,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "notebook positivo vision c14 lumina bar celeron 8gb",
-      "nombre": "Notebook Positivo Vision C14 Lumina BAR Celeron 8GB RAM 128GB eMMC Windows 11 Tela 14\" Polegadas HD Antirreflexo Tecla Link – Cinza",
-      "precio_ref": 1799.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook samsung galaxy book go windows 11 home",
-      "nombre": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon | Windows 11 Home, 4GB RAM, 128GB UFS, 1.38kg",
-      "precio_ref": 2160.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "combo teclado e mouse sem fio logitech mk235",
+      "nombre": "Combo Teclado e Mouse sem fio Logitech MK235 com Conexão USB, Pilhas Inclusas e Layout ABNT2",
+      "precio_ref": 99.9,
+      "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "roteador empresarial ax wifi 6 rw 6302 intelbras",
-      "nombre": "Roteador Empresarial Ax Wifi-6 Rw 6302 Intelbras",
-      "precio_ref": 757.99,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "processador amd ryzen 5 5600 3 5ghz turbo",
-      "nombre": "PROCESSADOR AMD RYZEN 5 5600 3.5GHz (TURBO 4.4GHz) 32MB CACHE AM4 100-100000927BOX, Cerâmica cinza",
-      "precio_ref": 970.48,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "kit lavagem completa shampoo cera tok final intense",
+      "nombre": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Acessórios",
+      "precio_ref": 122.92,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "tablet samsung galaxy tab a11 64gb prata e",
-      "nombre": "Tablet Samsung Galaxy Tab A11 64gb Prata + E-books Digitais Prata",
-      "precio_ref": 1141.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire go 15 ag15 71p 5939",
-      "nombre": "Notebook Acer Aspire Go 15 AG15-71P-5939 Intel core I5 13ª Geração 8GB RAM 256GB SSD Full HD TN Windows 11 Home",
-      "precio_ref": 3899.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire go 15 ag15 51p 34kt",
-      "nombre": "Notebook Acer Aspire Go 15 AG15-51P-34KT | Intel Core i3-1215U 12ª Geração • 8GB DDR5 • 256GB SSD NVMe • Tela 15,3” • Windows 11",
-      "precio_ref": 3099.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
       "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
@@ -337,15 +161,183 @@
       "precio_ref": 120.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "positivo vision tab 10 com capa teclado 4gb",
-      "nombre": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB Armazenamento, Octa-Core, 5+ 13MP, Bateria 6000mAh, Tela 10.1“ HD, Wifi AC e 4G, Full Lamination - Preto",
-      "precio_ref": 1039.0,
+      "busqueda": "mouse sem fio logitech m240 com conexao bluetooth",
+      "nombre": "Mouse Sem Fio Logitech M240 com Conexão Bluetooth, Clique Silencioso, Design Ambidestro Compacto, Bateria de 18 Meses, Compat",
+      "precio_ref": 89.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
+      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
+      "precio_ref": 85.79,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "tablet tcl a1 plus 128gb 16gb de ram",
+      "nombre": "TABLET TCL A1 PLUS - 128GB; 16GB de RAM*(6GB RAM+10GB Ramboost); Tela 12,2” | Processador SnapDragon OctaCore,16GB RAM Tela d",
+      "precio_ref": 1399.0,
       "categoria": "Hardware & Componentes",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "apple 2025 ipad wi fi 128 gb prateado",
+      "nombre": "Apple 2025 iPad (Wi-Fi, 128 GB) - Prateado (A16) | Wi-Fi",
+      "precio_ref": 5199.79,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "smart tv lg 55 4k uhd nano ai",
+      "nombre": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+      "precio_ref": 2298.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "notebook lenovo ideapad slim 3 15 3 touch",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Touch Screen - Luna Grey - Intel Core i5-13420H, 8GB RAM, 512GB SSD, Windows 11",
+      "precio_ref": 4899.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "tablet positivo vision tab 7 processador octa core",
+      "nombre": "Tablet Positivo Vision TAB 7 - Processador Octa-Core 3GB RAM 64GB Armazenamento, Tela 7” IPS, Bateria 3100mAh, Android 14 Go,",
+      "precio_ref": 459.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "tablet huawei matepad se 11 4 128gb tela",
+      "nombre": "Tablet, HUAWEI MatePad SE 11, 4+128GB, Tela HUAWEI FullView de 11\" para Conforto Visual，Superbateria de 7700 mAh 22,5W，Câmera",
+      "precio_ref": 974.69,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
+      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
+      "precio_ref": 221.11,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "tablet xiaomi redmi pad 2 8gb de ram",
+      "nombre": "Tablet Xiaomi Redmi Pad 2 8gb de ram 256gb de armazenamento 11 polegadas cor verde (min green)",
+      "precio_ref": 1798.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "tablet lenovo idea tab 11 90hz octa core",
+      "nombre": "Tablet Lenovo Idea Tab 11\" 90Hz - Octa-Core, 4GB RAM, 128GB, Wi-Fi 5, Android 15, Caneta e Capa",
+      "precio_ref": 1449.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
+      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
+      "precio_ref": 1120.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a37 5g 128gb 6gb ram",
+      "nombre": "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera 50MP (Preto)",
+      "precio_ref": 1776.67,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "samsung tablet galaxy tab s10 fe wifi 128gb",
+      "nombre": "Samsung Tablet Galaxy Tab S10 FE+ WiFi 128GB, 8GB, Tela 13.1\" 90Hz, S Pen e Capa Inclusas (Cinza, 128 GB)",
+      "precio_ref": 3249.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "samsung tablet galaxy tab s11 wifi 256gb 12gb",
+      "nombre": "Samsung Tablet Galaxy Tab S11 Wifi, 256GB, 12GB RAM, Tela 11\", Galaxy AI, S Pen e Capa Teclado Inclusas",
+      "precio_ref": 5499.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "dux human health whey protein concentrado 900g chocolate",
+      "nombre": "DUX HUMAN HEALTH Whey Protein Concentrado 900g Chocolate – 23g de Proteína e 5g de BCAAs por Porção",
+      "precio_ref": 192.68,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
+      "nombre": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0.5ms IPS HDR10 Base Ajustável Q27G4F",
+      "precio_ref": 1294.1,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a17 5g 128gb 4gb 50mp",
+      "nombre": "Celular Samsung Galaxy A17 5G, 128GB, 4GB, 50MP Tela 6.7\" - Azul",
+      "precio_ref": 999.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "tablet vaio tl10 4gb ram 64gb 4g teclado",
+      "nombre": "Tablet VAIO TL10 4GB RAM 64GB, 4G, Teclado Magnético, Tela 10.4” 2K PRETO",
+      "precio_ref": 1329.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "tablet positivo vision tab 7 moana processador octa",
+      "nombre": "Tablet Positivo Vision TAB 7 Moana - Processador Octa-Core 3GB RAM 64GB Armazenamento, Tela 7” IPS, Bateria 3100mAh, Android",
+      "precio_ref": 568.85,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "headset gamer sem fio redragon zeus pro preto",
+      "nombre": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
+      "precio_ref": 299.0,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "samsung smart tv 65 crystal uhd 4k u8000h",
+      "nombre": "Samsung Smart TV 65\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "precio_ref": 3399.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
       "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
@@ -353,111 +345,55 @@
       "precio_ref": 1998.89,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "projetor smart portatil full hd 4k android 13",
-      "nombre": "Projetor Smart Portátil Full Hd 4k Android 13 Wi-fi Bluetooth Tv Mini Projetor Hy300 Home Theater Cinema Em Casa Imagem Nítida Som Potente Compatível Com Diversos Dispositivos Branco Luztudo",
-      "precio_ref": 157.57,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
+      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
+      "precio_ref": 6919.0,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy a37 5g 128gb 6gb ram",
-      "nombre": "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera 50MP (Preto)",
-      "precio_ref": 1700.0,
+      "busqueda": "tcl tablet tab 10l gen 3 64gb rom",
+      "nombre": "TCL TABLET TAB 10L GEN 3-64GB ROM - 4GB RAM - WIFI - Octacore 2.2Ghz - 10.1\"",
+      "precio_ref": 909.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "hd ssd patriot burst pbu240gs25ssdr pe000542 240gb preto",
-      "nombre": "Hd Ssd Patriot Burst Pbu240gs25ssdr Pe000542 240gb Preto Cinza",
-      "precio_ref": 232.57,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "kingston flash drive usb exodia s 64 gb",
-      "nombre": "Kingston Flash Drive USB Exodia S 64 GB | USB 3.2 Geração 1 com tampa giratória e capacidade de 512 GB para documentos, vídeo",
-      "precio_ref": 7000.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "fone de ouvido on ear jbl tune 530bt",
-      "nombre": "Fone de Ouvido On-Ear - JBL Tune 530BT - JBL Pure Bass, Drivers de 33 mm, Bluetooth 6.0, Multiponto, 2 Microfones Beamforming, Carga Rápida, até 76h de Bateria e App JBL Headphones - Preto",
-      "precio_ref": 199.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "gabinete gamer redragon wideload pro ca 604b pro",
-      "nombre": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
-      "precio_ref": 339.99,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire 5 a515 45 r2a3 amd",
-      "nombre": "Notebook Acer Aspire 5 A515-45-R2A3 AMD Ryzen 5 5500U Windows 11 Home 8GB 512GB SSD 15,6' Full HD",
-      "precio_ref": 4149.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "asus tuf gaming f16 intel core 5 rtx",
-      "nombre": "ASUS TUF Gaming F16 Intel Core 5, RTX 4050, 8 GB, 512 GB SSD, KeepOS/Linux,16.0'' FHD, Mecha Gray - FX607VU-RL054",
-      "precio_ref": 6463.83,
+      "busqueda": "samsung tablet galaxy tab s10 lite 5g 256gb",
+      "nombre": "Samsung Tablet Galaxy Tab S10 Lite 5G, 256GB, 8GB RAM, Tela 10.9\", S Pen e Capa Smartbook Cover Inclusas",
+      "precio_ref": 2799.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
-      "busqueda": "mini projeto hy300 smart portatil full hd 4k",
-      "nombre": "Mini Projeto Hy300 Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini Projetor Home Theater Cinema Em Casa TV Imagem Nítida Som Potente Compatível Com Diversos Dispositivos Branco VLX",
-      "precio_ref": 173.58,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a17 5g 128gb 4gb 50mp",
-      "nombre": "Celular Samsung Galaxy A17 5G, 128GB, 4GB, 50MP Tela 6.7\" - Azul",
-      "precio_ref": 1299.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "computador completo intel core i5 16gb ram ssd",
-      "nombre": "Computador Completo Intel Core i5, 16GB RAM, SSD 256GB, Monitor 20\" LED, Windows 10 Pro, Bivolt, Preto - BluePC Office CDBP-OFF100",
-      "precio_ref": 1195.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "processador amd ryzen 7 5700g box am4 8",
-      "nombre": "Processador AMD Ryzen 7 5700G Box (AM4 / 8 Cores/16 Threads/4.6GHz /16MB Cache/Wraith Stealth/Vega 8) - 100-100000263BOX",
-      "precio_ref": 1588.22,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "notebook asus vivobook go e1504ga intel core i3",
-      "nombre": "Notebook Asus Vivobook Go E1504GA Intel Core I3 N305 4Gb Ram 256Gb Ssd Linux Keepos Tela 15,6 Fhd Silver - Nj447",
-      "precio_ref": 2556.0,
+      "busqueda": "tablet lenovo idea tab octa core 8gb ramb",
+      "nombre": "Tablet Lenovo Idea Tab Octa Core 8GB RAMB 128GB Com Capa Teclado e Caneta - ZAFR0857BR Luna Grey",
+      "precio_ref": 198900.0,
       "categoria": "Hardware & Componentes",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
+      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Preto",
+      "precio_ref": 5099.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
+    },
+    {
+      "busqueda": "tablet infantil positivo vision tab 7 minions octa",
+      "nombre": "Tablet Infantil Positivo Vision Tab 7 Minions - Octa-Core 3GB RAM 64GB Armazenamento, Tela 7\" IPS, Bateria 3100mAh, Android 1",
+      "precio_ref": 509.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     },
     {
       "busqueda": "apple iphone 15 128 gb azul",
@@ -465,23 +401,7 @@
       "precio_ref": 3799.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "processador amd ryzen 7 5700x 3 4ghz 4",
-      "nombre": "Processador AMD Ryzen 7 5700X 3.4GHz (4.6GHz Max Turbo) AM4",
-      "precio_ref": 1299.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
-    },
-    {
-      "busqueda": "emeet s600 4k webcam 1080p 60fps camera para",
-      "nombre": "EMEET S600 4K Webcam 1080P 60Fps Camera Para Pc Streaming Con Microfone Automático Full HD Videoconferencia",
-      "precio_ref": 347.13,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Mercado Livre",
-      "monitorizado_desde": "2026-12-01T15:23:17+00:00"
+      "monitorizado_desde": "2026-12-01T15:28:27+00:00"
     }
   ]
 }
