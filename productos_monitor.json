@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T04:16:12+00:00",
+  "actualizado": "2026-12-01T04:22:51+00:00",
   "total": 28,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,7 +9,7 @@
       "precio_ref": 39.59,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "aspirador de po vertical 2 em 1 electrolux",
@@ -17,7 +17,7 @@
       "precio_ref": 156.0,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "placa mae asus tuf gaming b550m plus am4",
@@ -25,15 +25,7 @@
       "precio_ref": 739.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
-    },
-    {
-      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
-      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
-      "precio_ref": 10.23,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "cif limpador especialista derrete gordura 500 ml",
@@ -41,15 +33,15 @@
       "precio_ref": 14.9,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
-      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
-      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
-      "precio_ref": 32.53,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
+      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
+      "precio_ref": 10.23,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "finish detergente para lava loucas em po 700g",
@@ -57,7 +49,7 @@
       "precio_ref": 29.59,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "lysoform lavanda desinfetante liquido limpeza casa 5l",
@@ -65,7 +57,7 @@
       "precio_ref": 38.0,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "finish power powder advanced detergente para lava loucas",
@@ -73,7 +65,7 @@
       "precio_ref": 89.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "kingston flash drive usb exodia s 64 gb",
@@ -81,7 +73,15 @@
       "precio_ref": 53.55,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
+    },
+    {
+      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
+      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
+      "precio_ref": 32.53,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "tramontina lampada smart led inteligente e27 10w wi",
@@ -89,7 +89,7 @@
       "precio_ref": 48.8,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
@@ -97,7 +97,7 @@
       "precio_ref": 69.99,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "celular samsung galaxy a37 5g 128gb 6gb ram",
@@ -105,7 +105,7 @@
       "precio_ref": 1700.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "wap ventilador de mesa e parede 50cm flow",
@@ -113,7 +113,7 @@
       "precio_ref": 198.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "processador amd ryzen 7 5700g box am4 8",
@@ -121,7 +121,7 @@
       "precio_ref": 1588.22,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
@@ -129,7 +129,7 @@
       "precio_ref": 5099.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "smart tv lg 55 4k uhd nano ai",
@@ -137,7 +137,7 @@
       "precio_ref": 2299.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
@@ -145,7 +145,7 @@
       "precio_ref": 219.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "apple iphone 15 128 gb azul",
@@ -153,7 +153,7 @@
       "precio_ref": 3799.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "gabinete gamer rise mode wave black mid tower",
@@ -161,7 +161,7 @@
       "precio_ref": 177.9,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "amd processador de desktop ryzen 7 7800x3d 8",
@@ -169,7 +169,7 @@
       "precio_ref": 1976.46,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "celular samsung galaxy a17 5g 128gb 4gb 50mp",
@@ -177,7 +177,7 @@
       "precio_ref": 999.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "mondial aspirador de po turbo cycle vermelho preto",
@@ -185,7 +185,7 @@
       "precio_ref": 119.9,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "aspirador de po vertical wap power speed max",
@@ -193,7 +193,7 @@
       "precio_ref": 198.89,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "unionsine disco rigido externo portatil ultrafino de 500",
@@ -201,7 +201,7 @@
       "precio_ref": 211.64,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
@@ -209,7 +209,7 @@
       "precio_ref": 1998.89,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "processador amd ryzen 5 5600 3 5ghz turbo",
@@ -217,7 +217,7 @@
       "precio_ref": 970.48,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     },
     {
       "busqueda": "samsung smart tv 65 crystal uhd 4k u8000h",
@@ -225,7 +225,7 @@
       "precio_ref": 3199.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T04:16:12+00:00"
+      "monitorizado_desde": "2026-12-01T04:22:51+00:00"
     }
   ]
 }
