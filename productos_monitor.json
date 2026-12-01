@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T17:02:03+00:00",
+  "actualizado": "2026-12-01T17:08:42+00:00",
   "total": 52,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,7 +9,7 @@
       "precio_ref": 21.75,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "oral b pasta de dente 3d white brilliant",
@@ -17,31 +17,7 @@
       "precio_ref": 16.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
-      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
-      "precio_ref": 20.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
-      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Dentes mais brancos com carvão",
-      "precio_ref": 16.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
-      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
-      "precio_ref": 19.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "papel toalha scala plus multipicote 2 rolos 100",
@@ -49,31 +25,7 @@
       "precio_ref": 7.09,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "colgate total antitartaro creme dental com fluor 3x90g",
-      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3x90g",
-      "precio_ref": 22.32,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
-      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
-      "precio_ref": 9.59,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3x90g",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3x90g | Alívio imediato da sensibilidade",
-      "precio_ref": 25.4,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
@@ -81,23 +33,47 @@
       "precio_ref": 15.39,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 33.99,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
+      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
+      "precio_ref": 19.9,
+      "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
-      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
-      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
-      "precio_ref": 85.79,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "colgate total antitartaro creme dental com fluor 3x90g",
+      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3x90g",
+      "precio_ref": 22.32,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
+      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+      "precio_ref": 9.59,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
+      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
+      "precio_ref": 20.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
+      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Dentes mais brancos com carvão",
+      "precio_ref": 16.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "omo sabao liquido puro cuidado 5l tampa pode",
@@ -105,7 +81,7 @@
       "precio_ref": 78.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "boni natural creme dental com oleos naturais de",
@@ -113,7 +89,7 @@
       "precio_ref": 44.3,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "colgate tripla acao menta original creme dental 6x90g",
@@ -121,23 +97,7 @@
       "precio_ref": 35.34,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "combo teclado e mouse sem fio logitech mk235",
-      "nombre": "Combo Teclado e Mouse sem fio Logitech MK235 com Conexão USB, Pilhas Inclusas e Layout ABNT2",
-      "precio_ref": 99.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "downy verao tropical amaciante liquido concentrado 3l rende",
-      "nombre": "Downy Verão Tropical Amaciante Líquido Concentrado 3L (Rende 12L)",
-      "precio_ref": 64.4,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "colgate slim soft black escova de dente macia",
@@ -145,7 +105,31 @@
       "precio_ref": 41.32,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
+      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
+      "precio_ref": 85.79,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 33.99,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "downy verao tropical amaciante liquido concentrado 3l rende",
+      "nombre": "Downy Verão Tropical Amaciante Líquido Concentrado 3L (Rende 12L)",
+      "precio_ref": 64.4,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "mouse sem fio logitech m240 com conexao bluetooth",
@@ -153,7 +137,7 @@
       "precio_ref": 89.9,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "growth supplements creatina 500g pouch treino musculacao dieta",
@@ -161,7 +145,7 @@
       "precio_ref": 69.9,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "ype amaciante tradicional ultra aconchego 5l embalagem pode",
@@ -169,7 +153,7 @@
       "precio_ref": 34.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "papel higienico neve supreme folha tripla leve 24",
@@ -177,87 +161,15 @@
       "precio_ref": 55.97,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
-      "busqueda": "apple 2025 ipad wi fi 128 gb prateado",
-      "nombre": "Apple 2025 iPad (Wi-Fi, 128 GB) - Prateado (A16) | Wi-Fi",
-      "precio_ref": 5199.79,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3x90g",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3x90g | Alívio imediato da sensibilidade",
+      "precio_ref": 25.4,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "notebook lenovo ideapad slim 3 15 3 touch",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Touch Screen - Luna Grey - Intel Core i5-13420H, 8GB RAM, 512GB SSD, Windows 11",
-      "precio_ref": 4899.9,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "samsung tablet galaxy tab s11 wifi 256gb 12gb",
-      "nombre": "Samsung Tablet Galaxy Tab S11 Wifi, 256GB, 12GB RAM, Tela 11\", Galaxy AI, S Pen e Capa Teclado Inclusas",
-      "precio_ref": 5499.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a17 5g 128gb 4gb 50mp",
-      "nombre": "Celular Samsung Galaxy A17 5G, 128GB, 4GB, 50MP Tela 6.7\" - Azul",
-      "precio_ref": 999.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "tablet positivo vision tab 7 processador octa core",
-      "nombre": "Tablet Positivo Vision TAB 7 - Processador Octa-Core 3GB RAM 64GB Armazenamento, Tela 7” IPS, Bateria 3100mAh, Android 14 Go,",
-      "precio_ref": 459.9,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
-      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
-      "precio_ref": 221.11,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "smart tv lg 55 4k uhd nano ai",
-      "nombre": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
-      "precio_ref": 2298.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "tablet lenovo idea tab 11 90hz octa core",
-      "nombre": "Tablet Lenovo Idea Tab 11\" 90Hz - Octa-Core, 4GB RAM, 128GB, Wi-Fi 5, Android 15, Caneta e Capa",
-      "precio_ref": 1449.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
-      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
-      "precio_ref": 1120.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
-      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Preto",
-      "precio_ref": 5099.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "samsung tablet galaxy tab s10 fe wifi 128gb",
@@ -265,79 +177,15 @@
       "precio_ref": 3249.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
-      "busqueda": "tablet xiaomi redmi pad 2 8gb de ram",
-      "nombre": "Tablet Xiaomi Redmi Pad 2 8gb de ram 256gb de armazenamento 11 polegadas cor verde (min green)",
-      "precio_ref": 1798.0,
+      "busqueda": "notebook lenovo ideapad slim 3 15 3 touch",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Touch Screen - Luna Grey - Intel Core i5-13420H, 8GB RAM, 512GB SSD, Windows 11",
+      "precio_ref": 4899.9,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
-      "nombre": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0.5ms IPS HDR10 Base Ajustável Q27G4F",
-      "precio_ref": 1294.1,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "tablet tcl a1 plus 128gb 16gb de ram",
-      "nombre": "TABLET TCL A1 PLUS - 128GB; 16GB de RAM*(6GB RAM+10GB Ramboost); Tela 12,2” | Processador SnapDragon OctaCore,16GB RAM Tela d",
-      "precio_ref": 1399.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "samsung smart tv 65 crystal uhd 4k u8000h",
-      "nombre": "Samsung Smart TV 65\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
-      "precio_ref": 3399.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "tablet vaio tl10 4gb ram 64gb 4g teclado",
-      "nombre": "Tablet VAIO TL10 4GB RAM 64GB, 4G, Teclado Magnético, Tela 10.4” 2K PRETO",
-      "precio_ref": 1329.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "tablet positivo vision tab 7 moana processador octa",
-      "nombre": "Tablet Positivo Vision TAB 7 Moana - Processador Octa-Core 3GB RAM 64GB Armazenamento, Tela 7” IPS, Bateria 3100mAh, Android",
-      "precio_ref": 568.85,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "headset gamer sem fio redragon zeus pro preto",
-      "nombre": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
-      "precio_ref": 299.0,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
-      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera Tripla de até 50MP OIS, Selfie de 12MP Video HDR, IP68, Tela Super AMOLE",
-      "precio_ref": 1998.89,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "tcl tablet tab 10l gen 3 64gb rom",
-      "nombre": "TCL TABLET TAB 10L GEN 3-64GB ROM - 4GB RAM - WIFI - Octacore 2.2Ghz - 10.1\"",
-      "precio_ref": 909.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "samsung tablet galaxy tab s10 lite 5g 256gb",
@@ -345,7 +193,15 @@
       "precio_ref": 2799.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "smart tv lg 55 4k uhd nano ai",
+      "nombre": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+      "precio_ref": 2298.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "tablet lenovo idea tab octa core 8gb ramb",
@@ -353,31 +209,15 @@
       "precio_ref": 198900.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy a37 5g 128gb 6gb ram",
-      "nombre": "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera 50MP (Preto)",
-      "precio_ref": 1776.67,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
+      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
+      "precio_ref": 221.11,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "kit lavagem completa shampoo cera tok final intense",
-      "nombre": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Acessórios",
-      "precio_ref": 122.92,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
-    },
-    {
-      "busqueda": "tablet huawei matepad se 11 4 128gb tela",
-      "nombre": "Tablet, HUAWEI MatePad SE 11, 4+128GB, Tela HUAWEI FullView de 11\" para Conforto Visual，Superbateria de 7700 mAh 22,5W，Câmera",
-      "precio_ref": 974.69,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
@@ -385,23 +225,95 @@
       "precio_ref": 120.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
-      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
-      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
-      "precio_ref": 6919.0,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "apple 2025 ipad wi fi 128 gb prateado",
+      "nombre": "Apple 2025 iPad (Wi-Fi, 128 GB) - Prateado (A16) | Wi-Fi",
+      "precio_ref": 5199.79,
+      "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
-      "busqueda": "apple iphone 15 128 gb azul",
-      "nombre": "Apple iPhone 15 (128 GB) — Azul",
-      "precio_ref": 3799.0,
-      "categoria": "Smartphones & Celulares",
+      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
+      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
+      "precio_ref": 1120.0,
+      "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
+      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Preto",
+      "precio_ref": 5099.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "combo teclado e mouse sem fio logitech mk235",
+      "nombre": "Combo Teclado e Mouse sem fio Logitech MK235 com Conexão USB, Pilhas Inclusas e Layout ABNT2",
+      "precio_ref": 99.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "tcl tablet tab 10l gen 3 64gb rom",
+      "nombre": "TCL TABLET TAB 10L GEN 3-64GB ROM - 4GB RAM - WIFI - Octacore 2.2Ghz - 10.1\"",
+      "precio_ref": 909.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
+      "nombre": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0.5ms IPS HDR10 Base Ajustável Q27G4F",
+      "precio_ref": 1294.1,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "tablet lenovo idea tab 11 90hz octa core",
+      "nombre": "Tablet Lenovo Idea Tab 11\" 90Hz - Octa-Core, 4GB RAM, 128GB, Wi-Fi 5, Android 15, Caneta e Capa",
+      "precio_ref": 1449.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "samsung smart tv 65 crystal uhd 4k u8000h",
+      "nombre": "Samsung Smart TV 65\" Crystal UHD 4K U8000H 26/2027, Vision AI Companion, Modo Estádio, Xbox Cloud Gaming",
+      "precio_ref": 3399.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "tablet huawei matepad se 11 4 128gb tela",
+      "nombre": "Tablet, HUAWEI MatePad SE 11, 4+128GB, Tela HUAWEI FullView de 11\" para Conforto Visual，Superbateria de 7700 mAh 22,5W，Câmera",
+      "precio_ref": 974.69,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "tablet xiaomi redmi pad 2 8gb de ram",
+      "nombre": "Tablet Xiaomi Redmi Pad 2 8gb de ram 256gb de armazenamento 11 polegadas cor verde (min green)",
+      "precio_ref": 1798.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "headset gamer sem fio redragon zeus pro preto",
+      "nombre": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
+      "precio_ref": 299.0,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "tablet infantil positivo vision tab 7 minions octa",
@@ -409,7 +321,47 @@
       "precio_ref": 509.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a17 5g 128gb 4gb 50mp",
+      "nombre": "Celular Samsung Galaxy A17 5G, 128GB, 4GB, 50MP Tela 6.7\" - Azul",
+      "precio_ref": 999.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "samsung tablet galaxy tab s11 wifi 256gb 12gb",
+      "nombre": "Samsung Tablet Galaxy Tab S11 Wifi, 256GB, 12GB RAM, Tela 11\", Galaxy AI, S Pen e Capa Teclado Inclusas",
+      "precio_ref": 5499.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "tablet vaio tl10 4gb ram 64gb 4g teclado",
+      "nombre": "Tablet VAIO TL10 4GB RAM 64GB, 4G, Teclado Magnético, Tela 10.4” 2K PRETO",
+      "precio_ref": 1329.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "tablet tcl a1 plus 128gb 16gb de ram",
+      "nombre": "TABLET TCL A1 PLUS - 128GB; 16GB de RAM*(6GB RAM+10GB Ramboost); Tela 12,2” | Processador SnapDragon OctaCore,16GB RAM Tela d",
+      "precio_ref": 1399.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "kit lavagem completa shampoo cera tok final intense",
+      "nombre": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Acessórios",
+      "precio_ref": 122.92,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     },
     {
       "busqueda": "dux human health whey protein concentrado 900g chocolate",
@@ -417,7 +369,55 @@
       "precio_ref": 192.68,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-01T17:02:03+00:00"
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "tablet positivo vision tab 7 processador octa core",
+      "nombre": "Tablet Positivo Vision TAB 7 - Processador Octa-Core 3GB RAM 64GB Armazenamento, Tela 7” IPS, Bateria 3100mAh, Android 14 Go,",
+      "precio_ref": 459.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "apple iphone 15 128 gb azul",
+      "nombre": "Apple iPhone 15 (128 GB) — Azul",
+      "precio_ref": 3799.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
+      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
+      "precio_ref": 6919.0,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
+      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera Tripla de até 50MP OIS, Selfie de 12MP Video HDR, IP68, Tela Super AMOLE",
+      "precio_ref": 1998.89,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "tablet positivo vision tab 7 moana processador octa",
+      "nombre": "Tablet Positivo Vision TAB 7 Moana - Processador Octa-Core 3GB RAM 64GB Armazenamento, Tela 7” IPS, Bateria 3100mAh, Android",
+      "precio_ref": 568.85,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a37 5g 128gb 6gb ram",
+      "nombre": "Celular Samsung Galaxy A37 5G 128GB, 6GB RAM, Câmera 50MP (Preto)",
+      "precio_ref": 1776.67,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-01T17:08:42+00:00"
     }
   ]
 }
