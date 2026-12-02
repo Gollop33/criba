@@ -35,26 +35,6 @@
       "link_corto": true,
       "motivo": "tanda"
     },
-    "EXCLUSIVO": {
-      "detectado_em": "2026-11-02T12:03:21+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "SEMPRECONSTRU": {
-      "detectado_em": "2026-11-02T12:03:21+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "SEMPREAUTO": {
-      "detectado_em": "2026-11-02T12:03:21+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "SEMPRECASA": {
-      "detectado_em": "2026-11-02T12:03:21+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "MODAML": {
       "detectado_em": "2026-11-03T12:32:44+00:00",
       "publicado_em": null,
@@ -439,11 +419,6 @@
       "detectado_em": "2026-11-06T15:00:28+00:00",
       "publicado_em": null,
       "motivo": "detectado hace 75h (> 24h)"
-    },
-    "COMPRAPREFERIDA": {
-      "detectado_em": "2026-11-02T12:03:21+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 174h (> 24h)"
     },
     "OFFAGORA": {
       "detectado_em": "2026-11-10T16:30:07+00:00",
@@ -1709,7 +1684,42 @@
       "detectado_em": "2026-12-01T13:03:20+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
+    },
+    "TECHMELI": {
+      "detectado_em": "2026-12-02T19:08:59+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "MIMOTOP25": {
+      "detectado_em": "2026-12-02T13:33:58+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "MIMOTOP30": {
+      "detectado_em": "2026-12-02T13:33:58+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "SEUFAVORITO25": {
+      "detectado_em": "2026-12-02T13:33:58+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "SHOWDEPROMO25": {
+      "detectado_em": "2026-12-02T13:33:58+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "CASAELUZ": {
+      "detectado_em": "2026-12-02T13:01:52+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "UPGRADEHOME": {
+      "detectado_em": "2026-12-02T13:01:52+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
     }
   },
-  "actualizado": "2026-12-02T08:29:12+00:00"
+  "actualizado": "2026-12-02T21:07:11+00:00"
 }
