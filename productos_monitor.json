@@ -1,175 +1,15 @@
 {
-  "actualizado": "2026-12-02T20:08:51+00:00",
+  "actualizado": "2026-12-02T20:15:56+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
-      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
-      "precio_ref": 50.1,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "pinga acai e pracaxi oleo capilar 50ml lola",
-      "nombre": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics",
-      "precio_ref": 23.09,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
     {
       "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
       "nombre": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
       "precio_ref": 15.92,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "dove oleo de banho hidratacao intensa e limpeza",
-      "nombre": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
-      "precio_ref": 28.11,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "protetor solar facial minesol oil control sem cor",
-      "nombre": "Protetor Solar Facial Minesol Oil Control, Sem Cor, FPS 70, 40g | Antioxidante, Controle da Oleosidade, Resistente à Água",
-      "precio_ref": 52.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
-      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
-      "precio_ref": 40.99,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "l oreal paris elseve oleo extraordinario finalizador capilar",
-      "nombre": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Profunda com 6 Óleos Preciosos, Anti-Frizz, Proteção T",
-      "precio_ref": 33.14,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "fralda turma da monica baby mega p 62",
-      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
-      "precio_ref": 29.89,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "colgate slim soft black escova de dente macia",
-      "nombre": "Colgate Slim Soft Black Escova de Dente Macia, 6 Unidades | Com Cerdas Antibacterianas com Infusão de Carvão, As Cerdas São 1",
-      "precio_ref": 41.32,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "colgate tripla acao menta original creme dental 6x90g",
-      "nombre": "Colgate Tripla Ação Menta Original Creme Dental, 6x90g",
-      "precio_ref": 34.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "creatina pura 300g dark lab pote monohidratada 100",
-      "nombre": "Creatina Pura, 300g, Dark Lab, Pote, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
-      "precio_ref": 28.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 13.94,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
-      "nombre": "NexGard Spectra Antipulgas e Vermífugo para Cães de 7,6 a 15 kg - 1 Tablete Mastigável",
-      "precio_ref": 71.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "hidratante corporal neutrogena body care intensive hidrata suaviza",
-      "nombre": "Hidratante Corporal Neutrogena Body Care Intensive Hidrata & Suaviza, 400ml | Anti-Envelhecimento, Hidratação Prolongada, Pel",
-      "precio_ref": 23.11,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
-      "nombre": "Pasta Térmica PCYES Nitrogen Basic, 1,5g | Condutividade de 5,5W/mK",
-      "precio_ref": 17.64,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 36.79,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
-      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
-      "precio_ref": 68.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "colgate natural extracts carvao ativado creme dental 90g",
-      "nombre": "Colgate Natural Extracts Carvão Ativado Creme Dental, 90g, 4 Unid",
-      "precio_ref": 27.09,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3x90g",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3x90g | Alívio imediato da sensibilidade",
-      "precio_ref": 25.4,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "mascara de tratamento elseve l oreal paris colageno",
-      "nombre": "Máscara de Tratamento Elseve L'Oréal Paris Colágeno Encorpador 300g | Efeito teia, mais volume e densidade aos fios, ideal pa",
-      "precio_ref": 24.6,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "oral b pasta de dente 3d white brilliant",
-      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
-      "precio_ref": 16.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "eliminador de odores liquido para pets wap cereja",
@@ -177,23 +17,55 @@
       "precio_ref": 42.71,
       "categoria": "Perfumes & Fragrâncias",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "kit cronograma capilar lola cosmetics be m dita",
-      "nombre": "Kit Cronograma Capilar Lola Cosmetics Be(m) Dita Ghee, 3 Produtos | Resultados potencializados em conjunto",
-      "precio_ref": 37.99,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
+      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
+      "precio_ref": 40.99,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
-      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
-      "precio_ref": 9.59,
+      "busqueda": "dove oleo de banho hidratacao intensa e limpeza",
+      "nombre": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
+      "precio_ref": 28.11,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "protetor solar facial minesol oil control sem cor",
+      "nombre": "Protetor Solar Facial Minesol Oil Control, Sem Cor, FPS 70, 40g | Antioxidante, Controle da Oleosidade, Resistente à Água",
+      "precio_ref": 52.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "colgate slim soft black escova de dente macia",
+      "nombre": "Colgate Slim Soft Black Escova de Dente Macia, 6 Unidades | Com Cerdas Antibacterianas com Infusão de Carvão, As Cerdas São 1",
+      "precio_ref": 41.32,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "l oreal paris elseve oleo extraordinario finalizador capilar",
+      "nombre": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Profunda com 6 Óleos Preciosos, Anti-Frizz, Proteção T",
+      "precio_ref": 33.14,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 36.79,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
@@ -201,55 +73,31 @@
       "precio_ref": 15.39,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "quadrados de algodao johnson s baby recem nascido",
-      "nombre": "Quadrados de Algodão Johnson's Baby, Recém-Nascido, 100 Unidades | Hipoalergênicos, Macios, Absorventes, Ideal para Peles Del",
-      "precio_ref": 33.59,
+      "busqueda": "colgate tripla acao menta original creme dental 6x90g",
+      "nombre": "Colgate Tripla Ação Menta Original Creme Dental, 6x90g",
+      "precio_ref": 34.9,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "protetor solar para brisa quebra sol portatil protecao",
-      "nombre": "Protetor Solar Para-brisa, Quebra Sol Portátil, Proteção Térmica UV, Protetor Solar com Isolamento Térmico, Retrátil, Proteto",
-      "precio_ref": 20.99,
-      "categoria": "Beleza & Higiene",
+      "busqueda": "creatina pura 300g dark lab pote monohidratada 100",
+      "nombre": "Creatina Pura, 300g, Dark Lab, Pote, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
+      "precio_ref": 28.9,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
-      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
-      "precio_ref": 37.56,
-      "categoria": "Pet Shop",
+      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
+      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
+      "precio_ref": 68.9,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache carne ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 51.29,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "protetor diario carefree todo dia 80 unidades absorvente",
-      "nombre": "Protetor Diário Carefree Todo Dia, 80 Unidades | Absorvente Externo, Respirável, Uso Diário, Sem Fragrância",
-      "precio_ref": 16.89,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "churu petisco para gato sabor atum 4 tubos",
-      "nombre": "Churu Petisco Para Gato Sabor Atum 4 Tubos de 14g",
-      "precio_ref": 24.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "pack racao umida pedigree sache carne ao molho",
@@ -257,55 +105,111 @@
       "precio_ref": 43.89,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "hidratante facial neutrogena hydro boost water gel refil",
-      "nombre": "Hidratante Facial Neutrogena Hydro Boost Water Gel, Refil, 50g | Controle de Oleosidade, Textura Ultraleve, Hidratação Intens",
-      "precio_ref": 36.49,
+      "busqueda": "hidratante corporal neutrogena body care intensive hidrata suaviza",
+      "nombre": "Hidratante Corporal Neutrogena Body Care Intensive Hidrata & Suaviza, 400ml | Anti-Envelhecimento, Hidratação Prolongada, Pel",
+      "precio_ref": 23.11,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "sensodyne creme dental branqueador extra fresh com fluor",
-      "nombre": "Sensodyne Creme Dental Branqueador Extra Fresh com Flúor, Leve 3 e Pague 2, Anti Tártaro, Contra Sensibilidade, 90g cada",
-      "precio_ref": 25.89,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
-      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
-      "precio_ref": 69.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "colgate total antitartaro creme dental com fluor 3x90g",
-      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3x90g",
-      "precio_ref": 22.32,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
-      "nombre": "Kädi Areia Biodegradavel, Grãos Finos 4Kg Milho e Mandioca",
-      "precio_ref": 32.88,
+      "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
+      "nombre": "Pasta Térmica PCYES Nitrogen Basic, 1,5g | Condutividade de 5,5W/mK",
+      "precio_ref": 17.64,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "purina friskies racao umida carne ao molho para",
-      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
-      "precio_ref": 39.99,
+      "busqueda": "pack racao umida whiskas sache carne ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "precio_ref": 51.29,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
+      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+      "precio_ref": 9.59,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3x90g",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3x90g | Alívio imediato da sensibilidade",
+      "precio_ref": 25.4,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "mascara de tratamento elseve l oreal paris colageno",
+      "nombre": "Máscara de Tratamento Elseve L'Oréal Paris Colágeno Encorpador 300g | Efeito teia, mais volume e densidade aos fios, ideal pa",
+      "precio_ref": 24.6,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "oral b pasta de dente 3d white brilliant",
+      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
+      "precio_ref": 16.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
+      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
+      "precio_ref": 50.1,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "kit cronograma capilar lola cosmetics be m dita",
+      "nombre": "Kit Cronograma Capilar Lola Cosmetics Be(m) Dita Ghee, 3 Produtos | Resultados potencializados em conjunto",
+      "precio_ref": 37.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "fralda turma da monica baby mega p 62",
+      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
+      "precio_ref": 29.89,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 13.94,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "quadrados de algodao johnson s baby recem nascido",
+      "nombre": "Quadrados de Algodão Johnson's Baby, Recém-Nascido, 100 Unidades | Hipoalergênicos, Macios, Absorventes, Ideal para Peles Del",
+      "precio_ref": 33.59,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "protetor solar para brisa quebra sol portatil protecao",
+      "nombre": "Protetor Solar Para-brisa, Quebra Sol Portátil, Proteção Térmica UV, Protetor Solar com Isolamento Térmico, Retrátil, Proteto",
+      "precio_ref": 20.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "petisco para gatos wanpy creamy sabores sortidos pacote",
@@ -313,7 +217,95 @@
       "precio_ref": 52.5,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "colgate natural extracts carvao ativado creme dental 90g",
+      "nombre": "Colgate Natural Extracts Carvão Ativado Creme Dental, 90g, 4 Unid",
+      "precio_ref": 27.09,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "protetor diario carefree todo dia 80 unidades absorvente",
+      "nombre": "Protetor Diário Carefree Todo Dia, 80 Unidades | Absorvente Externo, Respirável, Uso Diário, Sem Fragrância",
+      "precio_ref": 16.89,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
+      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
+      "precio_ref": 37.56,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "pinga acai e pracaxi oleo capilar 50ml lola",
+      "nombre": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics",
+      "precio_ref": 23.09,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "hidratante facial neutrogena hydro boost water gel refil",
+      "nombre": "Hidratante Facial Neutrogena Hydro Boost Water Gel, Refil, 50g | Controle de Oleosidade, Textura Ultraleve, Hidratação Intens",
+      "precio_ref": 36.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "sensodyne creme dental branqueador extra fresh com fluor",
+      "nombre": "Sensodyne Creme Dental Branqueador Extra Fresh com Flúor, Leve 3 e Pague 2, Anti Tártaro, Contra Sensibilidade, 90g cada",
+      "precio_ref": 25.89,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
+      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
+      "precio_ref": 69.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "colgate total antitartaro creme dental com fluor 3x90g",
+      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3x90g",
+      "precio_ref": 22.32,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
+      "nombre": "Kädi Areia Biodegradavel, Grãos Finos 4Kg Milho e Mandioca",
+      "precio_ref": 32.88,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "purina friskies racao umida carne ao molho para",
+      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
+      "precio_ref": 39.99,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "churu petisco para gato sabor atum 4 tubos",
+      "nombre": "Churu Petisco Para Gato Sabor Atum 4 Tubos de 14g",
+      "precio_ref": 24.0,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
@@ -321,7 +313,7 @@
       "precio_ref": 54.63,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
@@ -329,7 +321,7 @@
       "precio_ref": 45.9,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "nexgard antipulgas e carrapatos para caes de 10",
@@ -337,7 +329,7 @@
       "precio_ref": 61.2,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "principia protetor solar 16 5 mix de filtros",
@@ -345,7 +337,7 @@
       "precio_ref": 37.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "ventoinha rise mode galaxy led 120mm branco rm",
@@ -353,7 +345,7 @@
       "precio_ref": 21.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "colgate luminous white carvao ativado creme dental clareador",
@@ -361,7 +353,7 @@
       "precio_ref": 16.49,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "pack racao umida whiskas sache frango ao molho",
@@ -369,7 +361,7 @@
       "precio_ref": 47.3,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "nivea sun protetor solar spray protect toque seco",
@@ -377,7 +369,7 @@
       "precio_ref": 49.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "philips oneblade qp220 51 laminas de reposicao masculinas",
@@ -385,7 +377,7 @@
       "precio_ref": 99.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "kiko milano 3d hydra lipgloss gloss hidratante para",
@@ -393,7 +385,7 @@
       "precio_ref": 99.9,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "philips fone de ouvido sem fio tws tat1109bk",
@@ -401,7 +393,15 @@
       "precio_ref": 113.08,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
+      "nombre": "NexGard Spectra Antipulgas e Vermífugo para Cães de 7,6 a 15 kg - 1 Tablete Mastigável",
+      "precio_ref": 71.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "philips headphone bluetooth tah2300bk 00 com microfone ate",
@@ -409,23 +409,7 @@
       "precio_ref": 137.29,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "kit lavagem completa shampoo cera tok final intense",
-      "nombre": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Acessórios",
-      "precio_ref": 122.92,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
-    },
-    {
-      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
-      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
-      "precio_ref": 120.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "cetaphil creme hidratante",
@@ -433,15 +417,31 @@
       "precio_ref": 94.0,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "monitor brx 23 led 75hz hdmi vga preto",
-      "nombre": "Monitor BRX 23\" LED 75hz HDMI VGA Preto",
-      "precio_ref": 279.0,
-      "categoria": "Monitores & Displays",
+      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
+      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
+      "precio_ref": 120.0,
+      "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "kit lavagem completa shampoo cera tok final intense",
+      "nombre": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Acessórios",
+      "precio_ref": 122.92,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a17 128gb 4gb 50mp tela",
+      "nombre": "Celular Samsung Galaxy A17, 128GB, 4GB, 50MP Tela 6.7\", IP54 - Azul",
+      "precio_ref": 999.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "apple iphone 16 128 gb branco",
@@ -449,15 +449,15 @@
       "precio_ref": 4999.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "philips aparador e barbeador eletrico serie 3000 all",
-      "nombre": "Philips Aparador e Barbeador Elétrico Série 3000 All-in-One 9 em 1 | Versatilidade para cuidar do visual completo | Rosto, ca",
-      "precio_ref": 229.0,
-      "categoria": "Beleza & Higiene",
+      "busqueda": "placa mae gigabyte b550m aorus elite am4 ddr4",
+      "nombre": "Placa Mãe Gigabyte B550M AORUS ELITE (AM4/DDR4/HDMI/M.2(PCIe,NVMe,SATA3)/VRM Solution/USB3.2) - B550M AORUS ELITE",
+      "precio_ref": 732.21,
+      "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
       "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
@@ -465,23 +465,23 @@
       "precio_ref": 1998.89,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "echo spot com alexa geracao mais recente despertador",
-      "nombre": "Echo Spot com Alexa (Geração mais recente) | Despertador inteligente com som vibrante | Cor Preta, com Acesso Antecipado à Al",
-      "precio_ref": 899.0,
-      "categoria": "Pet Shop",
+      "busqueda": "jbl tune 530bt fone bluetooth over ear sem",
+      "nombre": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida, 2 M",
+      "precio_ref": 170.9,
+      "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     },
     {
-      "busqueda": "placa de video asrock rx 7600 challenger pro",
-      "nombre": "Placa de Vídeo ASRock RX 7600 Challenger Pro OC 8GB GDDR6 90-GA62ZZ-00UANF | Placa de vídeo com 8GB GDDR6, FSR e Ray Tracing",
-      "precio_ref": 244845.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "shampoo invigo nutri enrich wella professionals 1000 ml",
+      "nombre": "Shampoo Invigo Nutri Enrich Wella Professionals 1000 ml",
+      "precio_ref": 164.9,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T20:08:51+00:00"
+      "monitorizado_desde": "2026-12-02T20:15:56+00:00"
     }
   ]
 }
