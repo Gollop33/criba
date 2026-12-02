@@ -5697,7 +5697,8 @@
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-01T13:31:07+00:00",
       "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
+      "estado": "ativo"
     },
     {
       "codigo": "HOMETECH",
@@ -5749,7 +5750,9 @@
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-01T13:03:20+00:00",
       "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
+      "estado": "ativo"
     }
-  ]
+  ],
+  "revisado_em": "2026-12-02T00:02:07-03:00"
 }
