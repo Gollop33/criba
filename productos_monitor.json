@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T06:50:52+00:00",
+  "actualizado": "2026-12-02T06:58:08+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,23 +9,7 @@
       "precio_ref": 329.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "god of war iii remasterizado hits playstation 4",
-      "nombre": "God Of War III Remasterizado Hits PlayStation 4",
-      "precio_ref": 59.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "eliminador de odores liquido para pets wap cereja",
-      "nombre": "Eliminador de Odores Líquido para Pets WAP, Cereja e Avelã, 1 litro | Neutralizador de Odores com fragrância",
-      "precio_ref": 42.71,
-      "categoria": "Perfumes & Fragrâncias",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "protetor solar para brisa quebra sol portatil protecao",
@@ -33,55 +17,15 @@
       "precio_ref": 20.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
-      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
-      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
-      "precio_ref": 54.63,
-      "categoria": "Pet Shop",
+      "busqueda": "eliminador de odores liquido para pets wap cereja",
+      "nombre": "Eliminador de Odores Líquido para Pets WAP, Cereja e Avelã, 1 litro | Neutralizador de Odores com fragrância",
+      "precio_ref": 42.71,
+      "categoria": "Perfumes & Fragrâncias",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache frango ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 47.3,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "ghost of tsushima edicao padrao playstation 4",
-      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
-      "precio_ref": 59.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "copo termico 1 18l em aco inoxidavel com",
-      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Preto | Tampa antivazamento e isolamento a vácuo de parede dup",
-      "precio_ref": 47.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
-      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
-      "precio_ref": 19.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "frigideira ceramica antiaderente creme 24cm cabo madeira compativel",
-      "nombre": "Frigideira Cerâmica Antiaderente Creme 24cm Cabo Madeira Compatível com Indução, Gás e Elétrico Capacidade de 2,5 L, Suporta",
-      "precio_ref": 58.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "churu petisco para gato sabor atum 4 tubos",
@@ -89,23 +33,55 @@
       "precio_ref": 24.0,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
-      "busqueda": "god of war hits playstation 4",
-      "nombre": "God Of War Hits - PlayStation 4",
+      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
+      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
+      "precio_ref": 19.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
+      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
+      "precio_ref": 54.63,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "pack racao umida whiskas sache frango ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "precio_ref": 47.3,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "copo termico 1 18l em aco inoxidavel com",
+      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Preto | Tampa antivazamento e isolamento a vácuo de parede dup",
+      "precio_ref": 47.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "god of war iii remasterizado hits playstation 4",
+      "nombre": "God Of War III Remasterizado Hits PlayStation 4",
       "precio_ref": 59.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
-      "busqueda": "mochila de viagem expansivel masculina feminina para notebook",
-      "nombre": "Mochila de Viagem Expansivel Masculina Feminina Para Notebook",
-      "precio_ref": 102.58,
-      "categoria": "Notebooks & PCs",
+      "busqueda": "ghost of tsushima edicao padrao playstation 4",
+      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
+      "precio_ref": 59.9,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "mouse gamer redragon predator m612 rgb preto",
@@ -113,23 +89,7 @@
       "precio_ref": 70.58,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
-      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
-      "precio_ref": 61.62,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
-      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
-      "precio_ref": 95.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "combo teclado e mouse sem fio logitech mk235",
@@ -137,7 +97,7 @@
       "precio_ref": 99.9,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "mouse sem fio logitech m240 com conexao bluetooth",
@@ -145,23 +105,7 @@
       "precio_ref": 89.9,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "the last of us part ii playstation 4",
-      "nombre": "The Last Of Us Part II - PlayStation 4",
-      "precio_ref": 88.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "kit lavagem completa shampoo cera tok final intense",
-      "nombre": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Acessórios",
-      "precio_ref": 122.92,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "headset gamer havit h2232d rgb com microfone falante",
@@ -169,7 +113,23 @@
       "precio_ref": 83.0,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 61.62,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "the last of us part ii playstation 4",
+      "nombre": "The Last Of Us Part II - PlayStation 4",
+      "precio_ref": 88.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "mochila lenovo casual b210 preta para notebook 15",
@@ -177,7 +137,7 @@
       "precio_ref": 62.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "romantic crown mochila masculina de viagem para notebook",
@@ -185,7 +145,47 @@
       "precio_ref": 96.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
+      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
+      "precio_ref": 95.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "frigideira ceramica antiaderente creme 24cm cabo madeira compativel",
+      "nombre": "Frigideira Cerâmica Antiaderente Creme 24cm Cabo Madeira Compatível com Indução, Gás e Elétrico Capacidade de 2,5 L, Suporta",
+      "precio_ref": 58.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "mochila de viagem expansivel masculina feminina para notebook",
+      "nombre": "Mochila de Viagem Expansivel Masculina Feminina Para Notebook",
+      "precio_ref": 102.58,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "god of war hits playstation 4",
+      "nombre": "God Of War Hits - PlayStation 4",
+      "precio_ref": 59.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "kit lavagem completa shampoo cera tok final intense",
+      "nombre": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Acessórios",
+      "precio_ref": 122.92,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "notebook asus vivobook 15 intel core i5 16",
@@ -193,7 +193,7 @@
       "precio_ref": 4999.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "micro ondas philco 20l branco pintura limpa facil",
@@ -201,7 +201,7 @@
       "precio_ref": 420.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "celular galaxy a27 5g 128gb camera tripla de",
@@ -209,207 +209,7 @@
       "precio_ref": 1453.33,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "pneu 175 65r14 goodyear kelly edge touring 2",
-      "nombre": "PNEU 175/65R14 GOODYEAR KELLY EDGE TOURING 2 86H",
-      "precio_ref": 324.99,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "liquidificador 1400 full oster preto 3 2l 127v",
-      "nombre": "Liquidificador 1400 Full Oster Preto 3,2L - 127V",
-      "precio_ref": 184.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
-      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera Tripla de até 50MP OIS, Selfie de 12MP Video HDR, IP68, Tela Super AMOLE",
-      "precio_ref": 1998.89,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
-      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Preto",
-      "precio_ref": 5099.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "panela de pressao eletrica electrolux digital 127 volts",
-      "nombre": "Panela de Pressão Elétrica Electrolux, Digital, 127 volts, 6L | Painel digital 15 receitas pré-programadas 3 níveis de pressã",
-      "precio_ref": 479.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "philips walita fritadeira airfryer serie 1000 xl 6",
-      "nombre": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V | Até 90% Menos Óleo – tecnologia RapidAir, 12 modos de pr",
-      "precio_ref": 315.68,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "notebook lenovo ideapad slim 3 15 3 touch",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Touch Screen - Luna Grey - Intel Core i5-13420H, 8GB RAM, 512GB SSD, Windows 11",
-      "precio_ref": 4899.9,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "tablet huawei matepad se 11 4 128gb tela",
-      "nombre": "Tablet, HUAWEI MatePad SE 11, 4+128GB, Tela HUAWEI FullView de 11\" para Conforto Visual，Superbateria de 7700 mAh 22,5W，Câmera",
-      "precio_ref": 969.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "smartphone motorola moto g15 256gb 4gb ram 8gb",
-      "nombre": "Smartphone Motorola Moto g15-256GB 4GB RAM+8GB Ram Boost e Camera 50MP com AI e Night Vision Bateria de 5200 mAh Tela FHD+ 6.",
-      "precio_ref": 1099.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "samsung galaxy book4 intel coretm i3 1315u windows",
-      "nombre": "Samsung Galaxy Book4 Intel® Core™ i3-1315U, Windows 11 Home, 8GB, 256GB SSD, UHD Graphics, 15.6'' Full HD LED, 1.55kg*.",
-      "precio_ref": 3699.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire go 15 ag15 51p 39mu",
-      "nombre": "Notebook Acer Aspire Go 15 AG15-51P-39MU Intel i3 13ª 256GB SSD | Tela 15,3\" IPS WUXGA, Windows 11 Home, Wi-Fi 6 e Bluetooth",
-      "precio_ref": 5182.86,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "apple 2025 ipad wi fi 128 gb prateado",
-      "nombre": "Apple 2025 iPad (Wi-Fi, 128 GB) - Prateado (A16) | Wi-Fi",
-      "precio_ref": 5204.87,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "tablet infantil positivo vision tab 7 minions octa",
-      "nombre": "Tablet Infantil Positivo Vision Tab 7 Minions - Octa-Core 3GB RAM 64GB Armazenamento, Tela 7\" IPS, Bateria 3100mAh, Android 1",
-      "precio_ref": 509.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "notebook yoga slim 7i intel core ultra 5",
-      "nombre": "Notebook Yoga Slim 7i Intel Core Ultra 5, 16GB, 512GB SSD Intel Arc Graphics, 14\" OLED, W11, 1.39kg, 83GM0003BR",
-      "precio_ref": 823412.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "samsung tablet galaxy tab s10 lite 5g 256gb",
-      "nombre": "Samsung Tablet Galaxy Tab S10 Lite 5G, 256GB, 8GB RAM, Tela 10.9\", S Pen e Capa Smartbook Cover Inclusas",
-      "precio_ref": 2799.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "smartphone motorola moto g67 5g 128gb 4gb ram",
-      "nombre": "Smartphone Motorola Moto G67 5G - 128GB 4GB RAM + 8GB RAM Boost camera 50MP Sony Lytia 600, tela 1.5K extreme Amoled 120hz, u",
-      "precio_ref": 1332.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "notebook acer nitro v 15 rtx 4050 i5",
-      "nombre": "Notebook Acer Nitro V 15 RTX 4050 i5 16GB 512GB SSD Win 11 ANV15-52-51E4",
-      "precio_ref": 9080.67,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "apple iphone 15 128 gb azul",
-      "nombre": "Apple iPhone 15 (128 GB) — Azul",
-      "precio_ref": 3799.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "tramontina panela de pressao vancouver effect em aluminio",
-      "nombre": "Tramontina Panela de Pressão Vancouver Effect em Alumínio com Revestimento Interno e Externo em Antiaderente Starflon Max Pre",
-      "precio_ref": 156.95,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "samsung tablet galaxy tab s11 wifi 256gb 12gb",
-      "nombre": "Samsung Tablet Galaxy Tab S11 Wifi, 256GB, 12GB RAM, Tela 11\", Galaxy AI, S Pen e Capa Teclado Inclusas",
-      "precio_ref": 5521.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "monitor gamer aoc agon g50 24 144hz 0",
-      "nombre": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
-      "precio_ref": 619.99,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "controle sem fio playstation dualsensetm branco",
-      "nombre": "Controle sem fio PlayStation DualSense™ – Branco",
-      "precio_ref": 399.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "tablet vaio tl10 4gb ram 64gb 4g teclado",
-      "nombre": "Tablet VAIO TL10 4GB RAM 64GB, 4G, Teclado Magnético, Tela 10.4” 2K PRETO",
-      "precio_ref": 1299.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "lg ultragear monitor gamer 27 ips 144hz nativo",
-      "nombre": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto -",
-      "precio_ref": 699.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
-    },
-    {
-      "busqueda": "notebook dell inspiron i15 i1300 a30p 15 6",
-      "nombre": "Notebook Dell Inspiron I15-I1300-A30P 15.6\" Full HD 13ª Gen Intel Core i5 8GB 512GB SSD Win 11 Preto Carbono",
-      "precio_ref": 4999.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "jogo de panelas ceramic life smart plus 6",
@@ -417,7 +217,207 @@
       "precio_ref": 370.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "liquidificador 1400 full oster preto 3 2l 127v",
+      "nombre": "Liquidificador 1400 Full Oster Preto 3,2L - 127V",
+      "precio_ref": 184.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
+      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera Tripla de até 50MP OIS, Selfie de 12MP Video HDR, IP68, Tela Super AMOLE",
+      "precio_ref": 1998.89,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
+      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Preto",
+      "precio_ref": 5099.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "panela de pressao eletrica electrolux digital 127 volts",
+      "nombre": "Panela de Pressão Elétrica Electrolux, Digital, 127 volts, 6L | Painel digital 15 receitas pré-programadas 3 níveis de pressã",
+      "precio_ref": 479.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "philips walita fritadeira airfryer serie 1000 xl 6",
+      "nombre": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V | Até 90% Menos Óleo – tecnologia RapidAir, 12 modos de pr",
+      "precio_ref": 315.68,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "notebook lenovo ideapad slim 3 15 3 touch",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Touch Screen - Luna Grey - Intel Core i5-13420H, 8GB RAM, 512GB SSD, Windows 11",
+      "precio_ref": 4899.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "tablet huawei matepad se 11 4 128gb tela",
+      "nombre": "Tablet, HUAWEI MatePad SE 11, 4+128GB, Tela HUAWEI FullView de 11\" para Conforto Visual，Superbateria de 7700 mAh 22,5W，Câmera",
+      "precio_ref": 969.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g15 256gb 4gb ram 8gb",
+      "nombre": "Smartphone Motorola Moto g15-256GB 4GB RAM+8GB Ram Boost e Camera 50MP com AI e Night Vision Bateria de 5200 mAh Tela FHD+ 6.",
+      "precio_ref": 1099.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "samsung galaxy book4 intel coretm i3 1315u windows",
+      "nombre": "Samsung Galaxy Book4 Intel® Core™ i3-1315U, Windows 11 Home, 8GB, 256GB SSD, UHD Graphics, 15.6'' Full HD LED, 1.55kg*.",
+      "precio_ref": 3699.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "batedeira planetaria oster bowl inox iii 127v",
+      "nombre": "Batedeira Planetária Oster Bowl Inox III - 127V",
+      "precio_ref": 444.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "apple 2025 ipad wi fi 128 gb prateado",
+      "nombre": "Apple 2025 iPad (Wi-Fi, 128 GB) - Prateado (A16) | Wi-Fi",
+      "precio_ref": 5204.87,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "tablet infantil positivo vision tab 7 minions octa",
+      "nombre": "Tablet Infantil Positivo Vision Tab 7 Minions - Octa-Core 3GB RAM 64GB Armazenamento, Tela 7\" IPS, Bateria 3100mAh, Android 1",
+      "precio_ref": 509.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "notebook yoga slim 7i intel core ultra 5",
+      "nombre": "Notebook Yoga Slim 7i Intel Core Ultra 5, 16GB, 512GB SSD Intel Arc Graphics, 14\" OLED, W11, 1.39kg, 83GM0003BR",
+      "precio_ref": 823412.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "samsung tablet galaxy tab s10 lite 5g 256gb",
+      "nombre": "Samsung Tablet Galaxy Tab S10 Lite 5G, 256GB, 8GB RAM, Tela 10.9\", S Pen e Capa Smartbook Cover Inclusas",
+      "precio_ref": 2799.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g67 5g 128gb 4gb ram",
+      "nombre": "Smartphone Motorola Moto G67 5G - 128GB 4GB RAM + 8GB RAM Boost camera 50MP Sony Lytia 600, tela 1.5K extreme Amoled 120hz, u",
+      "precio_ref": 1332.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "notebook acer nitro v 15 rtx 4050 i5",
+      "nombre": "Notebook Acer Nitro V 15 RTX 4050 i5 16GB 512GB SSD Win 11 ANV15-52-51E4",
+      "precio_ref": 9080.67,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "apple iphone 15 128 gb azul",
+      "nombre": "Apple iPhone 15 (128 GB) — Azul",
+      "precio_ref": 3799.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "tramontina panela de pressao vancouver effect em aluminio",
+      "nombre": "Tramontina Panela de Pressão Vancouver Effect em Alumínio com Revestimento Interno e Externo em Antiaderente Starflon Max Pre",
+      "precio_ref": 156.95,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "samsung tablet galaxy tab s11 wifi 256gb 12gb",
+      "nombre": "Samsung Tablet Galaxy Tab S11 Wifi, 256GB, 12GB RAM, Tela 11\", Galaxy AI, S Pen e Capa Teclado Inclusas",
+      "precio_ref": 5521.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon g50 24 144hz 0",
+      "nombre": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
+      "precio_ref": 619.99,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "controle sem fio playstation dualsensetm branco",
+      "nombre": "Controle sem fio PlayStation DualSense™ – Branco",
+      "precio_ref": 399.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "tablet vaio tl10 4gb ram 64gb 4g teclado",
+      "nombre": "Tablet VAIO TL10 4GB RAM 64GB, 4G, Teclado Magnético, Tela 10.4” 2K PRETO",
+      "precio_ref": 1299.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "lg ultragear monitor gamer 27 ips 144hz nativo",
+      "nombre": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto -",
+      "precio_ref": 699.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "notebook dell inspiron i15 i1300 a30p 15 6",
+      "nombre": "Notebook Dell Inspiron I15-I1300-A30P 15.6\" Full HD 13ª Gen Intel Core i5 8GB 512GB SSD Win 11 Preto Carbono",
+      "precio_ref": 4999.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
+    },
+    {
+      "busqueda": "electrolux purificador de agua gelada fria e natural",
+      "nombre": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel",
+      "precio_ref": 588.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "stanley garrafa termica quick flip black 710ml",
@@ -425,7 +425,7 @@
       "precio_ref": 159.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "smartphone xiaomi poco x8 pro preto 512gb 12gb",
@@ -433,7 +433,7 @@
       "precio_ref": 3199.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
@@ -441,7 +441,7 @@
       "precio_ref": 1176.46,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "samsung notebook galaxy book4 windows 11 home intel",
@@ -449,7 +449,7 @@
       "precio_ref": 4659.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "grand theft auto vi playstation 5",
@@ -457,7 +457,7 @@
       "precio_ref": 449.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "notebook gamer lenovo loq irx9 15 6 144hz",
@@ -465,7 +465,7 @@
       "precio_ref": 5099.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "tcl tablet tab 10l gen 3 64gb rom",
@@ -473,7 +473,7 @@
       "precio_ref": 909.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     },
     {
       "busqueda": "celular samsung galaxy s26 5g 256gb 12gb ram",
@@ -481,7 +481,7 @@
       "precio_ref": 4442.94,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-02T06:50:52+00:00"
+      "monitorizado_desde": "2026-12-02T06:58:08+00:00"
     }
   ]
 }
