@@ -5764,7 +5764,8 @@
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-02T19:08:59+00:00",
       "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
+      "estado": "ativo"
     },
     {
       "codigo": "MIMOTOP25",
@@ -5777,7 +5778,8 @@
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-02T13:33:58+00:00",
       "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
+      "estado": "ativo"
     },
     {
       "codigo": "MIMOTOP30",
@@ -5816,7 +5818,8 @@
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-02T13:33:58+00:00",
       "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
+      "estado": "ativo"
     },
     {
       "codigo": "CASAELUZ",
@@ -5831,5 +5834,6 @@
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
-  ]
+  ],
+  "revisado_em": "2026-12-03T00:02:15-03:00"
 }
