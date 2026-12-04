@@ -205,11 +205,6 @@
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
     },
-    "SUPERDESCONTO": {
-      "detectado_em": "2026-11-04T19:02:24+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 119h (> 24h)"
-    },
     "MELIOFF22": {
       "detectado_em": "2026-11-09T16:46:37+00:00",
       "publicado_em": null,
@@ -1085,11 +1080,6 @@
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
     },
-    "ECONOMIZE": {
-      "detectado_em": "2026-11-04T19:02:24+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 500h (> 24h)"
-    },
     "AVANT25": {
       "detectado_em": "2026-11-25T21:09:50+00:00",
       "publicado_em": null,
@@ -1625,11 +1615,6 @@
       "publicado_em": null,
       "motivo": "detectado hace 484h (> 24h)"
     },
-    "CHEGANDO": {
-      "detectado_em": "2026-11-04T15:44:01+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 711h (> 24h)"
-    },
     "PROMOTECHCASA": {
       "detectado_em": "2026-12-04T13:01:20+00:00",
       "publicado_em": null,
@@ -1649,7 +1634,12 @@
       "detectado_em": "2026-12-04T13:01:20+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
+    },
+    "SUPERVANTAGEM": {
+      "detectado_em": "2026-11-18T21:06:52+00:00",
+      "publicado_em": null,
+      "motivo": "detectado hace 383h (> 24h)"
     }
   },
-  "actualizado": "2026-12-04T15:35:29+00:00"
+  "actualizado": "2026-12-04T19:37:22+00:00"
 }
