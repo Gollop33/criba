@@ -35,21 +35,6 @@
       "link_corto": true,
       "motivo": "tanda"
     },
-    "CLICAR": {
-      "detectado_em": "2026-11-03T19:40:45+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "CHEGANDO": {
-      "detectado_em": "2026-11-03T19:40:45+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "PROMOHOJE": {
-      "detectado_em": "2026-11-03T19:03:42+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "SUPERVANTAGEM": {
       "detectado_em": "2026-11-04T14:04:07+00:00",
       "publicado_em": null,
@@ -1245,11 +1230,6 @@
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
     },
-    "PEGUESEUOFF": {
-      "detectado_em": "2026-11-03T19:03:42+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 549h (> 24h)"
-    },
     "OFFSEMPREML": {
       "detectado_em": "2026-11-19T13:04:12+00:00",
       "publicado_em": null,
@@ -1454,11 +1434,6 @@
       "detectado_em": "2026-11-27T11:01:01+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
-    },
-    "ESPECIAL": {
-      "detectado_em": "2026-11-03T19:03:42+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 576h (> 24h)"
     },
     "PROMOAGORA": {
       "detectado_em": "2026-11-26T13:10:39+00:00",
@@ -1674,7 +1649,37 @@
       "detectado_em": "2026-12-03T13:05:19+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
+    },
+    "AUTOMELI": {
+      "detectado_em": "2026-11-24T13:10:06+00:00",
+      "publicado_em": null,
+      "motivo": "detectado hace 228h (> 24h)"
+    },
+    "MOMENTOPROMO": {
+      "detectado_em": "2026-11-18T21:06:52+00:00",
+      "publicado_em": null,
+      "motivo": "detectado hace 364h (> 24h)"
+    },
+    "CASAMELI": {
+      "detectado_em": "2026-12-03T13:05:19+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "DESCONTODOML22": {
+      "detectado_em": "2026-12-03T13:30:42+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "OFFPRAVC30": {
+      "detectado_em": "2026-12-03T13:30:42+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "PEGAESSA30": {
+      "detectado_em": "2026-12-03T13:30:42+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
     }
   },
-  "actualizado": "2026-12-03T13:08:04+00:00"
+  "actualizado": "2026-12-04T00:44:38+00:00"
 }

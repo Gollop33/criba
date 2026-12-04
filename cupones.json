@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-03T22:23:15+00:00",
-  "total": 435,
+  "actualizado": "2026-12-04T00:42:08+00:00",
+  "total": 438,
   "fuentes": [
     "ML Oficial",
     "Telegram ML Afiliados"
@@ -4655,13 +4655,13 @@
     {
       "codigo": "SUPERPROMO35",
       "desconto": "35% OFF",
-      "compra_minima": "",
+      "compra_minima": "R$1",
       "limite": "R$500",
       "hasta": "2026-12-23",
       "categoria": "Geral",
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-11-26T13:15:38+00:00",
+      "detectado_em": "2026-12-03T17:04:38+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
       "estado": "ativo"
@@ -4817,13 +4817,13 @@
     {
       "codigo": "OFERTAJA35",
       "desconto": "35% OFF",
-      "compra_minima": "",
+      "compra_minima": "R$1",
       "limite": "R$500",
       "hasta": "2026-12-23",
       "categoria": "Geral",
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-11-28T00:01:27+00:00",
+      "detectado_em": "2026-12-03T17:04:38+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
       "estado": "ativo"
@@ -5857,6 +5857,45 @@
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-03T13:05:19+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "DESCONTODOML22",
+      "desconto": "22% OFF",
+      "compra_minima": "R$1",
+      "limite": "R$500",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-03T13:30:42+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "OFFPRAVC30",
+      "desconto": "30% OFF",
+      "compra_minima": "R$1",
+      "limite": "R$500",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-03T13:30:42+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "PEGAESSA30",
+      "desconto": "30% OFF",
+      "compra_minima": "R$1",
+      "limite": "R$500",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-03T13:30:42+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
