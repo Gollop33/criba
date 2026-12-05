@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-05T10:09:53+00:00",
-  "total": 442,
+  "actualizado": "2026-12-05T12:57:48+00:00",
+  "total": 444,
   "fuentes": [
     "ML Oficial",
     "Telegram ML Afiliados"
@@ -3061,14 +3061,14 @@
     },
     {
       "codigo": "OFERTAMELI",
-      "desconto": "18% OFF",
+      "desconto": "8% OFF",
       "compra_minima": "",
-      "limite": "R$60",
+      "limite": "R$100",
       "hasta": "",
-      "categoria": "Geral",
+      "categoria": "Tecnologia",
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-11-11T21:01:20+00:00",
+      "detectado_em": "2026-12-05T12:01:11+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     },
@@ -5948,6 +5948,32 @@
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-04T17:00:56+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "LARCONECTADO",
+      "desconto": "8% OFF",
+      "compra_minima": "",
+      "limite": "R$100",
+      "hasta": "",
+      "categoria": "Tecnologia",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-05T12:01:11+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "LEVEAGORA15",
+      "desconto": "15% OFF",
+      "compra_minima": "",
+      "limite": "R$500",
+      "hasta": "2026-12-30",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-05T12:01:11+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
