@@ -1,135 +1,15 @@
 {
-  "actualizado": "2026-12-06T15:44:14+00:00",
+  "actualizado": "2026-12-06T15:51:03+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "fralda turma da monica baby jumbo rn 36",
-      "nombre": "Fralda Turma da Mônica Baby Jumbo RN 36 Unidades | Proteção e conforto o dia todo – N 36",
-      "precio_ref": 19.79,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "adaptador usb bluetooth 5 0 para pc e",
-      "nombre": "Adaptador USB Bluetooth 5.0 para PC e Notebook, Receptor sem fio, Plug play | Mais praticidade e liberdade para conectar seus",
-      "precio_ref": 14.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "suporte para notebook e macbook em aluminio com",
-      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
-      "precio_ref": 16.7,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
-      "precio_ref": 25.4,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
-      "nombre": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades",
-      "precio_ref": 29.02,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "sensodyne creme dental branqueador extra fresh com fluor",
-      "nombre": "Sensodyne Creme Dental Branqueador Extra Fresh com Flúor, Leve 3 e Pague 2, Anti Tártaro, Contra Sensibilidade, 90g cada",
-      "precio_ref": 25.89,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "colgate total antitartaro creme dental com fluor 3",
-      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
-      "precio_ref": 22.32,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
-      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
-      "precio_ref": 19.8,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
-      "precio_ref": 19.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
     {
       "busqueda": "protetor diario carefree todo dia 80 unidades absorvente",
       "nombre": "Protetor Diário Carefree Todo Dia, 80 Unidades | Absorvente Externo, Respirável, Uso Diário, Sem Fragrância",
       "precio_ref": 20.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
-      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Clareador Dental Avançado",
-      "precio_ref": 16.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
-      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
-      "precio_ref": 10.54,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
-      "precio_ref": 14.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 13.94,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
-      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
-      "precio_ref": 17.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "oral b pasta de dente 3d white brilliant",
-      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
-      "precio_ref": 15.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
       "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
@@ -137,7 +17,111 @@
       "precio_ref": 19.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "colgate total antitartaro creme dental com fluor 3",
+      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
+      "precio_ref": 22.32,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
+      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
+      "precio_ref": 19.8,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
+      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Clareador Dental Avançado",
+      "precio_ref": 16.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
+      "precio_ref": 25.4,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
+      "precio_ref": 19.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
+      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+      "precio_ref": 10.54,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "oral b pasta de dente 3d white brilliant",
+      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
+      "precio_ref": 15.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
+      "precio_ref": 14.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
+      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
+      "precio_ref": 17.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "adaptador usb bluetooth 5 0 para pc e",
+      "nombre": "Adaptador USB Bluetooth 5.0 para PC e Notebook, Receptor sem fio, Plug play | Mais praticidade e liberdade para conectar seus",
+      "precio_ref": 14.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "suporte para notebook e macbook em aluminio com",
+      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
+      "precio_ref": 16.7,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 13.94,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "fralda turma da monica baby jumbo rn 36",
+      "nombre": "Fralda Turma da Mônica Baby Jumbo RN 36 Unidades | Proteção e conforto o dia todo – N 36",
+      "precio_ref": 19.79,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
       "busqueda": "integralmedica creatina em po hardcore 100 pura e",
@@ -145,7 +129,7 @@
       "precio_ref": 36.79,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
       "busqueda": "mochila lenovo casual b210 preta para notebook 15",
@@ -153,199 +137,7 @@
       "precio_ref": 62.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua acqua pure para",
-      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
-      "precio_ref": 78.78,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua para purificador electrolux",
-      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
-      "precio_ref": 50.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
-      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
-      "precio_ref": 52.39,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech pebble 2 m350s com",
-      "nombre": "Mouse sem fio Logitech Pebble 2 M350s com Clique Silencioso, Design Slim Ambidestro, Conexão Bluetooth e Pilha Inclusa - Graf",
-      "precio_ref": 93.27,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "copo termico 1 18l em aco inoxidavel com",
-      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Rosa Claro | Tampa antivazamento e isolamento a vácuo de pared",
-      "precio_ref": 47.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
-      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
-      "precio_ref": 37.8,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
-      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
-      "precio_ref": 49.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "adaptador usb wi fi 6 ax900 com bluetooth",
-      "nombre": "Adaptador USB Wi-Fi 6 AX900 com Bluetooth 5.4, 2 em 1, Dual Band, Dongle sem Fio para PC",
-      "precio_ref": 49.99,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "tramontina jogo de facas inox 4 pecas plenus",
-      "nombre": "Tramontina Jogo de Facas Inox 4 Peças Plenus Preto",
-      "precio_ref": 39.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "lyor frigideira de inducao em aluminio com revestimento",
-      "nombre": "LYOR - Frigideira de Indução em Alumínio com Revestimento Cerâmico Granilite Cinza 20cm",
-      "precio_ref": 65.08,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
-      "nombre": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testa",
-      "precio_ref": 45.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
-      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
-      "precio_ref": 68.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
-      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
-      "precio_ref": 69.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "fralda turma da monica baby mega p 62",
-      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
-      "precio_ref": 37.18,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 63.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
-      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
-      "precio_ref": 41.24,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "mondial liquidificador turbo power preto 550w 110v l",
-      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 110V - L-99 FB | 3 Velocidades",
-      "precio_ref": 90.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 49.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "sanduicheira eletrica cadence click 220v",
-      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
-      "precio_ref": 99.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
-      "nombre": "UGREEN Adaptador USB Bluetooth para PC, receptor Dongle Bluetooth 6.0 EDR & BLE, Plug & Play para Windows 11/10/8.1, para fon",
-      "precio_ref": 56.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "piracanjuba proforce 23g de proteinas zero lactose sabor",
-      "nombre": "Piracanjuba ProForce 23g de Proteínas Zero Lactose Sabor Cacau - 12 Unidades de 250ml",
-      "precio_ref": 96.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
-      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 110V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
-      "precio_ref": 39.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
-      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
-      "precio_ref": 82.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m240 com conexao bluetooth",
-      "nombre": "Mouse Sem Fio Logitech M240 com Conexão Bluetooth, Clique Silencioso, Design Ambidestro Compacto, Bateria de 18 Meses, Compat",
-      "precio_ref": 72.32,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
       "busqueda": "tp link switch gigabit de mesa com 5",
@@ -353,63 +145,7 @@
       "precio_ref": 88.0,
       "categoria": "Casa & Móveis",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
-      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
-      "precio_ref": 100.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "romantic crown mochila masculina de viagem para notebook",
-      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
-      "precio_ref": 93.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "mochila de viagem expansivel masculina feminina para notebook",
-      "nombre": "Mochila de Viagem Expansivel Masculina Feminina Para Notebook",
-      "precio_ref": 102.58,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
-      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
-      "precio_ref": 34.98,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "philips oneblade qp220 51 laminas de reposicao masculinas",
-      "nombre": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
-      "precio_ref": 99.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "jbl fone de ouvido in ear c50hi preto",
-      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
-      "precio_ref": 45.47,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
-    },
-    {
-      "busqueda": "creatina pura 300g dark lab pote monohidratada 100",
-      "nombre": "Creatina Pura, 300g, Dark Lab, Pote, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
-      "precio_ref": 39.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
       "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
@@ -417,15 +153,39 @@
       "precio_ref": 69.75,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
-      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
-      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
-      "precio_ref": 42.6,
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 78.78,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "mondial liquidificador turbo power preto 550w 110v l",
+      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 110V - L-99 FB | 3 Velocidades",
+      "precio_ref": 90.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
+      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
+      "precio_ref": 52.39,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "tramontina jogo de facas inox 4 pecas plenus",
+      "nombre": "Tramontina Jogo de Facas Inox 4 Peças Plenus Preto",
+      "precio_ref": 39.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
       "busqueda": "chaleira eletrica 2 litros inox cor aco 110v",
@@ -433,7 +193,119 @@
       "precio_ref": 34.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
+      "nombre": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testa",
+      "precio_ref": 45.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "philips oneblade qp220 51 laminas de reposicao masculinas",
+      "nombre": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
+      "precio_ref": 99.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
+      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
+      "precio_ref": 41.24,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "piracanjuba proforce 23g de proteinas zero lactose sabor",
+      "nombre": "Piracanjuba ProForce 23g de Proteínas Zero Lactose Sabor Cacau - 12 Unidades de 250ml",
+      "precio_ref": 96.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
+      "nombre": "UGREEN Adaptador USB Bluetooth para PC, receptor Dongle Bluetooth 6.0 EDR & BLE, Plug & Play para Windows 11/10/8.1, para fon",
+      "precio_ref": 56.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
+      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
+      "precio_ref": 69.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "copo termico 1 18l em aco inoxidavel com",
+      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Rosa Claro | Tampa antivazamento e isolamento a vácuo de pared",
+      "precio_ref": 47.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "sanduicheira eletrica cadence click 220v",
+      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
+      "precio_ref": 99.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 49.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua para purificador electrolux",
+      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+      "precio_ref": 50.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
+      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
+      "precio_ref": 82.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "creatina pura 300g dark lab pote monohidratada 100",
+      "nombre": "Creatina Pura, 300g, Dark Lab, Pote, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
+      "precio_ref": 39.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
+      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
+      "precio_ref": 42.6,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m240 com conexao bluetooth",
+      "nombre": "Mouse Sem Fio Logitech M240 com Conexão Bluetooth, Clique Silencioso, Design Ambidestro Compacto, Bateria de 18 Meses, Compat",
+      "precio_ref": 72.32,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
       "busqueda": "tp link archer t2u nano adaptador wi fi",
@@ -441,39 +313,151 @@
       "precio_ref": 77.5,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
-      "busqueda": "tramontina pipoqueira loreto em aluminio com revestimento em",
-      "nombre": "Tramontina Pipoqueira Loreto em Alumínio com Revestimento em Antiaderente Starflon Max Vermelho 20 cm 3,5 L",
-      "precio_ref": 101.91,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "lyor frigideira de inducao em aluminio com revestimento",
+      "nombre": "LYOR - Frigideira de Indução em Alumínio com Revestimento Cerâmico Granilite Cinza 20cm",
+      "precio_ref": 65.08,
+      "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
-      "busqueda": "smartphone motorola moto g67 5g 128gb 4gb ram",
-      "nombre": "Smartphone Motorola Moto G67 5G - 128GB 4GB RAM + 8GB RAM Boost camera 50MP Sony Lytia 600, tela 1.5K extreme Amoled 120hz, u",
-      "precio_ref": 1329.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "romantic crown mochila masculina de viagem para notebook",
+      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
+      "precio_ref": 93.99,
+      "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
-      "busqueda": "smartphone motorola moto g37 5g 64gb 4gb ram",
-      "nombre": "Smartphone Motorola Moto G37 5G - 64GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.7",
-      "precio_ref": 887.78,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "mouse sem fio logitech pebble 2 m350s com",
+      "nombre": "Mouse sem fio Logitech Pebble 2 M350s com Clique Silencioso, Design Slim Ambidestro, Conexão Bluetooth e Pilha Inclusa - Graf",
+      "precio_ref": 93.27,
+      "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
-      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
-      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
-      "precio_ref": 1044.0,
+      "busqueda": "fralda turma da monica baby mega p 62",
+      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
+      "precio_ref": 37.18,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
+      "nombre": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades",
+      "precio_ref": 29.02,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 63.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "jbl fone de ouvido in ear c50hi preto",
+      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
+      "precio_ref": 45.47,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
+      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 110V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
+      "precio_ref": 39.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "sensodyne creme dental branqueador extra fresh com fluor",
+      "nombre": "Sensodyne Creme Dental Branqueador Extra Fresh com Flúor, Leve 3 e Pague 2, Anti Tártaro, Contra Sensibilidade, 90g cada",
+      "precio_ref": 25.89,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
+      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
+      "precio_ref": 34.98,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "adaptador usb wi fi 6 ax900 com bluetooth",
+      "nombre": "Adaptador USB Wi-Fi 6 AX900 com Bluetooth 5.4, 2 em 1, Dual Band, Dongle sem Fio para PC",
+      "precio_ref": 49.99,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
+      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
+      "precio_ref": 100.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
+      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
+      "precio_ref": 68.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
+      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+      "precio_ref": 37.8,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
+      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
+      "precio_ref": 49.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g15 256gb 4gb ram 8gb",
+      "nombre": "Smartphone Motorola Moto g15-256GB 4GB RAM+8GB Ram Boost e Camera 50MP com AI e Night Vision Bateria de 5200 mAh Tela FHD+ 6.",
+      "precio_ref": 1099.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech mx master 4 com",
+      "nombre": "Mouse sem fio Logitech MX Master 4 com o Desempenho avançado e a Sensação tátil do Haptic feedback, Design ergonômico, Rolage",
+      "precio_ref": 79990.0,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s25 5g 256gb 12gb ram",
+      "nombre": "Celular Samsung Galaxy S25 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de 6.2\", Prata",
+      "precio_ref": 3887.78,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     },
     {
       "busqueda": "monitor brx 20 led 75hz hdmi vga preto",
@@ -481,7 +465,23 @@
       "precio_ref": 199.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T15:44:14+00:00"
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g67 5g 128gb 4gb ram",
+      "nombre": "Smartphone Motorola Moto G67 5G - 128GB 4GB RAM + 8GB RAM Boost camera 50MP Sony Lytia 600, tela 1.5K extreme Amoled 120hz, u",
+      "precio_ref": 1329.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g37 5g 64gb 4gb ram",
+      "nombre": "Smartphone Motorola Moto G37 5G - 64GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.7",
+      "precio_ref": 887.78,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T15:51:03+00:00"
     }
   ]
 }
