@@ -1,31 +1,23 @@
 {
-  "actualizado": "2026-12-06T02:16:36+00:00",
+  "actualizado": "2026-12-06T02:23:36+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
+    {
+      "busqueda": "pinho sol desinfetante naturals lavanda e melaleuca 1",
+      "nombre": "Pinho Sol Desinfetante Naturals Lavanda E Melaleuca 1 75L | Extratos Naturais de Lavanda e Melaleuca",
+      "precio_ref": 18.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
     {
       "busqueda": "limpador perfumado veja buque do cerrado 2l buque",
       "nombre": "Limpador Perfumado Veja Buquê do Cerrado 2L | Buquê do cerrado embalagem gigante",
       "precio_ref": 11.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "finish detergente para lava loucas em po 700g",
-      "nombre": "Finish Detergente para Lava Louças em pó 700g",
-      "precio_ref": 29.59,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
-      "nombre": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
-      "precio_ref": 13.52,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
@@ -33,23 +25,15 @@
       "precio_ref": 19.8,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
-      "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
-      "nombre": "Kädi Areia Biodegradavel, Grãos Finos 4Kg Milho e Mandioca",
-      "precio_ref": 31.99,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
+      "nombre": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
+      "precio_ref": 13.52,
+      "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "pinho sol desinfetante naturals lavanda e melaleuca 1",
-      "nombre": "Pinho Sol Desinfetante Naturals Lavanda E Melaleuca 1 75L | Extratos Naturais de Lavanda e Melaleuca",
-      "precio_ref": 18.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "esponja scotch brite nao risca c 3 azul",
@@ -57,15 +41,15 @@
       "precio_ref": 7.9,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
-      "busqueda": "whiskas racao carne gatos adultos 2 7 kg",
-      "nombre": "WHISKAS Ração Carne Gatos Adultos 2,7 kg",
-      "precio_ref": 32.79,
-      "categoria": "Pet Shop",
+      "busqueda": "finish detergente para lava loucas em po 700g",
+      "nombre": "Finish Detergente para Lava Louças em pó 700g",
+      "precio_ref": 29.59,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "ype detergente clear 5l detergente liquido",
@@ -73,7 +57,7 @@
       "precio_ref": 24.24,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "kit 2 tapetes banheiro microfibra antiderrapante absorvente 58",
@@ -81,7 +65,7 @@
       "precio_ref": 26.45,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "cif limpador especialista derrete gordura 500 ml",
@@ -89,7 +73,7 @@
       "precio_ref": 16.83,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "suporte para notebook e macbook em aluminio com",
@@ -97,7 +81,7 @@
       "precio_ref": 16.7,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "sanremo rodo plastico para pia de 14cm cor",
@@ -105,335 +89,7 @@
       "precio_ref": 5.24,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
-      "nombre": "NexGard Spectra Antipulgas e Vermífugo para Cães de 7,6 a 15 kg - 1 Tablete Mastigável",
-      "precio_ref": 64.88,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "finish powerball detergente para lava loucas em tabletes",
-      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
-      "precio_ref": 45.54,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
-      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
-      "precio_ref": 59.49,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "heystop bolsa rigida para nintendo switch 2 estojo",
-      "nombre": "HEYSTOP Bolsa Rígida para Nintendo Switch 2, Estojo de Viagem Preto | Rígida, resistente a impactos, compatível com Nintendo",
-      "precio_ref": 69.99,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "headset gamer havit h2232d rgb com microfone falante",
-      "nombre": "Headset Gamer Havit H2232d, RGB, com Microfone, Falante de 50mm | Conector 3.5mm, Cabo USB para Iluminação",
-      "precio_ref": 83.0,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "pack nestle purina friskies racao umida para gatos",
-      "nombre": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Carne Ao Molho - Com 15 Sachês 85g",
-      "precio_ref": 35.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "death stranding edicao padrao playstation 4",
-      "nombre": "Death Stranding - Edição Padrão - PlayStation 4",
-      "precio_ref": 59.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "racao special dog carne 15kg",
-      "nombre": "Ração Special Dog Carne 15Kg",
-      "precio_ref": 88.8,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "mochila lenovo casual b210 preta para notebook 15",
-      "nombre": "Mochila Lenovo Casual B210 Preta para Notebook 15,6\" - GX40Q17225",
-      "precio_ref": 62.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "antipulgas e vermifugo em tablete para caes nexgard",
-      "nombre": "Antipulgas e Vermífugo em Tablete para Cães NexGard, 1 Tablete | Spectra, 15,1 a 30kg",
-      "precio_ref": 85.33,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "quatree racao para caes adultos carne 15kg alimentacao",
-      "nombre": "Quatree Ração para Cães Adultos Carne 15kg | Alimentação completa para cães adultos de todas as raças.",
-      "precio_ref": 104.7,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "ferro de passar roupas black decker automatico seco",
-      "nombre": "Ferro De Passar Roupas Black Decker Automático Seco 1200w | Metálico Preto",
-      "precio_ref": 89.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
-      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
-      "precio_ref": 45.24,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "lyor tapete de pedra diatomita para banheiro cinza",
-      "nombre": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm | Secagem rápida, super absorvente, diatomita antiderrapante",
-      "precio_ref": 47.65,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache carne ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 51.29,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech pebble 2 m350s com",
-      "nombre": "Mouse sem fio Logitech Pebble 2 M350s com Clique Silencioso, Design Slim Ambidestro, Conexão Bluetooth e Pilha Inclusa - Graf",
-      "precio_ref": 93.27,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
-      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
-      "precio_ref": 52.18,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "mochila de viagem expansivel masculina feminina para notebook",
-      "nombre": "Mochila de Viagem Expansivel Masculina Feminina Para Notebook",
-      "precio_ref": 102.58,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido sem fio tws tat1109bk",
-      "nombre": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAT1109BK/00, Bluetooth, Com Microfone, Até 24 horas de bateria, Preto",
-      "precio_ref": 109.0,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "pack racao umida pedigree sache carne ao molho",
-      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
-      "precio_ref": 43.89,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "mouse gamer redragon predator m612 rgb preto",
-      "nombre": "Mouse Gamer Redragon Predator M612-RGB, Preto",
-      "precio_ref": 79.99,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 49.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "the last of us hits playstation 4",
-      "nombre": "The Last Of Us Hits - PlayStation 4",
-      "precio_ref": 59.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "god of war hits playstation 4",
-      "nombre": "God Of War Hits - PlayStation 4",
-      "precio_ref": 59.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache frango ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos 85 g - 20 unidades",
-      "precio_ref": 51.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
-      "nombre": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
-      "precio_ref": 99.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "32 in1 case estojo para nintendo switch oled",
-      "nombre": "32 in1 Case Estojo Para Nintendo Switch Oled Acessórios Capa Protetora Para Com Compartimentos Bolsa Perfeita Para Viagens Es",
-      "precio_ref": 89.99,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m240 com conexao bluetooth",
-      "nombre": "Mouse Sem Fio Logitech M240 com Conexão Bluetooth, Clique Silencioso, Design Ambidestro Compacto, Bateria de 18 Meses, Compat",
-      "precio_ref": 72.32,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
-      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
-      "precio_ref": 82.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
-      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
-      "precio_ref": 50.73,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "romantic crown mochila masculina de viagem para notebook",
-      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
-      "precio_ref": 93.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "ghost of tsushima edicao padrao playstation 4",
-      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
-      "precio_ref": 59.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
-      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
-      "precio_ref": 41.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "god of war iii remasterizado hits playstation 4",
-      "nombre": "God Of War III Remasterizado Hits PlayStation 4",
-      "precio_ref": 59.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "eliminador de odores liquido para pets wap cereja",
-      "nombre": "Eliminador de Odores Líquido para Pets WAP, Cereja e Avelã, 1 litro | Neutralizador de Odores com fragrância",
-      "precio_ref": 52.16,
-      "categoria": "Perfumes & Fragrâncias",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "flash limp mop giratorio fit balde 8 litros",
-      "nombre": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
-      "precio_ref": 39.59,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "tapete higienico descartavel para caes blue premium 30",
-      "nombre": "Tapete Higiênico Descartável para Cães Blue Premium, 30 Unidades",
-      "precio_ref": 62.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
-      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
-      "precio_ref": 36.73,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "jbl fone de ouvido in ear c50hi preto",
-      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
-      "precio_ref": 44.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "finish advanced detergente para lava loucas em po",
-      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "precio_ref": 41.09,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
-    },
-    {
-      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
-      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
-      "precio_ref": 54.63,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "nexgard antipulgas e carrapatos para caes de 4",
@@ -441,7 +97,327 @@
       "precio_ref": 56.67,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "mochila lenovo casual b210 preta para notebook 15",
+      "nombre": "Mochila Lenovo Casual B210 Preta para Notebook 15,6\" - GX40Q17225",
+      "precio_ref": 62.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "mouse gamer redragon predator m612 rgb preto",
+      "nombre": "Mouse Gamer Redragon Predator M612-RGB, Preto",
+      "precio_ref": 79.99,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "death stranding edicao padrao playstation 4",
+      "nombre": "Death Stranding - Edição Padrão - PlayStation 4",
+      "precio_ref": 59.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
+      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
+      "precio_ref": 54.63,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech pebble 2 m350s com",
+      "nombre": "Mouse sem fio Logitech Pebble 2 M350s com Clique Silencioso, Design Slim Ambidestro, Conexão Bluetooth e Pilha Inclusa - Graf",
+      "precio_ref": 93.27,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "flash limp mop giratorio fit balde 8 litros",
+      "nombre": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
+      "precio_ref": 39.59,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
+      "nombre": "NexGard Spectra Antipulgas e Vermífugo para Cães de 7,6 a 15 kg - 1 Tablete Mastigável",
+      "precio_ref": 64.88,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "quatree racao para caes adultos carne 15kg alimentacao",
+      "nombre": "Quatree Ração para Cães Adultos Carne 15kg | Alimentação completa para cães adultos de todas as raças.",
+      "precio_ref": 104.7,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "god of war hits playstation 4",
+      "nombre": "God Of War Hits - PlayStation 4",
+      "precio_ref": 59.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "finish powerball detergente para lava loucas em tabletes",
+      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
+      "precio_ref": 45.54,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
+      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
+      "precio_ref": 36.73,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "lyor tapete de pedra diatomita para banheiro cinza",
+      "nombre": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm | Secagem rápida, super absorvente, diatomita antiderrapante",
+      "precio_ref": 47.65,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
+      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
+      "precio_ref": 41.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "pack racao umida whiskas sache carne ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "precio_ref": 51.29,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "racao special dog carne 15kg",
+      "nombre": "Ração Special Dog Carne 15Kg",
+      "precio_ref": 88.8,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
+      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
+      "precio_ref": 82.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "pack racao umida pedigree sache carne ao molho",
+      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
+      "precio_ref": 43.89,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "the last of us hits playstation 4",
+      "nombre": "The Last Of Us Hits - PlayStation 4",
+      "precio_ref": 59.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 49.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "heystop bolsa rigida para nintendo switch 2 estojo",
+      "nombre": "HEYSTOP Bolsa Rígida para Nintendo Switch 2, Estojo de Viagem Preto | Rígida, resistente a impactos, compatível com Nintendo",
+      "precio_ref": 69.99,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "32 in1 case estojo para nintendo switch oled",
+      "nombre": "32 in1 Case Estojo Para Nintendo Switch Oled Acessórios Capa Protetora Para Com Compartimentos Bolsa Perfeita Para Viagens Es",
+      "precio_ref": 89.99,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "eliminador de odores liquido para pets wap cereja",
+      "nombre": "Eliminador de Odores Líquido para Pets WAP, Cereja e Avelã, 1 litro | Neutralizador de Odores com fragrância",
+      "precio_ref": 52.16,
+      "categoria": "Perfumes & Fragrâncias",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
+      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
+      "precio_ref": 50.73,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "god of war iii remasterizado hits playstation 4",
+      "nombre": "God Of War III Remasterizado Hits PlayStation 4",
+      "precio_ref": 59.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m240 com conexao bluetooth",
+      "nombre": "Mouse Sem Fio Logitech M240 com Conexão Bluetooth, Clique Silencioso, Design Ambidestro Compacto, Bateria de 18 Meses, Compat",
+      "precio_ref": 72.32,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "jbl fone de ouvido in ear c50hi preto",
+      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
+      "precio_ref": 44.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
+      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
+      "precio_ref": 45.24,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "romantic crown mochila masculina de viagem para notebook",
+      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
+      "precio_ref": 93.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "mochila de viagem expansivel masculina feminina para notebook",
+      "nombre": "Mochila de Viagem Expansivel Masculina Feminina Para Notebook",
+      "precio_ref": 102.58,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
+      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
+      "precio_ref": 52.18,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "whiskas racao carne gatos adultos 2 7 kg",
+      "nombre": "WHISKAS Ração Carne Gatos Adultos 2,7 kg",
+      "precio_ref": 32.79,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "headset gamer havit h2232d rgb com microfone falante",
+      "nombre": "Headset Gamer Havit H2232d, RGB, com Microfone, Falante de 50mm | Conector 3.5mm, Cabo USB para Iluminação",
+      "precio_ref": 83.0,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "pack nestle purina friskies racao umida para gatos",
+      "nombre": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Carne Ao Molho - Com 15 Sachês 85g",
+      "precio_ref": 35.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "antipulgas e vermifugo em tablete para caes nexgard",
+      "nombre": "Antipulgas e Vermífugo em Tablete para Cães NexGard, 1 Tablete | Spectra, 15,1 a 30kg",
+      "precio_ref": 85.33,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
+      "nombre": "Kädi Areia Biodegradavel, Grãos Finos 4Kg Milho e Mandioca",
+      "precio_ref": 31.99,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "ferro de passar roupas black decker automatico seco",
+      "nombre": "Ferro De Passar Roupas Black Decker Automático Seco 1200w | Metálico Preto",
+      "precio_ref": 89.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "ghost of tsushima edicao padrao playstation 4",
+      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
+      "precio_ref": 59.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
+      "nombre": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
+      "precio_ref": 99.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "tapete higienico descartavel para caes blue premium 30",
+      "nombre": "Tapete Higiênico Descartável para Cães Blue Premium, 30 Unidades",
+      "precio_ref": 62.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
+      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
+      "precio_ref": 59.49,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
       "busqueda": "garrafa de tinta original epson ecotank t544 preto",
@@ -449,39 +425,63 @@
       "precio_ref": 49.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
-      "busqueda": "samsung notebook galaxy book4 windows 11 home intel",
-      "nombre": "Samsung Notebook Galaxy Book4, Windows 11 Home, Intel® Core™ i5, 16GB, 512GB SSD, 15.6'' Full HD LED, 1.55 kg - Grafite",
-      "precio_ref": 4549.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "finish advanced detergente para lava loucas em po",
+      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+      "precio_ref": 41.09,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
-      "busqueda": "whiskas racao whiskas para gatos adultos castrados sabor",
-      "nombre": "whiskas Ração Whiskas Para Gatos Adultos Castrados Sabor Carne - 10,1Kg",
-      "precio_ref": 130.9,
+      "busqueda": "pack racao umida whiskas sache frango ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos 85 g - 20 unidades",
+      "precio_ref": 51.0,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
-      "busqueda": "headset gamer sem fio redragon zeus pro preto",
-      "nombre": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
-      "precio_ref": 299.0,
-      "categoria": "Periféricos & Setup Gamer",
+      "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
+      "nombre": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0.5ms IPS HDR10 Base Ajustável Q27G4F",
+      "precio_ref": 1199.0,
+      "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     },
     {
-      "busqueda": "playstation5 slim digital 825gb pacote astro bot e",
-      "nombre": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7",
-      "precio_ref": 4599.0,
+      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
+      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
+      "precio_ref": 120.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "tablet xiaomi pad 7 28 4 cm 8",
+      "nombre": "Tablet Xiaomi Pad 7, 28,4 cm, 8 + 256 GB, tela 3,2K 144Hz, Snapdragon 7+ Gen 3, bateria de 8850 mAh, carregamento rápido de 4",
+      "precio_ref": 2550.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "apple iphone 17 de 256 gb preto",
+      "nombre": "Apple iPhone 17 de 256 GB — Preto",
+      "precio_ref": 6221.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
+    },
+    {
+      "busqueda": "base de carregamento do dualsense playstation 5",
+      "nombre": "Base De Carregamento Do Dualsense - PlayStation 5",
+      "precio_ref": 189.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-06T02:16:36+00:00"
+      "monitorizado_desde": "2026-12-06T02:23:36+00:00"
     }
   ]
 }
