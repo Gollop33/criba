@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-06T17:17:18+00:00",
-  "total": 444,
+  "actualizado": "2026-12-06T19:01:42+00:00",
+  "total": 447,
   "fuentes": [
     "ML Oficial",
     "Telegram ML Afiliados"
@@ -4012,14 +4012,14 @@
     },
     {
       "codigo": "OFFSEMPREML",
-      "desconto": "10% OFF",
+      "desconto": "8% OFF",
       "compra_minima": "R$79",
       "limite": "R$100",
       "hasta": "",
-      "categoria": "Geral",
+      "categoria": "Tecnologia",
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-11-19T13:04:12+00:00",
+      "detectado_em": "2026-12-06T12:01:08+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     },
@@ -5977,6 +5977,45 @@
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
       "estado": "ativo"
+    },
+    {
+      "codigo": "PROMOTECH",
+      "desconto": "8% OFF",
+      "compra_minima": "",
+      "limite": "R$100",
+      "hasta": "",
+      "categoria": "Tecnologia",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-06T12:01:08+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "VALEAGORA15",
+      "desconto": "15% OFF",
+      "compra_minima": "",
+      "limite": "R$500",
+      "hasta": "2026-12-30",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-06T12:01:08+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "OFERTAJA15",
+      "desconto": "15% OFF",
+      "compra_minima": "",
+      "limite": "R$500",
+      "hasta": "2026-12-30",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-06T12:01:08+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
   ]
 }
