@@ -178419,3 +178419,208 @@
 [2026-12-07 10:43:44] [AGENTE-AMAZON] Amazon Pelando: 0 ofertas reales | descartadas: 2 campañas, 0 sin ficha, 2 sin precio legible, 1 duplicadas
 [2026-12-07 10:43:44] [AGENTE-AMAZON] Cosechando Bestsellers y ofertas de categorías Amazon...
 [2026-12-07 10:43:46] [AGENTE-AMAZON] Amazon direct: 0 ofertas cosechadas | categorias OK 0/1 | HTTP {503: 1}
+[2026-12-07 10:46:34] [CUPONS_ML] Consultando página oficial https://www.mercadolivre.com.br/cupons (Cookie presente: True)...
+[2026-12-07 10:46:35] [CUPONS_ML] Página oficial cargada pero no se detectaron cupones en el DOM/estado.
+[2026-12-07 10:46:35] [CUPONS_ML] Utilizando fallback de Pelando para Mercado Livre...
+[2026-12-07 10:46:35] [CUPONS_ML] Ejecutando fallback en Pelando: https://www.pelando.com.br/cupons-de-descontos/mercado-livre...
+[2026-12-07 10:46:35] [CUPONS_ML] Pelando retornó status HTTP 403
+[2026-12-07 10:46:35] [CUPONS_ML] Limpieza completada: 0 vencidos eliminados, 0 marcados vigente=false.
+[2026-12-07 10:46:35] [CUPONS_ML] Cupones ML actualizados: 0 nuevos, 0 refrescados.
+[2026-12-07 10:46:35] [CUPONS_ML] Total cupones en cupones.json: 445
+[2026-12-07 10:46:35] [PELANDO] Scraping Amazon (https://www.pelando.com.br/cupons-de-descontos/amazon)
+[2026-12-07 10:46:39] [PELANDO]   Falha ao acessar Amazon
+[2026-12-07 10:46:41] [PELANDO] Scraping KaBuM! (https://www.pelando.com.br/cupons-de-descontos/kabum)
+[2026-12-07 10:46:45] [PELANDO]   Falha ao acessar KaBuM!
+[2026-12-07 10:46:47] [PELANDO] Scraping Mercado Livre (https://www.pelando.com.br/cupons-de-descontos/mercado-livre)
+[2026-12-07 10:46:51] [PELANDO]   Falha ao acessar Mercado Livre
+[2026-12-07 10:46:53] [PELANDO] Scraping Shopee (https://www.pelando.com.br/cupons-de-descontos/shopee)
+[2026-12-07 10:46:57] [PELANDO]   Falha ao acessar Shopee
+[2026-12-07 10:46:59] [PELANDO] Scraping Magazine Luiza (https://www.pelando.com.br/cupons-de-descontos/magalu)
+[2026-12-07 10:47:04] [PELANDO]   Falha ao acessar Magazine Luiza
+[2026-12-07 10:47:06] [PELANDO] Scraping AliExpress (https://www.pelando.com.br/cupons-de-descontos/aliexpress)
+[2026-12-07 10:47:10] [PELANDO]   Falha ao acessar AliExpress
+[2026-12-07 10:47:12] [PELANDO] Scraping Pichau (https://www.pelando.com.br/cupons-de-descontos/pichau)
+[2026-12-07 10:47:16] [PELANDO]   Falha ao acessar Pichau
+[2026-12-07 10:47:18] [PELANDO] Scraping Terabyte Shop (https://www.pelando.com.br/cupons-de-descontos/terabyte)
+[2026-12-07 10:47:22] [PELANDO]   Falha ao acessar Terabyte Shop
+[2026-12-07 10:47:24] [PELANDO] Completado: 0 Pelando + 445 manuales = 445 total
+[2026-12-07 10:47:24] [AGENTE-ML] Consultando API oficial de Mercado Libre...
+[2026-12-07 10:47:27] [AGENTE-ML] API ML: 0 ofertas obtenidas
+[2026-12-07 10:47:27] [AGENTE-ML] Consultando scraping de ofertas en Mercado Livre...
+[2026-12-07 10:47:27] [AGENTE-ML]   [COOKIE-ESTRUCTURA] 29 cookies, 3011 chars | c_xe42xnaFXxBAzUzt0QGr5g, c_Z2cdfTa, orguseridp, _csrf, _ml_ar-browser-check, cp, cookiesPreferencesNotLogged, _hjSessionUser_580848, ssid, c_I2q2G, nsa_rotok, _hjSessionUser_720738, c_11jyaG, __rtbh.lid, __rtbh.uid, _cq_duid, _cq_session, _d2id, _hjSession_720738, _mldataSessionId, cookiesPreferencesLogged, cookiesPreferencesLoggedFallback, ftid, hide-cookie-banner, ml_cart-quantity, orgnickp, orguserid, QSI_SI_d4ikElJeWDP7fzo_intercept, x-meli-session-id
+[2026-12-07 10:47:49] [AGENTE-ML]   [DIAGNÓSTICO] 13 categoría(s) devolvieron la cáscara anti-bot. La API oficial (ML_ACCESS_TOKEN) es el respaldo. Si tampoco cubre, renueva ML_PORTAL_COOKIE: exporta las cookies del navegador, actualízala en .env y súbela con 'python subir_secrets.py' (GH_PAT).
+[2026-12-07 10:47:49] [AGENTE-ML] Scraping ML: 0 ofertas obtenidas | 13 categoría(s) sin sesión
+[2026-12-07 10:47:49] [AGENTE-ML] Guardados 0 achados en achados_ml.json
+[2026-12-07 10:47:49] [AGENTE-AMAZON] Cosechando Bestsellers y ofertas de categorías Amazon...
+[2026-12-07 10:48:54] [AGENTE-AMAZON] Amazon direct: 239 ofertas cosechadas | categorias OK 28/28 | sin tarjetas 20
+[2026-12-07 10:48:54] [AGENTE-AMAZON] Cosechando ofertas quentes de Amazon en Pelando...
+[2026-12-07 10:48:54] [AGENTE-AMAZON] Pelando Amazon: HTTP 403
+[2026-12-07 10:48:54] [AGENTE-AMAZON] Guardados 210 achados en achados_amazon.json
+[2026-12-07 10:48:56] [AGENTE-AMAZON] Cosechando ofertas quentes de Amazon en Pelando...
+[2026-12-07 10:48:56] [AGENTE-AMAZON] Amazon Pelando: 1 ofertas reales | descartadas: 2 campañas, 0 sin ficha, 1 sin precio legible, 1 duplicadas
+[2026-12-07 10:48:56] [AGENTE-AMAZON] Cosechando ofertas quentes de Amazon en Pelando...
+[2026-12-07 10:48:59] [AGENTE-AMAZON] Amazon Pelando: 0 ofertas reales | descartadas: 2 campañas, 0 sin ficha, 2 sin precio legible, 1 duplicadas
+[2026-12-07 10:48:59] [AGENTE-AMAZON] Cosechando Bestsellers y ofertas de categorías Amazon...
+[2026-12-07 10:49:01] [AGENTE-AMAZON] Amazon direct: 0 ofertas cosechadas | categorias OK 0/1 | HTTP {503: 1}
+[2026-12-07 10:49:02] [CUPONS_ML] Consultando página oficial https://www.mercadolivre.com.br/cupons (Cookie presente: True)...
+[2026-12-07 10:49:02] [CUPONS_ML] Página oficial cargada pero no se detectaron cupones en el DOM/estado.
+[2026-12-07 10:49:02] [CUPONES] ⚠️  La página oficial no devolvió cupones (¿cookie caducada?). Se sigue con cupones.json.
+[2026-12-07 10:49:02] [CUPONES] Cupones activados en la cuenta del usuario: 17. Solo esos se publican.
+[2026-12-07 10:49:02] [CUPONES] Descartado CHEGANDO: detectado hace 787h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BARRATINHOJA: detectado hace 1188h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BRAND: detectado hace 1206h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PREMIUM: detectado hace 1206h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado STESSY: detectado hace 1207h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BEAUTY: detectado hace 1164h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PECAS: detectado hace 1371h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PEGUEISEU: detectado hace 1198h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MLCOMPRANDO: detectado hace 1143h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PNEUS: detectado hace 1382h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado VALEMUITO: detectado hace 1196h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado FOIBARATO: detectado hace 1137h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado DESCONTEI: detectado hace 1237h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BATEDESCONTO: detectado hace 1355h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PRECINHOBOM: detectado hace 1355h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELICOMPRA: detectado hace 1207h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELIOFFAQUI: detectado hace 1405h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CORREAQUINOML: detectado hace 1385h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado VEJAESSAPROMO: detectado hace 1404h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEMDEMORAML: detectado hace 1414h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELIMAIS: detectado hace 1414h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado TECNOML: detectado hace 1408h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado COMPRASML: detectado hace 1411h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado REFORMA15: detectado hace 1400h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MODA10DO10: detectado hace 1400h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado VALEMAIS: detectado hace 1400h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado NATAL1010: detectado hace 1400h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEMPREMELI: detectado hace 1404h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MEUACHADO: detectado hace 1404h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado COMPRANOML: detectado hace 1071h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BOLSOCHEIO: detectado hace 1411h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CLIENTESVIPS: detectado hace 1389h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CARRINHOMELI: detectado hace 1389h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado LOOKPRAVC: detectado hace 1387h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFFMELI: detectado hace 1389h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado TUDODEBOM: detectado hace 1389h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CLIENTEVIP: detectado hace 906h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado HOJENOMELI: detectado hace 1144h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SUPERDESCONTO: detectado hace 784h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BELEZA15: detectado hace 1384h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado DESCONTOAQUI: detectado hace 1385h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFFNOMELI: detectado hace 1385h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado HOJEPROMO20: detectado hace 1387h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado QUINZEOFF: detectado hace 1387h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado COMPRAPREFERIDA: detectado hace 839h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado DESCONTOU: detectado hace 1365h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado DESCONTOSUPREMO: detectado hace 1366h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SONOMELI: detectado hace 1366h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OPAECONOMIZEI: detectado hace 1366h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado ACTINE15: detectado hace 1367h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SALVAMEUBOLSO: detectado hace 1264h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SAINDOBARRATO: detectado hace 1342h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado TUDOEMPROMO: detectado hace 1290h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELIOFFHJ: detectado hace 1242h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CUPOMON: detectado hace 1318h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SUPERCUPOM: detectado hace 1318h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MEGADESCONTO: detectado hace 1294h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PEGUESEUCUPOM: detectado hace 1122h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEUCUPOM: detectado hace 1098h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BATEUDESCONTO: detectado hace 1246h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado COMBINACUPOM: detectado hace 1173h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado FESTIVALDECUPONS: detectado hace 1173h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado APROVEITAMELI: detectado hace 1173h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFERTAS: detectado hace 1174h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado ACHADOINCRIVEL: detectado hace 1149h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PEGAESSEDESCONTO: detectado hace 1149h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SUPERVALEMELI: detectado hace 1000h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BOAESCOLHAMELI: detectado hace 1000h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFERTASHJ: detectado hace 1150h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado TOPOFERTA: detectado hace 1120h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado APROVEITAESSE: detectado hace 1125h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado TUDONOMELHOR: detectado hace 1125h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CORREQUETEM: detectado hace 1125h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado POUPEMELI: detectado hace 1125h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFFSEMPREMELI: detectado hace 1126h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFERTACONSTRUIR: detectado hace 1126h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado VALEAPENANOML: detectado hace 1102h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado ECONOMIATOTAL: detectado hace 1102h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELICUPOM: detectado hace 1102h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado EXCLUSIVONOMELI: detectado hace 1102h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MOVEIS200: detectado hace 1074h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CLUBEDECUPONS: detectado hace 1077h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OPORTUNIDADE: detectado hace 1077h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MAISQUEOFERTA: detectado hace 1077h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELISUPERCLUB: detectado hace 1077h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado TECHPROMO: detectado hace 1078h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEMPRE: detectado hace 1078h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado AQUITEMOFERTAS: detectado hace 1078h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BEAUTY15: detectado hace 1055h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SPORTS15: detectado hace 1055h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado VANTAGEMMELI: detectado hace 1006h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado QUEROOFF: detectado hace 910h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado ECONOMIZE: detectado hace 784h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado AGORAOUNUNCA: detectado hace 982h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PEGUESEUOFF: detectado hace 808h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MEUMIMO: detectado hace 982h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PRESENTINHO: detectado hace 982h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELHORPROMO: detectado hace 979h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFERTADEHOJE: detectado hace 976h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado ESQUENTA: detectado hace 906h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado ESPECIAL: detectado hace 808h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFERTAESPECIAL: detectado hace 957h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PROMOCONSTRUIR: detectado hace 953h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BONUSML: detectado hace 933h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MEUDESCONTO: detectado hace 933h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SUPERDESCONTOS: detectado hace 933h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SUPERPROMOS: detectado hace 933h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELINOVALE: detectado hace 927h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MLCUPOM: detectado hace 927h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado GANHOUPROMO: detectado hace 910h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado GANHOUOFF: detectado hace 740h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado ESPECIALMELI: detectado hace 910h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado COMPRAS: detectado hace 905h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFERTASAQUI: detectado hace 905h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado QUEROAGORA: detectado hace 863h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CHEGUEI: detectado hace 863h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CONSTRUIRML: detectado hace 863h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado AUTOML: detectado hace 863h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado EXCLUSIVO: detectado hace 839h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEMPRECONSTRU: detectado hace 839h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEMPREAUTO: detectado hace 839h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MODAML: detectado hace 814h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CONSTRUIRMELI: detectado hace 814h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado COMPRAAGORA: detectado hace 815h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PROMOIMPERDIVEL: detectado hace 815h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado GANHEDESCONTO: detectado hace 815h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEMPREPROMO: detectado hace 815h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFERTAHOJE: detectado hace 815h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PROMOHOJE: detectado hace 808h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MEUDESCONTAO: detectado hace 789h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado VEMCOMPRAR: detectado hace 789h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PEGUEOFF: detectado hace 789h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEMPREMODA: detectado hace 789h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CONSTRUSEMPRE: detectado hace 789h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado AUTOSEMPRE: detectado hace 789h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SAUDEML: detectado hace 789h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MELIPROMO: detectado hace 790h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MODAMELI: detectado hace 765h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado CONSTRUIRAQUI: detectado hace 765h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado AUTOAQUI: detectado hace 765h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SEMPRESAUDE: detectado hace 765h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado GARANTAJA: detectado hace 765h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado ECONOMIZAML: detectado hace 765h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado DESCONTONAHORA: detectado hace 765h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFERTABOA: detectado hace 765h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado PROMOSML: detectado hace 766h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado HOJECOMCUPOM: detectado hace 759h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado QUEROOFERTA: detectado hace 741h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado APROVEITAMAIS: detectado hace 741h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado BARATOAGORA: detectado hace 741h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFFPRACONSTRU: detectado hace 742h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFFPRAAUTO: detectado hace 742h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado SAUDEMELI: detectado hace 742h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado FAVORITO: detectado hace 742h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFFNOML: detectado hace 742h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado MODASEMPRE: detectado hace 742h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Descartado OFFPRACASA: detectado hace 742h (> 24h)
+[2026-12-07 10:49:02] [CUPONES] Sin cupones nuevos (464 códigos ya vistos).
