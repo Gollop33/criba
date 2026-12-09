@@ -1,303 +1,15 @@
 {
-  "actualizado": "2026-12-09T14:29:51+00:00",
+  "actualizado": "2026-12-09T14:38:01+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "lava roupas em po omo puro cuidado 2kg",
-      "nombre": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
-      "precio_ref": 22.39,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
-      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
-      "precio_ref": 34.98,
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
+      "precio_ref": 24.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "limpador de para brisa luxcar 100ml",
-      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
-      "precio_ref": 7.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
-      "precio_ref": 20.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
-      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
-      "precio_ref": 24.23,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
-      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
-      "precio_ref": 21.29,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
-      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte",
-      "precio_ref": 40.47,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "omo lava roupas liquido ultra power frasco 1",
-      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
-      "precio_ref": 29.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
-      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Clareador Dental Avançado",
-      "precio_ref": 16.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "papel toalha scala plus multipicote 2 rolos 100",
-      "nombre": "Papel Toalha Scala Plus Multipicote, 2 Rolos | 100 Toalhas Cada Rolo, Reciclável",
-      "precio_ref": 7.09,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "adaptador usb wi fi 6 ax900 com bluetooth",
-      "nombre": "Adaptador USB Wi-Fi 6 AX900 com Bluetooth 5.4, 2 em 1, Dual Band, Dongle sem Fio para PC",
-      "precio_ref": 43.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "wolff garrafa termica de plastico com cabo de",
-      "nombre": "WOLFF - Garrafa Térmica de Plástico com Cabo de Madeira Nórdica 1L Branca - Mesa Posta - Itens Para Casa - Utensílios de Cozi",
-      "precio_ref": 45.5,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "copo termico 1 18l em aco inoxidavel com",
-      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Preto | Tampa antivazamento e isolamento a vácuo de parede dup",
-      "precio_ref": 42.72,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "switch gigabit ms105g mercusys de 5 portas ethernet",
-      "nombre": "Switch Gigabit MS105G Mercusys de 5 portas Ethernet RJ45 LAN 10/100/1000 Mbps, Plug & Play para conectar SmartTVs, Notebooks,",
-      "precio_ref": 54.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
-      "precio_ref": 14.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "fralda turma da monica baby jumbo rn 36",
-      "nombre": "Fralda Turma da Mônica Baby Jumbo RN 36 Unidades | Proteção e conforto o dia todo – N 36",
-      "precio_ref": 20.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
-      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
-      "precio_ref": 35.99,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "comfort amaciante concentrado frescor intenso 1 l",
-      "nombre": "Comfort Amaciante Concentrado Frescor Intenso 1 L",
-      "precio_ref": 17.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
-      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
-      "precio_ref": 45.17,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
-      "nombre": "Limpador Líquido de Pneus e Borrachas Vonixx Delet, 500ml | Remove Pretinho Antigo, Devolve Originalidade da Borracha, Ação R",
-      "precio_ref": 26.7,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
-      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
-      "precio_ref": 42.6,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "fralda turma da monica baby mega p 62",
-      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
-      "precio_ref": 35.57,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "ype amaciante tradicional ultra aconchego 5l embalagem pode",
-      "nombre": "Ypê Amaciante Tradicional Ultra Aconchego 5L (Embalagem pode variar)",
-      "precio_ref": 20.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "lava roupas liquido omo ciclo rapido acao antiodor",
-      "nombre": "Lava-Roupas Líquido Omo Ciclo Rápido Ação Antiodor Frasco 750ml",
-      "precio_ref": 11.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
-      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
-      "precio_ref": 46.02,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
-      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
-      "precio_ref": 19.71,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 13.94,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "ou organizador de geladeira com cesto 5l natural",
-      "nombre": "Ou Organizador de Geladeira com Cesto 5L Natural Linha Clear Fresh",
-      "precio_ref": 35.2,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "jbl fone de ouvido in ear c50hi preto",
-      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
-      "precio_ref": 46.15,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua para purificador electrolux",
-      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
-      "precio_ref": 50.38,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "boni natural creme dental com oleos naturais de",
-      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
-      "precio_ref": 12.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "downy amaciante concentrado lirios do campo 3l rende",
-      "nombre": "Downy Amaciante Concentrado Lirios Do Campo 3L Rende 12L",
-      "precio_ref": 49.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "quadrados de algodao johnson s baby recem nascido",
-      "nombre": "Quadrados de Algodão Johnson's Baby, Recém-Nascido, 100 Unidades | Hipoalergênicos, Macios, Absorventes, Ideal para Peles Del",
-      "precio_ref": 24.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "personal papel higienico vip folha tripla 32 rolos",
-      "nombre": "Personal Papel Higiênico Vip Folha Tripla, 32 Rolos De 20M",
-      "precio_ref": 43.54,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "downy amaciante concentrado liquido brisa intenso 3l rende",
-      "nombre": "Downy Amaciante Concentrado Líquido Brisa Intenso 3L – Rende 12L | Fabric Softener com Perfume Intenso de Rosas e Frutas Verm",
-      "precio_ref": 47.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
-      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
-      "precio_ref": 17.91,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "oral b pasta de dente 3d white brilliant",
-      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
-      "precio_ref": 13.87,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
       "busqueda": "integralmedica creatina em po hardcore 100 pura e",
@@ -305,7 +17,31 @@
       "precio_ref": 37.07,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "personal papel higienico vip folha tripla 32 rolos",
+      "nombre": "Personal Papel Higiênico Vip Folha Tripla, 32 Rolos De 20M",
+      "precio_ref": 43.54,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "wolff garrafa termica de plastico com cabo de",
+      "nombre": "WOLFF - Garrafa Térmica de Plástico com Cabo de Madeira Nórdica 1L Branca - Mesa Posta - Itens Para Casa - Utensílios de Cozi",
+      "precio_ref": 45.5,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "fralda turma da monica baby jumbo rn 36",
+      "nombre": "Fralda Turma da Mônica Baby Jumbo RN 36 Unidades | Proteção e conforto o dia todo – N 36",
+      "precio_ref": 20.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
       "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
@@ -313,15 +49,135 @@
       "precio_ref": 43.5,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
-      "precio_ref": 24.99,
+      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
+      "precio_ref": 20.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
+      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Clareador Dental Avançado",
+      "precio_ref": 16.49,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 13.94,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "adaptador usb wi fi 6 ax900 com bluetooth",
+      "nombre": "Adaptador USB Wi-Fi 6 AX900 com Bluetooth 5.4, 2 em 1, Dual Band, Dongle sem Fio para PC",
+      "precio_ref": 43.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
+      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+      "precio_ref": 24.23,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "downy amaciante concentrado liquido brisa intenso 3l rende",
+      "nombre": "Downy Amaciante Concentrado Líquido Brisa Intenso 3L – Rende 12L | Fabric Softener com Perfume Intenso de Rosas e Frutas Verm",
+      "precio_ref": 47.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
+      "precio_ref": 14.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "jbl fone de ouvido in ear c50hi preto",
+      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
+      "precio_ref": 46.15,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua para purificador electrolux",
+      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+      "precio_ref": 50.38,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "ype amaciante tradicional ultra aconchego 5l embalagem pode",
+      "nombre": "Ypê Amaciante Tradicional Ultra Aconchego 5L (Embalagem pode variar)",
+      "precio_ref": 20.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
+      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+      "precio_ref": 35.99,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
+      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
+      "precio_ref": 45.17,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
+      "nombre": "Limpador Líquido de Pneus e Borrachas Vonixx Delet, 500ml | Remove Pretinho Antigo, Devolve Originalidade da Borracha, Ação R",
+      "precio_ref": 26.7,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "limpador de para brisa luxcar 100ml",
+      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
+      "precio_ref": 7.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
+      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
+      "precio_ref": 21.29,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "oral b pasta de dente 3d white brilliant",
+      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
+      "precio_ref": 13.87,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
       "busqueda": "colgate total antitartaro creme dental com fluor 3",
@@ -329,7 +185,111 @@
       "precio_ref": 22.32,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "downy amaciante concentrado lirios do campo 3l rende",
+      "nombre": "Downy Amaciante Concentrado Lirios Do Campo 3L Rende 12L",
+      "precio_ref": 49.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
+      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
+      "precio_ref": 19.71,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "boni natural creme dental com oleos naturais de",
+      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
+      "precio_ref": 12.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
+      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte",
+      "precio_ref": 40.47,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "copo termico 1 18l em aco inoxidavel com",
+      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Preto | Tampa antivazamento e isolamento a vácuo de parede dup",
+      "precio_ref": 42.72,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
+      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
+      "precio_ref": 34.98,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "papel toalha scala plus multipicote 2 rolos 100",
+      "nombre": "Papel Toalha Scala Plus Multipicote, 2 Rolos | 100 Toalhas Cada Rolo, Reciclável",
+      "precio_ref": 7.09,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "ou organizador de geladeira com cesto 5l natural",
+      "nombre": "Ou Organizador de Geladeira com Cesto 5L Natural Linha Clear Fresh",
+      "precio_ref": 35.2,
+      "categoria": "Casa & Móveis",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "quadrados de algodao johnson s baby recem nascido",
+      "nombre": "Quadrados de Algodão Johnson's Baby, Recém-Nascido, 100 Unidades | Hipoalergênicos, Macios, Absorventes, Ideal para Peles Del",
+      "precio_ref": 24.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
+      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
+      "precio_ref": 46.02,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "omo lava roupas liquido ultra power frasco 1",
+      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
+      "precio_ref": 29.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
+      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
+      "precio_ref": 17.91,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "lava roupas liquido omo ciclo rapido acao antiodor",
+      "nombre": "Lava-Roupas Líquido Omo Ciclo Rápido Ação Antiodor Frasco 750ml",
+      "precio_ref": 11.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
       "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
@@ -337,119 +297,39 @@
       "precio_ref": 17.49,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
-      "busqueda": "agratto 784 chaleira eletrica inox 220v 1 8",
-      "nombre": "Agratto 784 - Chaleira Eletrica Inox, 220v, 1,8 Litro, Preto/inox | 220V, 784",
-      "precio_ref": 55.58,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "papel higienico neve supreme folha tripla leve 32",
-      "nombre": "Papel Higiênico Neve Supreme Folha Tripla Leve 32 Pague 28 20 Metros",
-      "precio_ref": 55.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "vonixx shampoo automotivo concentrado 1 400 v floc",
-      "nombre": "vonixx Shampoo Automotivo Concentrado 1:400 V-floc 3 Litros",
-      "precio_ref": 74.35,
+      "busqueda": "fralda turma da monica baby mega p 62",
+      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
+      "precio_ref": 35.57,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
-      "busqueda": "tp link switch gigabit de mesa com 5",
-      "nombre": "TP-Link Switch Gigabit De Mesa Com 5 Portas 10/100/1000 Ls1005G Smb",
-      "precio_ref": 88.0,
-      "categoria": "Casa & Móveis",
+      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
+      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
+      "precio_ref": 42.6,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
-      "busqueda": "compressor de ar portatil digital com display lcd",
-      "nombre": "Compressor de Ar Portátil Digital com Display LCD e Lanterna LED – Mini Bomba Elétrica Recarregável para Pneus de Carro, Moto",
-      "precio_ref": 65.85,
-      "categoria": "Ferramentas",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "downy verao tropical amaciante liquido concentrado 3l rende",
-      "nombre": "Downy Verão Tropical Amaciante Líquido Concentrado 3L (Rende 12L)",
-      "precio_ref": 64.4,
+      "busqueda": "comfort amaciante concentrado frescor intenso 1 l",
+      "nombre": "Comfort Amaciante Concentrado Frescor Intenso 1 L",
+      "precio_ref": 17.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
-      "busqueda": "philips fone de ouvido sem fio tws tat1109wt",
-      "nombre": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAT1109WT/00, Bluetooth, Com Microfone, Até 24 horas de bateria, Branco",
-      "precio_ref": 99.0,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
-      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
-      "precio_ref": 120.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
-      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
-      "precio_ref": 82.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "fralda pampers premium care pants tamanho xg facil",
-      "nombre": "Fralda Pampers Premium Care Pants Tamanho XG, Fácil de Vestir, 96 Unidades",
-      "precio_ref": 129.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "personal vip papel higienico folha dupla branco 24",
-      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
-      "precio_ref": 55.89,
+      "busqueda": "lava roupas em po omo puro cuidado 2kg",
+      "nombre": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
+      "precio_ref": 22.39,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "philips oneblade qp220 51 laminas de reposicao masculinas",
-      "nombre": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
-      "precio_ref": 89.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "fralda pampers premium care tamanho p 40 unidades",
-      "nombre": "Fralda Pampers Premium Care Tamanho P 40 Unidades",
-      "precio_ref": 57.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua acqua pure para",
-      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
-      "precio_ref": 64.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
       "busqueda": "stanley copo termico stacking dried pine 354ml",
@@ -457,23 +337,103 @@
       "precio_ref": 76.64,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
-      "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
-      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
-      "precio_ref": 90.69,
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 64.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
-      "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
-      "nombre": "UGREEN Adaptador USB Bluetooth para PC, receptor Dongle Bluetooth 6.0 EDR & BLE, Plug & Play para Windows 11/10/8.1, para fon",
-      "precio_ref": 56.9,
+      "busqueda": "philips oneblade barbeador e aparador eletrico raspa apara",
+      "nombre": "Philips OneBlade Barbeador e Aparador Elétrico: Raspa, Apara e Contorna | Barbeia e apara sem irritar a pele | Uso a Seco ou",
+      "precio_ref": 120.6,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "tp link switch gigabit de mesa com 5",
+      "nombre": "TP-Link Switch Gigabit De Mesa Com 5 Portas 10/100/1000 Ls1005G Smb",
+      "precio_ref": 88.0,
+      "categoria": "Casa & Móveis",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "kit shampoo v floc cera tok final revitalizador",
+      "nombre": "KIT SHAMPOO V-FLOC CERA TOK FINAL REVITALIZADOR INTENSE 240ML VONIXX PRETINHO VINTEX",
+      "precio_ref": 122.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "philips oneblade intimate aparador de pelos intimos para",
+      "nombre": "Philips OneBlade Intimate Aparador de Pelos Íntimos para Mulheres | Depilação íntima segura | Tecnologia Skin Protect | Prote",
+      "precio_ref": 120.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "compressor de ar portatil digital com display lcd",
+      "nombre": "Compressor de Ar Portátil Digital com Display LCD e Lanterna LED – Mini Bomba Elétrica Recarregável para Pneus de Carro, Moto",
+      "precio_ref": 65.85,
+      "categoria": "Ferramentas",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "agratto 784 chaleira eletrica inox 220v 1 8",
+      "nombre": "Agratto 784 - Chaleira Eletrica Inox, 220v, 1,8 Litro, Preto/inox | 220V, 784",
+      "precio_ref": 55.58,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "philips headphone bluetooth tah2300bk 00 com microfone ate",
+      "nombre": "PHILIPS, Headphone Bluetooth, TAH2300BK/00, Com Microfone, Até 55 horas de bateria, Design Over-ear, Dobrável, Preto",
+      "precio_ref": 109.0,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "downy amaciante concentrado perfume collection mistico 3l",
+      "nombre": "Downy Amaciante Concentrado Perfume Collection Místico 3L",
+      "precio_ref": 57.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "downy verao tropical amaciante liquido concentrado 3l rende",
+      "nombre": "Downy Verão Tropical Amaciante Líquido Concentrado 3L (Rende 12L)",
+      "precio_ref": 64.4,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "personal vip papel higienico folha dupla branco 24",
+      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
+      "precio_ref": 55.89,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
+      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
+      "precio_ref": 82.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     },
     {
       "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
@@ -481,7 +441,47 @@
       "precio_ref": 58.7,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-09T14:29:51+00:00"
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "switch gigabit ms105g mercusys de 5 portas ethernet",
+      "nombre": "Switch Gigabit MS105G Mercusys de 5 portas Ethernet RJ45 LAN 10/100/1000 Mbps, Plug & Play para conectar SmartTVs, Notebooks,",
+      "precio_ref": 54.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
+      "nombre": "UGREEN Adaptador USB Bluetooth para PC, receptor Dongle Bluetooth 6.0 EDR & BLE, Plug & Play para Windows 11/10/8.1, para fon",
+      "precio_ref": 56.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "sanduicheira eletrica cadence click 220v",
+      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
+      "precio_ref": 89.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "philips oneblade qp220 51 laminas de reposicao masculinas",
+      "nombre": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
+      "precio_ref": 89.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
+    },
+    {
+      "busqueda": "fralda pampers premium care tamanho p 40 unidades",
+      "nombre": "Fralda Pampers Premium Care Tamanho P 40 Unidades",
+      "precio_ref": 57.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-09T14:38:01+00:00"
     }
   ]
 }
