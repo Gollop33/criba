@@ -70,21 +70,6 @@
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
     },
-    "CUPOMTECH": {
-      "detectado_em": "2026-11-10T11:02:11+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "PROMOPRACONSTRU": {
-      "detectado_em": "2026-11-10T11:02:11+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "SEMPRENOMELI": {
-      "detectado_em": "2026-11-10T11:02:11+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "HOJENOML": {
       "detectado_em": "2026-11-10T21:31:57+00:00",
       "publicado_em": null,
@@ -369,11 +354,6 @@
       "detectado_em": "2026-11-14T16:01:28+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
-    },
-    "OFFHOJE": {
-      "detectado_em": "2026-11-10T11:02:11+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 122h (> 24h)"
     },
     "CUPOMPRATEC": {
       "detectado_em": "2026-11-15T16:01:19+00:00",
@@ -1501,5 +1481,5 @@
       "motivo": "detectado hace 396h (> 24h)"
     }
   },
-  "actualizado": "2026-12-10T01:22:18+00:00"
+  "actualizado": "2026-12-10T11:04:30+00:00"
 }
