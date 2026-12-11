@@ -25,48 +25,8 @@
       "link_corto": true,
       "motivo": "tanda"
     },
-    "CUPOMEXCLUSIVO": {
-      "detectado_em": "2026-11-11T15:00:26+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "DESCONTOJA": {
-      "detectado_em": "2026-11-11T17:01:19+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "PROMOCOMTECH": {
-      "detectado_em": "2026-11-11T16:36:15+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "APROVEITAAGORA": {
-      "detectado_em": "2026-11-11T16:01:02+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "MELHORESPROMOS": {
       "detectado_em": "2026-11-11T22:00:06+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "OFERTAMELI": {
-      "detectado_em": "2026-11-11T21:01:20+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "OFERTASCOMTECH": {
-      "detectado_em": "2026-11-11T20:00:44+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "AGORAPROMO": {
-      "detectado_em": "2026-11-11T19:02:48+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "MELHOROFERTA": {
-      "detectado_em": "2026-11-11T18:01:54+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
     },
@@ -1404,7 +1364,17 @@
       "detectado_em": "2026-12-11T11:02:07+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
+    },
+    "DESCONTODAHORA": {
+      "detectado_em": "2026-12-11T20:32:42+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "MELHORESPRECOS": {
+      "detectado_em": "2026-12-11T17:00:21+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
     }
   },
-  "actualizado": "2026-12-11T14:37:37+00:00"
+  "actualizado": "2026-12-11T21:38:36+00:00"
 }
