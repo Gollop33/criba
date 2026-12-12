@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T10:09:37+00:00",
-  "total": 463,
+  "actualizado": "2026-12-12T11:40:31+00:00",
+  "total": 468,
   "fuentes": [
     "ML Oficial",
     "Telegram ML Afiliados"
@@ -6224,6 +6224,71 @@
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
       "estado": "ativo"
+    },
+    {
+      "codigo": "SEMPREOFF",
+      "desconto": "15% OFF",
+      "compra_minima": "",
+      "limite": "R$150",
+      "hasta": "2026-12-12",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T11:01:13+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "MODANOMELI",
+      "desconto": "10% OFF",
+      "compra_minima": "",
+      "limite": "R$30",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T11:01:13+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "FERRAMENTAS",
+      "desconto": "10% OFF",
+      "compra_minima": "",
+      "limite": "R$25",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T11:01:13+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "LARDECORADO",
+      "desconto": "8% OFF",
+      "compra_minima": "",
+      "limite": "R$20",
+      "hasta": "",
+      "categoria": "Casa",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T11:01:13+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "PISTAEMDIA",
+      "desconto": "8% OFF",
+      "compra_minima": "",
+      "limite": "R$20",
+      "hasta": "2026-12-12",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T11:01:13+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
   ]
 }
