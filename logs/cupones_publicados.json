@@ -25,11 +25,6 @@
       "link_corto": true,
       "motivo": "tanda"
     },
-    "MELHORESPROMOS": {
-      "detectado_em": "2026-11-11T22:00:06+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "OFERTASTECH": {
       "detectado_em": "2026-11-12T13:01:26+00:00",
       "publicado_em": null,
@@ -1374,7 +1369,17 @@
       "detectado_em": "2026-12-11T17:00:21+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
+    },
+    "OFERTAMELI": {
+      "detectado_em": "2026-12-05T12:01:11+00:00",
+      "publicado_em": null,
+      "motivo": "detectado hace 160h (> 24h)"
+    },
+    "MELHOROFERTA": {
+      "detectado_em": "2026-11-26T21:19:23+00:00",
+      "publicado_em": null,
+      "motivo": "detectado hace 367h (> 24h)"
     }
   },
-  "actualizado": "2026-12-11T21:38:36+00:00"
+  "actualizado": "2026-12-12T03:59:44+00:00"
 }
