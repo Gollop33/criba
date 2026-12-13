@@ -6339,7 +6339,8 @@
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-12T17:00:31+00:00",
       "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
+      "estado": "ativo"
     },
     {
       "codigo": "GARANTENOML",
@@ -6354,5 +6355,6 @@
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
-  ]
+  ],
+  "revisado_em": "2026-12-13T00:02:19-03:00"
 }
