@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T23:45:45+00:00",
-  "total": 471,
+  "actualizado": "2026-12-13T02:33:35+00:00",
+  "total": 473,
   "fuentes": [
     "ML Oficial",
     "Telegram ML Afiliados"
@@ -3148,20 +3148,6 @@
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     },
     {
-      "codigo": "QUEROPROMO25",
-      "desconto": "25% OFF",
-      "compra_minima": "R$1",
-      "limite": "R$500",
-      "hasta": "2026-12-12",
-      "categoria": "Geral",
-      "tienda": "Mercado Livre",
-      "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-11-12T14:02:33+00:00",
-      "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
-      "estado": "ativo"
-    },
-    {
       "codigo": "BEAUTY5",
       "desconto": "5% OFF",
       "compra_minima": "",
@@ -6226,19 +6212,6 @@
       "estado": "ativo"
     },
     {
-      "codigo": "SEMPREOFF",
-      "desconto": "15% OFF",
-      "compra_minima": "",
-      "limite": "R$150",
-      "hasta": "2026-12-12",
-      "categoria": "Geral",
-      "tienda": "Mercado Livre",
-      "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-12-12T11:01:13+00:00",
-      "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
-    },
-    {
       "codigo": "MODANOMELI",
       "desconto": "10% OFF",
       "compra_minima": "",
@@ -6278,32 +6251,6 @@
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     },
     {
-      "codigo": "PISTAEMDIA",
-      "desconto": "8% OFF",
-      "compra_minima": "",
-      "limite": "R$20",
-      "hasta": "2026-12-12",
-      "categoria": "Geral",
-      "tienda": "Mercado Livre",
-      "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-12-12T11:01:13+00:00",
-      "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
-    },
-    {
-      "codigo": "OFFAQUIHOJE",
-      "desconto": "10% OFF",
-      "compra_minima": "",
-      "limite": "R$200",
-      "hasta": "2026-12-12",
-      "categoria": "Geral",
-      "tienda": "Mercado Livre",
-      "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-12-12T13:00:48+00:00",
-      "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
-    },
-    {
       "codigo": "MELIVALEMAIS",
       "desconto": "35% OFF",
       "compra_minima": "",
@@ -6326,6 +6273,84 @@
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-12T13:00:48+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "MELHORESOFERTAS",
+      "desconto": "12% OFF",
+      "compra_minima": "",
+      "limite": "R$80",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T19:00:42+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "MELIGARANTE35",
+      "desconto": "35% OFF",
+      "compra_minima": "",
+      "limite": "R$500",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T19:00:42+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "MAISOFERTAS35",
+      "desconto": "35% OFF",
+      "compra_minima": "",
+      "limite": "R$500",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T19:00:42+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "MELIHOJE",
+      "desconto": "8% OFF",
+      "compra_minima": "",
+      "limite": "R$100",
+      "hasta": "",
+      "categoria": "Tecnologia",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T18:00:26+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "TECHPRACASA",
+      "desconto": "R$300 OFF",
+      "compra_minima": "",
+      "limite": "",
+      "hasta": "2026-79-02",
+      "categoria": "Tecnologia",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T17:00:31+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "GARANTENOML",
+      "desconto": "20% OFF",
+      "compra_minima": "",
+      "limite": "R$60",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-12T15:00:28+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
