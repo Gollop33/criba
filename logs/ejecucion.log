@@ -195105,3 +195105,26 @@
 [2026-12-14 13:42:18] [AGENTE-AMAZON] Amazon Pelando: 0 ofertas reales | descartadas: 16 campañas, 6 sin ficha, 0 sin precio legible, 0 duplicadas
 [2026-12-14 13:42:18] [AGENTE-AMAZON] Freno de precio: 1 oferta(s) bloqueada(s) (ver logs/precios_bloqueados.jsonl)
 [2026-12-14 13:42:18] [AGENTE-AMAZON] Guardados 400 achados en achados_amazon.json
+[2026-12-14 13:47:25] [AGENTE-ML]     [Informática] intento 1/3 (TimeoutError); reintento en 1.7s
+[2026-12-14 13:47:25] [AGENTE-ML]     [Informática] intento 2/3 (RuntimeError); reintento en 2.6s
+[2026-12-14 13:47:25] [AGENTE-ML]     [Informática] bloqueo CAPTCHA/verificación en https://www.mercadolivre.com.br/captcha/wall/logged?captcha_site_key=abc
+[2026-12-14 13:47:25] [AGENTE-ML] Consultando ofertas de Mercado Livre con Playwright (sesión persistente)...
+[2026-12-14 13:47:25] [AGENTE-ML]   [COOKIE-ESTRUCTURA] 1 cookies, 19 chars | ssid
+[2026-12-14 13:47:25] [AGENTE-ML]   [Playwright] perfil=perfil | cookies inyectadas=1 | headless=True
+[2026-12-14 13:47:26] [AGENTE-ML] Playwright ML: 1 ofertas obtenidas | 1 enlaces de ANUNCIO descartados
+[2026-12-14 13:47:27] [AGENTE-ML] Consultando API oficial de Mercado Libre...
+[2026-12-14 13:47:27] [AGENTE-ML] API ML responde 403 (necesita token de desarrollador). Se omite esta fuente y se usa solo el scraping.
+[2026-12-14 13:47:27] [AGENTE-ML] API ML: 0 ofertas obtenidas
+[2026-12-14 13:47:28] [AGENTE-ML] Consultando ofertas de Mercado Livre con Playwright (sesión persistente)...
+[2026-12-14 13:47:28] [AGENTE-ML]   [COOKIE-ESTRUCTURA] 21 cookies, 2314 chars | orguseridp, _csrf, _ml_ar-browser-check, cp, cookiesPreferencesNotLogged, ssid, g_state, nsa_rotok, _d2id, _mldataSessionId, c_jumuo, cookiesPreferencesLogged, cookiesPreferencesLoggedFallback, ftid, hide-cookie-banner, ml_cart-quantity, orgnickp, orguserid, tooltip, tooltips-configuration, x-meli-session-id
+[2026-12-14 13:47:28] [AGENTE-ML]   [Playwright] perfil=.ml_playwright_profile | cookies inyectadas=21 | headless=True
+[2026-12-14 13:48:14] [AGENTE-ML] Playwright ML: 588 ofertas obtenidas | 60 enlaces de ANUNCIO descartados
+[2026-12-14 13:48:14] [AGENTE-ML] Guardados 400 achados en achados_ml.json
+[2026-12-14 13:48:28] [AGENTE-ML] Consultando API oficial de Mercado Libre...
+[2026-12-14 13:48:28] [AGENTE-ML] API ML responde 403 (necesita token de desarrollador). Se omite esta fuente y se usa solo el scraping.
+[2026-12-14 13:48:29] [AGENTE-ML] API ML: 0 ofertas obtenidas
+[2026-12-14 13:48:29] [AGENTE-ML] Consultando ofertas de Mercado Livre con Playwright (sesión persistente)...
+[2026-12-14 13:48:29] [AGENTE-ML]   [COOKIE-ESTRUCTURA] 21 cookies, 2314 chars | orguseridp, _csrf, _ml_ar-browser-check, cp, cookiesPreferencesNotLogged, ssid, g_state, nsa_rotok, _d2id, _mldataSessionId, c_jumuo, cookiesPreferencesLogged, cookiesPreferencesLoggedFallback, ftid, hide-cookie-banner, ml_cart-quantity, orgnickp, orguserid, tooltip, tooltips-configuration, x-meli-session-id
+[2026-12-14 13:48:29] [AGENTE-ML]   [Playwright] perfil=.ml_playwright_profile | cookies inyectadas=45 | headless=True
+[2026-12-14 13:49:11] [AGENTE-ML] Playwright ML: 588 ofertas obtenidas | 63 enlaces de ANUNCIO descartados
+[2026-12-14 13:49:11] [AGENTE-ML] Guardados 400 achados en achados_ml.json
