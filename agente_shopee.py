@@ -697,6 +697,24 @@ def cosechar(busquedas, limite_por_busqueda=50, min_desc=15.0, min_comision=0.0,
 
 
 def escribir_salida(achados, extra=None):
+    try:
+        from precio_util import freno_precio
+        sanos = []
+        for it in achados:
+            chk = freno_precio(
+                it.get("precio"),
+                titulo=it.get("nombre", ""),
+                fuente=it.get("fuente") or "Shopee",
+                precio_crudo=it.get("precio"),
+                precio_anterior=it.get("precio_anterior"),
+            )
+            if chk["ok"]:
+                it["precio"] = chk["precio"]
+                it["precio_anterior"] = chk["precio_anterior"]
+                sanos.append(it)
+        achados = sanos
+    except ImportError:
+        pass
     resultado = {
         "actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "total_achados": len(achados),

@@ -153,6 +153,11 @@ def main():
     validos = []
     descartados_desc = 0
     descartados_enlace = 0
+    descartados_precio = 0
+    try:
+        from precio_util import freno_precio
+    except ImportError:
+        freno_precio = None
 
     for it in todos:
         u = it.get("url", "")
@@ -163,6 +168,21 @@ def main():
         # 1. Filtro de expiración
         if exp and exp <= ahora_iso:
             continue
+
+        # 1b. Freno de precio absurdo antes de guardar achados.json
+        if freno_precio:
+            chk = freno_precio(
+                it.get("precio"),
+                titulo=it.get("nombre", ""),
+                fuente=it.get("fuente") or loja or "unir_achados",
+                precio_crudo=it.get("precio"),
+                precio_anterior=it.get("precio_anterior"),
+            )
+            if not chk["ok"]:
+                descartados_precio += 1
+                continue
+            it["precio"] = chk["precio"]
+            it["precio_anterior"] = chk["precio_anterior"]
 
         # 2. Filtro de descuento mínimo (por tienda)
         if "Amazon" in loja:
@@ -244,6 +264,8 @@ def main():
 
     print(f"  • Descartadas por descuento insuficiente: {descartados_desc}")
     print(f"  • Descartadas por enlace no verificado : {descartados_enlace}")
+    if descartados_precio:
+        print(f"  • Descartadas por precio absurdo       : {descartados_precio}")
     nuevos_hist, total_hist = registrar_historial(seleccionados)
     print(f"  • Histórico de precios: {nuevos_hist} precio(s) nuevo(s) de {total_hist} conocidos")
     print(f"  • Orden alternado: ML {len(ml)} | Amazon {len(az)} | Shopee {len(shp)} | otras {len(otros)}")

@@ -674,6 +674,11 @@ def main():
     expira_iso = (ahora_dt + timedelta(hours=36)).isoformat(timespec="seconds")
 
     # Deduplicar y ordenar
+    try:
+        from precio_util import freno_precio
+    except ImportError:
+        freno_precio = None
+
     vistos = set()
     filtrados = []
     for it in todos:
@@ -682,6 +687,19 @@ def main():
         # Garantía estricta de tag
         if ML_TAG not in it["url"]:
             it["url"] = aplicar_tag(it["url"])
+
+        if freno_precio:
+            chk = freno_precio(
+                it.get("precio"),
+                titulo=it.get("nombre", ""),
+                fuente=it.get("fuente") or "Mercado Livre",
+                precio_crudo=it.get("precio"),
+                precio_anterior=it.get("precio_anterior"),
+            )
+            if not chk["ok"]:
+                continue
+            it["precio"] = chk["precio"]
+            it["precio_anterior"] = chk["precio_anterior"]
 
         clave = normalizar(it["nombre"])[:32]
         # El umbral estaba FIJO en 15% aquí aunque la cosecha ya usaba
