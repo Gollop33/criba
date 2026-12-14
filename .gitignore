@@ -26,6 +26,8 @@ Thumbs.db
 *.cookie
 *.cookies
 .ml_cookie
+.ml_playwright_profile/
+.ml_playwright_state.json
 cookie*.json
 cookies*.json
 *token*.json

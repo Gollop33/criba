@@ -14,7 +14,7 @@ REGLA DE ORO:
   - Solo productos con descuento >= 15%
   - Guarda en achados_ml.json (máx 40, expira_em +36h)
 """
-import json, os, re, time, unicodedata, sys, io
+import json, os, random, re, time, unicodedata, sys, io
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 import requests
@@ -31,6 +31,30 @@ CONFIG_FILE = BASE / "config_afiliados.json"
 LOG_DIR = BASE / "logs"
 LOG_DIR.mkdir(exist_ok=True)
 LOG_FILE = LOG_DIR / "ejecucion.log"
+PW_PROFILE_DIR = Path(os.environ.get("ML_PLAYWRIGHT_DIR", str(BASE / ".ml_playwright_profile")))
+PW_STATE_FILE = Path(os.environ.get("ML_PLAYWRIGHT_STATE", str(BASE / ".ml_playwright_state.json")))
+
+
+def _cargar_env_local():
+    """Carga claves faltantes desde .env local sin pisar variables del entorno."""
+    env_path = BASE / ".env"
+    if not env_path.exists():
+        return
+    try:
+        for raw in env_path.read_text(encoding="utf-8-sig", errors="ignore").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            k = k.strip()
+            v = v.strip().strip("'\"")
+            if k and k not in os.environ and v:
+                os.environ[k] = v
+    except Exception:
+        pass
+
+
+_cargar_env_local()
 
 ML_TAG = "#D[A:ja20250119201346]"
 
@@ -249,15 +273,51 @@ def cargar_token_ml():
     return None
 
 
-def _estructura_cookie():
+def _estructura_cookie(cookie_str=None):
     """Estructura de ML_PORTAL_COOKIE para diagnóstico: número de cookies,
     sus nombres y la longitud total. NUNCA registra los valores (son secretos)."""
-    c = ML_PORTAL_COOKIE
+    c = ML_PORTAL_COOKIE if cookie_str is None else cookie_str
     if not c:
         return "0 cookies, 0 chars (sin cookie)"
     partes = [p.strip() for p in c.split(";") if "=" in p]
     nombres = [p.split("=", 1)[0].strip() for p in partes]
     return f"{len(partes)} cookies, {len(c)} chars | {', '.join(nombres)}"
+
+
+def parsear_cookies_ml(cookie_str):
+    """Convierte el string `k=v; k2=v2` en lista de cookies para Playwright."""
+    salida = []
+    if not cookie_str:
+        return salida
+    for parte in cookie_str.split(";"):
+        if "=" not in parte:
+            continue
+        nombre, valor = parte.split("=", 1)
+        nombre = nombre.strip()
+        valor = valor.strip()
+        if not nombre:
+            continue
+        salida.append({
+            "name": nombre,
+            "value": valor,
+            "domain": ".mercadolivre.com.br",
+            "path": "/",
+            "secure": True,
+        })
+    return salida
+
+
+def _es_bloqueo_ml(url="", titulo="", html=""):
+    """Detecta muros de verificación/CAPTCHA de Mercado Livre sin intentar evadirlos."""
+    u = (url or "").lower()
+    t = (titulo or "").lower()
+    if "/captcha/wall" in u or "/gz/account-verification" in u or "web-risk-verification" in u:
+        return True
+    if "segurança" in t and "mercado livre" in t:
+        return True
+    if html and ("abuse-captcha" in html or "captcha_site_key" in html):
+        return True
+    return False
 
 # ─── FUENTE 1: API OFICIAL MERCADO LIBRE ───────────────────────────────────────
 
@@ -277,11 +337,27 @@ def cosechar_api(token=None):
     limite = ML_LIMIT
     desc_min = ML_DESC_MIN
 
+    token_renovado = False
+
     for cat_nombre, query in CATEGORIAS_BUSQUEDA:
         url = (f"https://api.mercadolibre.com/sites/MLB/search?"
                f"q={requests.utils.quote(query)}&limit={limite}")
         try:
             r = requests.get(url, headers=headers, timeout=10)
+            if r.status_code == 401 and not token_renovado:
+                log("API ML responde 401 (token vencido). Renovando con ML_REFRESH_TOKEN...")
+                try:
+                    from obtener_token_ml import renovar
+                    if renovar() == 0:
+                        nuevo = cargar_token_ml()
+                        if nuevo:
+                            token = nuevo
+                            headers["Authorization"] = f"Bearer {token}"
+                            token_renovado = True
+                            r = requests.get(url, headers=headers, timeout=10)
+                            log(f"  Token renovado; reintento de '{cat_nombre}': HTTP {r.status_code}")
+                except Exception as e:
+                    log(f"  Renovación automática falló: {e}")
             # Desde 2025 la API publica de ML responde 403 sin token de
             # desarrollador. Antes se hacían las ~96 peticiones igual, todas
             # fallando en silencio. Ahora se detecta y se corta: el scraping de
@@ -353,6 +429,297 @@ def cosechar_api(token=None):
 
 # ─── FUENTE 2: SCRAPING DE RESPALDO (OFERTAS & CATEGORÍAS) ────────────────────
 
+def _parsear_html_ofertas(html, cat_nombre):
+    """Extrae ofertas válidas y promos reales desde HTML de /ofertas de ML."""
+    soup = BeautifulSoup(html, "html.parser")
+    polys = soup.select(".poly-card")
+    if not polys:
+        return [], 0, False
+
+    promos_por_producto = _extraer_promos_ml(html)
+    items = []
+    anuncios_descartados = 0
+
+    for card in polys:
+        t_el = card.select_one(".poly-component__title")
+        if not t_el:
+            continue
+        titulo = t_el.get_text(strip=True)
+
+        link_el = card.select_one("a")
+        if not link_el or not link_el.get("href"):
+            continue
+        url_raw = link_el["href"].split("?")[0].split("#")[0]
+
+        if PATRON_ANUNCIO.search(url_raw):
+            anuncios_descartados += 1
+            continue
+
+        img_el = card.select_one("img")
+        imagen = img_el.get("src") or img_el.get("data-src") if img_el else None
+
+        curr_el = card.select_one(".poly-price__current .andes-money-amount__fraction")
+        curr_cents = card.select_one(".poly-price__current .andes-money-amount__cents")
+        prev_el = card.select_one(".poly-price__label s .andes-money-amount__fraction")
+        prev_cents = card.select_one(".poly-price__label s .andes-money-amount__cents")
+
+        if not curr_el or not prev_el:
+            continue
+
+        def parse_val(frac, cent):
+            try:
+                f = frac.get_text(strip=True).replace(".", "")
+                c = cent.get_text(strip=True) if cent else "00"
+                return float(f"{f}.{c}")
+            except Exception:
+                return None
+
+        p_act = parse_val(curr_el, curr_cents)
+        p_ant = parse_val(prev_el, prev_cents)
+
+        if not p_act or not p_ant or p_ant <= p_act:
+            continue
+
+        desc_pct = round((p_ant - p_act) / p_ant * 100, 1)
+        if desc_pct < ML_DESC_MIN:
+            continue
+
+        txt_card = card.get_text(" ", strip=True).lower()
+        cuotas = None
+        m_cuotas = re.search(r"(\d{1,2})\s*x\s*(?:de\s*)?r\$", txt_card)
+        if m_cuotas:
+            try:
+                cuotas = int(m_cuotas.group(1))
+            except ValueError:
+                cuotas = None
+        sin_interes = True if "sem juros" in txt_card else None
+        envio_gratis = ("frete gr" in txt_card and "tis" in txt_card) or \
+                       ("frete grátis" in txt_card) or ("frete gratis" in txt_card)
+
+        pid = None
+        m_prod = re.search(r"/p/(MLB\d+)", url_raw)
+        if m_prod:
+            pid = m_prod.group(1)
+        info = promos_por_producto.get(pid, {}) if pid else {}
+
+        cupon_ml = info.get("precio_cupon") if info.get("cupon") else None
+        pix_desc = ""
+        precio_pix = info.get("precio_pix") if info.get("pix") else None
+        pix_pct = info.get("pix_pct")
+        if precio_pix and pix_pct and pix_pct >= 1:
+            pix_desc = f"{pix_pct:.0f}% OFF"
+            try:
+                precio_pix = round(float(precio_pix), 2)
+            except (TypeError, ValueError):
+                precio_pix = None
+        else:
+            precio_pix = None
+            pix_pct = None
+
+        items.append({
+            "id": slug_id(titulo),
+            "nombre": titulo,
+            "precio": p_act,
+            "precio_anterior": p_ant,
+            "desc_pct": desc_pct,
+            "imagen": imagen,
+            "url": aplicar_tag(url_raw),
+            "loja": "Mercado Livre",
+            "categoria": cat_nombre,
+            "fuente": "ML Ofertas Web",
+            "cuotas": cuotas,
+            "cuotas_sin_interes": sin_interes,
+            "envio_gratis": envio_gratis,
+            "pix": pix_desc,
+            "ml_tiene_cupon": bool(info.get("cupon")),
+            "ml_precio_cupon": cupon_ml,
+            "ml_tiene_pix": bool(info.get("pix")),
+            "ml_precio_pix": precio_pix,
+            "ml_precio_normal": info.get("precio_normal"),
+            "ml_pix_pct": pix_pct,
+        })
+
+    return items, anuncios_descartados, True
+
+
+def _navegar_con_backoff(page, url, cat_nombre, max_intentos=None, base_delay=None, sleep_fn=None):
+    """
+    Carga una URL en Playwright con reintentos y backoff exponencial ante fallos
+    transitorios (timeout, red, HTTP 429/5xx). Se detiene de inmediato ante
+    muros CAPTCHA/verificación de cuenta sin intentar evadirlos.
+
+    Devuelve (estado, html):
+      estado in {"ok", "bloqueo_captcha", "sin_cards", "error"}
+    """
+    if max_intentos is None:
+        max_intentos = int(os.environ.get("ML_PW_REINTENTOS", "3"))
+    if base_delay is None:
+        base_delay = float(os.environ.get("ML_PW_BACKOFF_BASE", "2.0"))
+    dormir = sleep_fn or time.sleep
+
+    for intento in range(max_intentos):
+        try:
+            resp = page.goto(url, wait_until="domcontentloaded", timeout=30000)
+            status = resp.status if resp is not None else 200
+            if status in (429,) or status >= 500:
+                raise RuntimeError(f"HTTP {status}")
+            try:
+                page.wait_for_selector(".poly-card", timeout=7000)
+            except Exception:
+                pass
+            final_url = getattr(page, "url", "") or ""
+            titulo = page.title() if callable(getattr(page, "title", None)) else ""
+            html = page.content()
+            if _es_bloqueo_ml(final_url, titulo, html):
+                log(f"    [{cat_nombre}] bloqueo CAPTCHA/verificación en {final_url[:90]}")
+                return "bloqueo_captcha", html
+            if 'poly-card' not in html:
+                return "sin_cards", html
+            return "ok", html
+        except Exception as e:
+            if intento + 1 >= max_intentos:
+                log(f"    [{cat_nombre}] falló tras {max_intentos} intentos ({type(e).__name__}: {str(e)[:80]})")
+                return "error", ""
+            espera = base_delay * (2 ** intento) + random.uniform(0.1, 0.7)
+            log(f"    [{cat_nombre}] intento {intento + 1}/{max_intentos} ({type(e).__name__}); reintento en {espera:.1f}s")
+            dormir(espera)
+    return "error", ""
+
+
+def _guardar_estado_playwright(ctx):
+    """Persiste cookies de sesión en PW_STATE_FILE (sin escribir secretos al log)."""
+    try:
+        PW_STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+        cookies = ctx.cookies(["https://www.mercadolivre.com.br"])
+        PW_STATE_FILE.write_text(
+            json.dumps({"cookies": cookies, "actualizado": datetime.now(timezone.utc).isoformat(timespec="seconds")},
+                       ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+    except Exception:
+        pass
+
+
+def _cargar_cookies_en_contexto(ctx):
+    """Inyecta cookies guardadas en PW_STATE_FILE y/o ML_PORTAL_COOKIE."""
+    cargadas = []
+    if PW_STATE_FILE.exists():
+        try:
+            data = json.loads(PW_STATE_FILE.read_text(encoding="utf-8"))
+            if isinstance(data, dict) and isinstance(data.get("cookies"), list):
+                cargadas.extend(data["cookies"])
+        except Exception:
+            pass
+    if ML_PORTAL_COOKIE:
+        cargadas.extend(parsear_cookies_ml(ML_PORTAL_COOKIE))
+    if cargadas:
+        try:
+            ctx.add_cookies(cargadas)
+        except Exception as e:
+            log(f"  Aviso al inyectar cookies en Playwright: {type(e).__name__}")
+    return len(cargadas)
+
+
+def cosechar_playwright(headless=None, playwright_factory=None):
+    """
+    Cosecha ofertas de Mercado Livre con Playwright usando sesión persistente
+    (.ml_playwright_profile), manejo de cookies y reintentos con backoff.
+
+    Devuelve (items, estado) donde estado in {"ok", "bloqueo_captcha", "sin_playwright", "sin_sesion"}.
+    """
+    if os.environ.get("ML_USAR_PLAYWRIGHT", "1").strip().lower() in ("0", "false", "no"):
+        return [], "desactivado"
+
+    if playwright_factory is None:
+        try:
+            from playwright.sync_api import sync_playwright
+            playwright_factory = sync_playwright
+        except ImportError:
+            log("  [Playwright] librería no instalada; se usa respaldo requests.")
+            return [], "sin_playwright"
+
+    if headless is None:
+        headless = os.environ.get("ML_HEADLESS", "1").strip().lower() not in ("0", "false", "no")
+
+    PW_PROFILE_DIR.mkdir(parents=True, exist_ok=True)
+    log("Consultando ofertas de Mercado Livre con Playwright (sesión persistente)...")
+    log(f"  [COOKIE-ESTRUCTURA] {_estructura_cookie()}")
+
+    items = []
+    anuncios_descartados = 0
+    sin_sesion = 0
+    bloqueado_captcha = False
+
+    with playwright_factory() as p:
+        ctx = p.chromium.launch_persistent_context(
+            user_data_dir=str(PW_PROFILE_DIR),
+            headless=headless,
+            locale="pt-BR",
+            user_agent=UA["User-Agent"],
+            viewport={"width": 1366, "height": 900},
+            args=["--disable-blink-features=AutomationControlled"],
+        )
+        try:
+            n_cookies = _cargar_cookies_en_contexto(ctx)
+            log(f"  [Playwright] perfil={PW_PROFILE_DIR.name} | cookies inyectadas={n_cookies} | headless={headless}")
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+
+            for cat_nombre, url in ML_CATEGORIAS:
+                estado, html = _navegar_con_backoff(page, url, cat_nombre)
+                if estado == "bloqueo_captcha":
+                    bloqueado_captcha = True
+                    break
+                if estado != "ok":
+                    sin_sesion += 1
+                    continue
+                nuevos, anu, con_polys = _parsear_html_ofertas(html, cat_nombre)
+                anuncios_descartados += anu
+                if not con_polys:
+                    sin_sesion += 1
+                    continue
+                for it in nuevos:
+                    it["fuente"] = "ML Ofertas Playwright"
+                items.extend(nuevos)
+                time.sleep(random.uniform(0.8, 1.8))
+
+            if items or not bloqueado_captcha:
+                _guardar_estado_playwright(ctx)
+        finally:
+            ctx.close()
+
+    if bloqueado_captcha:
+        log("  [BLOQUEO ML] Mercado Livre devolvió muro de verificación/CAPTCHA (/captcha/wall o /account-verification). "
+            "Ejecuta 'python agente_ml.py --login' en un navegador visible o renueva ML_PORTAL_COOKIE.")
+        return [], "bloqueo_captcha"
+
+    log(f"Playwright ML: {len(items)} ofertas obtenidas"
+        + (f" | {sin_sesion} categoría(s) sin tarjetas" if sin_sesion else "")
+        + (f" | {anuncios_descartados} enlaces de ANUNCIO descartados" if anuncios_descartados else ""))
+    return items, ("ok" if items else "sin_sesion")
+
+
+def iniciar_sesion_ml():
+    """Abre Chromium visible con perfil persistente para iniciar sesión/verificar en ML."""
+    from playwright.sync_api import sync_playwright
+    PW_PROFILE_DIR.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        ctx = p.chromium.launch_persistent_context(
+            user_data_dir=str(PW_PROFILE_DIR),
+            headless=False,
+            locale="pt-BR",
+            user_agent=UA["User-Agent"],
+            viewport={"width": 1366, "height": 900},
+        )
+        _cargar_cookies_en_contexto(ctx)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page.goto("https://www.mercadolivre.com.br/ofertas?category=MLB1648", wait_until="domcontentloaded")
+        print("\nInicia sesión / completa la verificación en la ventana abierta y pulsa ENTER aquí...")
+        input()
+        _guardar_estado_playwright(ctx)
+        ctx.close()
+    print(f"Sesión guardada en {PW_PROFILE_DIR} y {PW_STATE_FILE}.")
+
+
 def cosechar_scraping():
     items = []
     sin_sesion = 0
@@ -362,10 +729,6 @@ def cosechar_scraping():
     log(f"  [COOKIE-ESTRUCTURA] {_estructura_cookie()}")
 
     scrape_targets = list(ML_CATEGORIAS)
-    # Las búsquedas por texto están DESACTIVADAS por defecto: /ofertas?q=...
-    # ignora la consulta y devuelve una lista genérica, así que eran ~96
-    # peticiones (con 1.5s de espera cada una = ~2.5 min) que no aportaban
-    # ofertas nuevas, solo duplicados que luego se descartaban.
     if os.environ.get("ML_USAR_BUSQUEDA", "").strip().lower() in ("1", "true", "si", "sí"):
         for cat_nombre, query in CATEGORIAS_BUSQUEDA:
             scrape_targets.append(
@@ -380,173 +743,18 @@ def cosechar_scraping():
             if r.status_code != 200:
                 log(f"    [{cat_nombre}] HTTP {r.status_code}: se salta")
                 continue
-
-            soup = BeautifulSoup(r.text, "html.parser")
-            polys = soup.select(".poly-card")
-            if not polys:
-                # Cáscara anti-bot de ML: 200, pero sin un solo producto.
-                # Ver la explicación de ML_PORTAL_COOKIE al principio del archivo.
+            if _es_bloqueo_ml(r.url, html=r.text):
                 sin_sesion += 1
                 continue
-
-            # ── CUPÓN Y PIX REALES POR PRODUCTO (del JSON de ML) ────────────
-            # Mercado Livre publica en su propia página de ofertas, por cada
-            # producto, si tiene cupón aplicable y si tiene descuento Pix:
-            #
-            #   "tracks":{"price":{"promotions":[
-            #        {"campaigns":[{"type":"PIX"}],"type":"price_decrement"}],
-            #        "price":800.1}}          <- precio REAL con PIX
-            #
-            #   "promotions":[{"type":"coupon","text":"{1} com Cupom",
-            #                  "values":[{"price":{"value":4960}}]}]
-            #
-            # Medido sobre 184 productos: solo el 5,4% tiene cupón y el 39,7%
-            # tiene Pix. El bot mostraba cupón en el 100% de los posts, así que
-            # la mayoría no aplicaban (el usuario lo comprobó: ML le dijo
-            # "Seu cupom foi salvo em Cupons, pois não se aplica a esta compra").
-            # Con esto ya no se adivina: se lee lo que ML dice de ESE producto.
-            promos_por_producto = _extraer_promos_ml(r.text)
-
-            for card in polys:
-                t_el = card.select_one(".poly-component__title")
-                if not t_el:
-                    continue
-                titulo = t_el.get_text(strip=True)
-
-                link_el = card.select_one("a")
-                if not link_el or not link_el.get("href"):
-                    continue
-                url_raw = link_el["href"].split("?")[0].split("#")[0]
-
-                # ── FUERA LOS ANUNCIOS (2026-10-08) ──────────────────────────
-                # Mercado Livre mete en la grilla de ofertas enlaces de CONTADOR
-                # DE CLICS de sus anuncios:
-                #     https://click1.mercadolivre.com.br/mclics/clicks/external/MLB/count
-                # NO son la página del producto. Medido: 41 de 238 ofertas (17%)
-                # venían así. Publicar eso es mandar a la gente a un enlace que
-                # no es el del producto que anuncia el post: una oferta falsa.
-                if PATRON_ANUNCIO.search(url_raw):
-                    anuncios_descartados += 1
-                    continue
-
-                img_el = card.select_one("img")
-                imagen = img_el.get("src") or img_el.get("data-src") if img_el else None
-
-                curr_el = card.select_one(".poly-price__current .andes-money-amount__fraction")
-                curr_cents = card.select_one(".poly-price__current .andes-money-amount__cents")
-                prev_el = card.select_one(".poly-price__label s .andes-money-amount__fraction")
-                prev_cents = card.select_one(".poly-price__label s .andes-money-amount__cents")
-
-                if not curr_el or not prev_el:
-                    continue
-
-                def parse_val(frac, cent):
-                    try:
-                        f = frac.get_text(strip=True).replace(".", "")
-                        c = cent.get_text(strip=True) if cent else "00"
-                        return float(f"{f}.{c}")
-                    except Exception:
-                        return None
-
-                p_act = parse_val(curr_el, curr_cents)
-                p_ant = parse_val(prev_el, prev_cents)
-
-                if not p_act or not p_ant or p_ant <= p_act:
-                    continue
-
-                desc_pct = round((p_ant - p_act) / p_ant * 100, 1)
-                if desc_pct < ML_DESC_MIN:
-                    continue
-
-                # Parcelas y envío gratis leídos del propio texto del anuncio:
-                # ML los pinta como "em até 12x R$ 24,92 sem juros" y
-                # "Frete grátis". No cuesta ninguna petición extra.
-                txt_card = card.get_text(" ", strip=True).lower()
-                cuotas = None
-                m_cuotas = re.search(r"(\d{1,2})\s*x\s*(?:de\s*)?r\$", txt_card)
-                if m_cuotas:
-                    try:
-                        cuotas = int(m_cuotas.group(1))
-                    except ValueError:
-                        cuotas = None
-                sin_interes = True if "sem juros" in txt_card else None
-                envio_gratis = ("frete gr" in txt_card and "tis" in txt_card) or \
-                               ("frete grátis" in txt_card) or ("frete gratis" in txt_card)
-
-                # ── DESCUENTO PIX: NO SE CAPTURA AQUÍ ────────────────────────
-                # Se intentó leerlo del anuncio y salió MAL: el texto de la
-                # tarjeta viene todo concatenado, así que un regex de "% ... pix"
-                # enganchaba el descuento del PRODUCTO (73% OFF, 70% OFF...) y lo
-                # guardaba como si fuera un descuento de Pix. Eso habría sido
-                # peor que el bug original: prometer un 73% en Pix inexistente.
-                #
-                # Hasta tener una fuente fiable (la ficha del producto, que sí lo
-                # muestra, pero exige 1 petición por producto) el campo va VACÍO.
-                # ── CUPÓN Y PIX LEÍDOS DE ML (no adivinados) ─────────────────
-                # Se cruza la URL del producto con lo que ML publica en la
-                # página de ofertas. Si ML no dice que el producto tiene cupón,
-                # NO se le pone ninguno: antes se le asignaba uno del catálogo
-                # por categoría y en la compra real no aplicaba.
-                pid = None
-                m_prod = re.search(r"/p/(MLB\d+)", url_raw)
-                if m_prod:
-                    pid = m_prod.group(1)
-                info = promos_por_producto.get(pid, {}) if pid else {}
-
-                cupon_ml = None
-                if info.get("cupon"):
-                    cupon_ml = info.get("precio_cupon")
-
-                # ── PIX: ahora SÍ se conoce el porcentaje real ───────────────
-                # El % sale de comparar el precio normal (el del plan de cuotas)
-                # con el precio de la campaña Pix. Antes se buscaba un "% ... pix"
-                # en el texto, donde solo dice "no Pix", así que nunca aparecía.
-                # Y como el usuario descubrió mirando la ficha de una TV, los dos
-                # precios están en el JSON y la correlación es perfecta (medido:
-                # 25 con campaña Pix y 25 con descuento real).
-                pix_desc = ""
-                precio_pix = info.get("precio_pix") if info.get("pix") else None
-                pix_pct = info.get("pix_pct")
-                if precio_pix and pix_pct and pix_pct >= 1:
-                    pix_desc = f"{pix_pct:.0f}% OFF"
-                    try:
-                        precio_pix = round(float(precio_pix), 2)
-                    except (TypeError, ValueError):
-                        precio_pix = None
-                else:
-                    # Campaña Pix sin rebaja real: no se muestra nada
-                    precio_pix = None
-                    pix_pct = None
-
-                items.append({
-                    "id": slug_id(titulo),
-                    "nombre": titulo,
-                    "precio": p_act,
-                    "precio_anterior": p_ant,
-                    "desc_pct": desc_pct,
-                    "imagen": imagen,
-                    "url": aplicar_tag(url_raw),
-                    "loja": "Mercado Livre",
-                    "categoria": cat_nombre,
-                    "fuente": "ML Ofertas Web",
-                    "cuotas": cuotas,
-                    "cuotas_sin_interes": sin_interes,
-                    "envio_gratis": envio_gratis,
-                    "pix": pix_desc,
-                    # Campos nuevos, TODOS leídos de ML (no adivinados):
-                    "ml_tiene_cupon": bool(info.get("cupon")),
-                    "ml_precio_cupon": cupon_ml,
-                    "ml_tiene_pix": bool(info.get("pix")),
-                    "ml_precio_pix": precio_pix,
-                    "ml_precio_normal": info.get("precio_normal"),
-                    "ml_pix_pct": pix_pct,
-                })
-        except Exception as e:
+            nuevos, anu, con_polys = _parsear_html_ofertas(r.text, cat_nombre)
+            anuncios_descartados += anu
+            if not con_polys:
+                sin_sesion += 1
+                continue
+            items.extend(nuevos)
+        except Exception:
             continue
 
-    # ── DIAGNÓSTICO HONESTO ───────────────────────────────────────────────────
-    # El 2026-10-06 el bot se quedó en 0 ofertas de ML durante horas y el log
-    # solo decía "0 ofertas obtenidas". Nunca más sin decir POR QUÉ.
     if not items:
         if not ML_PORTAL_COOKIE:
             log("  [DIAGNÓSTICO] ML_PORTAL_COOKIE no está configurada. Sin esa cookie "
@@ -655,6 +863,10 @@ def _extraer_promos_ml(html):
 # ─── MAIN ─────────────────────────────────────────────────────────────────────
 
 def main():
+    if "--login" in sys.argv:
+        iniciar_sesion_ml()
+        return
+
     print("=" * 60)
     print("  CRIBA · AGENTE MERCADO LIVRE")
     print(f"  {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
@@ -666,7 +878,12 @@ def main():
     if token:
         items_api = cosechar_api(token)
 
-    items_scrape = cosechar_scraping()
+    items_pw, estado_pw = cosechar_playwright()
+    items_scrape = items_pw
+    if estado_pw in ("sin_playwright", "desactivado") or (
+        not items_pw and estado_pw not in ("bloqueo_captcha",)
+    ):
+        items_scrape = cosechar_scraping()
     todos = items_api + items_scrape
 
     ahora_dt = datetime.now(timezone.utc)

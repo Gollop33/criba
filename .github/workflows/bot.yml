@@ -141,6 +141,11 @@ jobs:
         continue-on-error: true
         run: python cupones_pelando.py
 
+      - name: instalar chromium para playwright (solo full)
+        if: github.event.inputs.modo != 'publicar'
+        continue-on-error: true
+        run: python -m playwright install chromium
+
       - name: cosechar mercado livre (agente_ml)
         if: github.event.inputs.modo != 'publicar'
         continue-on-error: true
@@ -338,6 +343,10 @@ jobs:
       - name: pruebas de amazon (offline)
         continue-on-error: true
         run: python probar_amazon.py
+
+      - name: pruebas de playwright ml (offline)
+        continue-on-error: true
+        run: python probar_ml_playwright.py
 
       # ── Pruebas de Shopee (offline, no gastan cuota de la API) ────────────
       # Firma SHA256, construcción de las consultas GraphQL, traducción de una
