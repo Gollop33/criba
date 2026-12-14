@@ -118,16 +118,32 @@ def aplicar_tag(url):
     u_clean = url.split("?")[0]
     return f"{u_clean}?tag={AMAZON_TAG}"
 
-def parse_precio(texto):
-    if not texto:
+def parse_precio(texto, centavos=False):
+    if texto is None:
         return None
-    m = re.search(r"R\$\s*([\d\.,]+)", texto)
-    if m:
-        try:
-            return float(m.group(1).replace(".", "").replace(",", "."))
-        except Exception:
-            return None
-    return None
+    try:
+        from precio_util import parsear_precio
+        return parsear_precio(texto, centavos=centavos)
+    except Exception:
+        m = re.search(r"R\$\s*([\d\.,]+)", str(texto))
+        if m:
+            try:
+                return float(m.group(1).replace(".", "").replace(",", "."))
+            except Exception:
+                return None
+        return None
+
+
+def _extraer_precio_amazon(el):
+    """Extrae (precio, texto_crudo) evitando el bug de a-price-decimal vacío."""
+    if el is None:
+        return None, ""
+    try:
+        from precio_util import extraer_precio_elemento
+        return extraer_precio_elemento(el)
+    except Exception:
+        raw = el.get_text(" ", strip=True)
+        return parse_precio(raw), raw
 
 
 # ─── FICHA DE PRODUCTO DE AMAZON (precio real, no inventado) ──────────────────
@@ -154,12 +170,14 @@ def datos_ficha_amazon(url, timeout=14):
         if not titulo:
             return None
 
-        # Precios visibles: el primero suele ser el de "à vista"/Pix y los
-        # siguientes el precio de lista (el tachado).
-        visibles = [parse_precio(s.get_text()) for s in soup.select("span.a-price span.a-offscreen")]
+        # Precios visibles: leer por bloque a-price para evitar a-price-decimal vacío.
+        visibles = [_extraer_precio_amazon(s)[0] for s in soup.select("span.a-price")]
         visibles = [p for p in visibles if p]
-        lista = [parse_precio(s.get_text()) for s in soup.select(
-            "span.basisPrice span.a-offscreen, span.a-text-price span.a-offscreen")]
+        if not visibles:
+            visibles = [parse_precio(s.get_text()) for s in soup.select("span.a-price span.a-offscreen")]
+            visibles = [p for p in visibles if p]
+        lista = [_extraer_precio_amazon(s)[0] for s in soup.select(
+            "span.basisPrice, span.a-text-price")]
         lista = [p for p in lista if p]
 
         if not visibles:
@@ -225,12 +243,12 @@ def cosechar_bestsellers():
                 imagen = img_el.get("src") if img_el else None
 
                 price_el = card.find("span", class_=lambda c: c and ("price" in c or "amount" in c))
-                p_act = parse_precio(price_el.text) if price_el else None
+                p_act, p_crudo = _extraer_precio_amazon(price_el)
                 if not p_act:
                     continue
 
                 basis_el = card.find("span", class_=lambda c: c and ("basis" in c or "strike" in c or "text-price" in c))
-                p_ant = parse_precio(basis_el.text) if basis_el else None
+                p_ant, _ = _extraer_precio_amazon(basis_el)
 
                 # HONESTIDAD — antes aquí se INVENTABA el descuento:
                 #   if desc_pct < 15:
@@ -257,6 +275,7 @@ def cosechar_bestsellers():
                     "nombre": titulo,
                     "precio": round(p_act, 2),
                     "precio_anterior": round(p_ant, 2) if p_ant else None,
+                    "precio_crudo": p_crudo,
                     "desc_pct": desc_pct,
                     "imagen": imagen,
                     "url": aplicar_tag(url_clean),
@@ -408,6 +427,12 @@ def main():
 
     vistos = set()
     filtrados = []
+    bloqueados_precio = 0
+    try:
+        from precio_util import freno_precio
+    except ImportError:
+        freno_precio = None
+
     for it in todos:
         it["encontrado_em"] = ahora_iso
         it["expira_em"] = expira_iso
@@ -415,12 +440,31 @@ def main():
         if f"tag={AMAZON_TAG}" not in it["url"]:
             it["url"] = aplicar_tag(it["url"])
 
+        if freno_precio:
+            chk = freno_precio(
+                it.get("precio"),
+                titulo=it.get("nombre", ""),
+                fuente=it.get("fuente") or "Amazon",
+                precio_crudo=it.pop("precio_crudo", it.get("precio")),
+                precio_anterior=it.get("precio_anterior"),
+            )
+            if not chk["ok"]:
+                bloqueados_precio += 1
+                continue
+            it["precio"] = chk["precio"]
+            it["precio_anterior"] = chk["precio_anterior"]
+        else:
+            it.pop("precio_crudo", None)
+
         clave = normalizar(it["nombre"])[:32]
         # umbral configurable (antes 15% fijo, que junto al tope de 40 dejaba
         # todo el sistema en 33 ofertas de Amazon)
         if clave and clave not in vistos and it["desc_pct"] >= AZ_DESC_MIN:
             vistos.add(clave)
             filtrados.append(it)
+
+    if bloqueados_precio:
+        log(f"Freno de precio: {bloqueados_precio} oferta(s) bloqueada(s) (ver logs/precios_bloqueados.jsonl)")
 
     filtrados.sort(key=lambda x: x["desc_pct"], reverse=True)
     seleccionados = filtrados[:AZ_MAX_ACHADOS]

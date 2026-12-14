@@ -1252,6 +1252,11 @@ def armar_fila_rotativa():
     descartados_viejos = 0   # ofertas sin confirmar en las últimas MAX_EDAD_HORAS
     descartados_anuncio = 0  # enlaces de anuncio de ML (no son el producto)
     descartados_pocas_ventas = 0  # ofertas con < VENTAS_MIN ventas demostradas
+    descartados_precio = 0   # ofertas bloqueadas por freno de precio absurdo
+    try:
+        from precio_util import freno_precio as _freno_precio
+    except ImportError:
+        _freno_precio = None
 
     for item in (items_esp + items_achados + items_ml + items_amz):
         pid = item.get("id") or item.get("nombre", "")[:40]
@@ -1319,6 +1324,21 @@ def armar_fila_rotativa():
             descartados_viejos += 1
             continue
 
+        # FRENO DE PRECIO ABSURDO: nunca guardar en fila un precio imposible.
+        if _freno_precio:
+            _chk = _freno_precio(
+                item.get("precio"),
+                titulo=nombre_prod,
+                fuente=item.get("fuente") or loja or "gerar_fila_posts",
+                precio_crudo=item.get("precio"),
+                precio_anterior=item.get("precio_anterior"),
+            )
+            if not _chk["ok"]:
+                descartados_precio += 1
+                continue
+            item["precio"] = _chk["precio"]
+            item["precio_anterior"] = _chk["precio_anterior"]
+
         cat = clasificar_categoria(nombre_prod)
         item["categoria_canal"] = cat
         todos_candidatos.append(item)
@@ -1326,6 +1346,8 @@ def armar_fila_rotativa():
     print(f"  • Descartadas por ANTIGUAS (> {MAX_EDAD_HORAS:.0f}h sin confirmar): {descartados_viejos}")
     print(f"  • Descartadas por ENLACE DE ANUNCIO (no es el producto): {descartados_anuncio}")
     print(f"  • Descartadas por POCAS VENTAS (< {VENTAS_MIN}): {descartados_pocas_ventas}")
+    if descartados_precio:
+        print(f"  • Descartadas por PRECIO ABSURDO: {descartados_precio}")
 
     # Dividir candidatos por tienda
     cola_ml = [x for x in todos_candidatos if "Mercado Livre" in x.get("loja", "")]
@@ -1370,6 +1392,18 @@ def armar_fila_rotativa():
             continue
         if not es_producto_del_canal(esp.get("nombre", "")):
             continue
+        if _freno_precio:
+            _chk_esp = _freno_precio(
+                esp.get("precio"),
+                titulo=esp.get("nombre", ""),
+                fuente=esp.get("fuente") or esp.get("loja") or "especificas",
+                precio_crudo=esp.get("precio"),
+                precio_anterior=esp.get("precio_anterior"),
+            )
+            if not _chk_esp["ok"]:
+                continue
+            esp["precio"] = _chk_esp["precio"]
+            esp["precio_anterior"] = _chk_esp["precio_anterior"]
         pid = esp.get("id") or esp.get("nombre", "")[:40]
         permitido_esp = True
         if pid in bloqueados_48h:

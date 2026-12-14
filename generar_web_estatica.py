@@ -192,6 +192,28 @@ def main():
     ofertas = [o for o in ofertas if isinstance(o, dict)
                and link_de(o) and o.get("precio")]
 
+    try:
+        from precio_util import freno_precio
+        sanas = []
+        for o in ofertas:
+            chk = freno_precio(
+                o.get("precio"),
+                titulo=o.get("nombre", ""),
+                fuente=o.get("fuente") or o.get("loja") or "generar_web_estatica",
+                precio_crudo=o.get("precio"),
+                precio_anterior=o.get("precio_anterior"),
+            )
+            if chk["ok"]:
+                o["precio"] = chk["precio"]
+                o["precio_anterior"] = chk["precio_anterior"]
+                sanas.append(o)
+        quitadas = len(ofertas) - len(sanas)
+        if quitadas:
+            log(f"  ⛔ [FRENO PRECIO] {quitadas} oferta(s) con precio absurdo fuera del sitio")
+        ofertas = sanas
+    except ImportError:
+        pass
+
     log(f"Ofertas con enlace y precio: {len(ofertas)} | Cupones: {len(cupones)}")
 
     bloque = bloque_estatico(ofertas, cupones, maximo)

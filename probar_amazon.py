@@ -82,11 +82,61 @@ def main():
     print("  CRIBA · PRUEBAS OFFLINE · AGENTE AMAZON")
     print("=" * 68)
 
-    # ── 1. parse_precio ──────────────────────────────────────────────────────
+    # ── 1. parse_precio y freno_precio (incluye casos x100 y centavos) ───────
+    from bs4 import BeautifulSoup
+    from precio_util import extraer_precio_elemento, formatear_brl, freno_precio
+    import tempfile
+    from pathlib import Path
+
     check("parse_precio('R$ 1.420,30')", az.parse_precio("R$ 1.420,30") == 1420.30)
     check("parse_precio('R$1.499,00')", az.parse_precio("R$1.499,00") == 1499.00)
+    check("parse_precio('R$2529.66')", az.parse_precio("R$2529.66") == 2529.66)
+    check("parse_precio('R$1.89900') (decimal vacío)", az.parse_precio("R$1.89900") == 1899.00)
+    check("parse_precio('R$10.99900') (decimal vacío)", az.parse_precio("R$10.99900") == 10999.00)
     check("parse_precio('sin precio') es None", az.parse_precio("sin precio") is None)
     check("parse_precio('') es None", az.parse_precio("") is None)
+
+    casos_centavos = [
+        ("252966", 2529.66, "R$2.529,66"),
+        ("399900", 3999.00, "R$3.999,00"),
+        ("189900", 1899.00, "R$1.899,00"),
+        ("1099900", 10999.00, "R$10.999,00"),
+    ]
+    for crudo, esperado, brl in casos_centavos:
+        val = az.parse_precio(crudo)
+        check(f"centavos {crudo} -> {brl}", val == esperado and formatear_brl(val) == brl,
+              f"-> {val}")
+
+    html_bug_amazon = (
+        '<span class="a-price"><span class="a-offscreen">R$99900</span>'
+        '<span aria-hidden="true"><span class="a-price-symbol">R$</span>'
+        '<span class="a-price-whole">999<span class="a-price-decimal"></span></span>'
+        '<span class="a-price-fraction">00</span></span></span>'
+    )
+    soup_bug = BeautifulSoup(html_bug_amazon, "html.parser").select_one("span.a-price")
+    val_dom, _ = extraer_precio_elemento(soup_bug)
+    check("DOM a-price-whole/fraction sin coma (R$99900 -> 999.0)", val_dom == 999.00, f"-> {val_dom}")
+
+    with tempfile.TemporaryDirectory() as tmpd:
+        log_tmp = Path(tmpd) / "bloqueados.jsonl"
+        chk_ok = freno_precio(10999.00, titulo="Acer Nitro V16 RTX 4060",
+                              fuente="Amazon Bestsellers", log_path=log_tmp)
+        check("freno_precio acepta R$10.999,00 legítimo", chk_ok["ok"] and chk_ok["precio"] == 10999.00)
+
+        chk_abs = freno_precio(252966.0, titulo="Placa de Vídeo RX 7600",
+                               fuente="Amazon Bestsellers", precio_crudo="R$ 252.966",
+                               log_path=log_tmp)
+        check("freno_precio bloquea R$252.966 absurdo", not chk_abs["ok"])
+        chk_perf = freno_precio(3500.0, titulo="Perfume Malbec 100ml",
+                                fuente="Amazon Bestsellers", precio_crudo="R$ 3.500,00",
+                                log_path=log_tmp)
+        check("freno_precio bloquea perfume sobre techo R$2.500", not chk_perf["ok"])
+        lineas_log = [json.loads(l) for l in log_tmp.read_text(encoding="utf-8").splitlines() if l.strip()]
+        check("log de bloqueados registra título, precio_crudo y fuente",
+              len(lineas_log) == 2
+              and lineas_log[0]["titulo"] == "Placa de Vídeo RX 7600"
+              and lineas_log[0]["precio_crudo"] == "R$ 252.966"
+              and lineas_log[0]["fuente"] == "Amazon Bestsellers")
 
     # ── 2. Ficha de producto: precio real ────────────────────────────────────
     import requests

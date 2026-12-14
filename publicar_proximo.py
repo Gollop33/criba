@@ -571,6 +571,25 @@ def publicar_un_post(es_test=False):
             except Exception as e:
                 print(f"  ℹ️  [API ML] sin verificar ({type(e).__name__})")
 
+        # Freno de precio absurdo antes de publicar en WhatsApp
+        if cand.get("tipo") != "cupon":
+            try:
+                from precio_util import freno_precio
+                _chk = freno_precio(
+                    cand.get("precio"),
+                    titulo=tit_c,
+                    fuente=cand.get("fuente") or cand.get("loja") or "publicar_proximo",
+                    precio_crudo=cand.get("precio"),
+                    precio_anterior=cand.get("precio_anterior"),
+                )
+                if not _chk["ok"]:
+                    print(f"  ⛔ [FRENO PRECIO] No se publica: {tit_c[:44]} ({_chk['motivo']})")
+                    continue
+                cand["precio"] = _chk["precio"]
+                cand["precio_anterior"] = _chk["precio_anterior"]
+            except ImportError:
+                pass
+
         lf = resolver_link_afiliado(cand.get("url", ""), cand.get("loja", ""), cookie_portal)
         if lf is None:
             print(f"  ⏭️  [Regla de Oro] /go/ no monetiza: {tit_c[:45]}")
