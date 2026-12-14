@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-14T11:31:08+00:00",
-  "total": 479,
+  "actualizado": "2026-12-14T13:29:23+00:00",
+  "total": 481,
   "fuentes": [
-    "Telegram ML Afiliados",
-    "ML Oficial"
+    "ML Oficial",
+    "Telegram ML Afiliados"
   ],
   "cupones": [
     {
@@ -6434,6 +6434,32 @@
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]",
       "estado": "ativo"
+    },
+    {
+      "codigo": "CORREAQUI",
+      "desconto": "8% OFF",
+      "compra_minima": "R$199",
+      "limite": "R$100",
+      "hasta": "",
+      "categoria": "Tecnologia",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-14T13:09:13+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "VALEHOJEMELI",
+      "desconto": "8% OFF",
+      "compra_minima": "R$199",
+      "limite": "R$100",
+      "hasta": "2026-12-14",
+      "categoria": "Tecnologia",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-14T13:09:13+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
   ]
 }
