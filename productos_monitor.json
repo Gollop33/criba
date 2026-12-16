@@ -1,167 +1,23 @@
 {
-  "actualizado": "2026-12-16T03:30:42+00:00",
+  "actualizado": "2026-12-16T03:37:43+00:00",
   "total": 54,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
-      "precio_ref": 13.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
-      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
-      "precio_ref": 19.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
     {
       "busqueda": "kit 4 unidades forma com tampa gelo ice",
       "nombre": "Kit 4 Unidades Forma Com Tampa Gelo Ice Flexivel Forminha Fundo Silicone 14 Cubos Alimentos Frutas Papinha",
       "precio_ref": 18.49,
       "categoria": "Bebê",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
-      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
-      "precio_ref": 19.99,
+      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
+      "precio_ref": 13.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
-      "precio_ref": 21.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "black decker mixer multiuso sem fio com haste",
-      "nombre": "BLACK+DECKER Mixer Multiuso Sem Fio com Haste Removível M150",
-      "precio_ref": 45.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "tp link switch gigabit de mesa com 5",
-      "nombre": "TP-Link Switch Gigabit De Mesa Com 5 Portas 10/100/1000 Ls1005G Smb",
-      "precio_ref": 88.0,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
-      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
-      "precio_ref": 65.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "tp link archer t2u nano adaptador wi fi",
-      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
-      "precio_ref": 72.3,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
-      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
-      "precio_ref": 55.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "sanduicheira eletrica cadence click 220v",
-      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
-      "precio_ref": 69.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "jbl fone de ouvido in ear c50hi preto",
-      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
-      "precio_ref": 40.94,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "950ml garrafa termica aco inoxidavel com alca paracord",
-      "nombre": "950mL Garrafa Térmica Aço Inoxidável Com Alça Paracord (Preto)",
-      "precio_ref": 69.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua acqua pure para",
-      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
-      "precio_ref": 60.53,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
-      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
-      "precio_ref": 36.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
-      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
-      "precio_ref": 87.89,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
-      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
-      "precio_ref": 89.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 64.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
-      "nombre": "UGREEN Adaptador USB Bluetooth para PC, receptor Dongle Bluetooth 6.0 EDR & BLE, Plug & Play para Windows 11/10/8.1, para fon",
-      "precio_ref": 56.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua para purificador electrolux",
-      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
-      "precio_ref": 50.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
       "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
@@ -169,7 +25,31 @@
       "precio_ref": 75.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
+      "precio_ref": 21.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
+      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
+      "precio_ref": 55.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
+      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
+      "precio_ref": 19.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
       "busqueda": "chaleira eletrica 2 litros inox cor aco 110v",
@@ -177,119 +57,127 @@
       "precio_ref": 36.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "air fryer oven philco 11l 8 funcoes visor",
-      "nombre": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
-      "precio_ref": 283.42,
+      "busqueda": "filtro refil original de agua para purificador electrolux",
+      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+      "precio_ref": 50.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "mondial micro ondas preto 1200w 110v mo 01",
-      "nombre": "MONDIAL Micro-Ondas, Preto, 1200W, 110V - MO-01-21-B | Tira Odor",
-      "precio_ref": 439.0,
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 60.53,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "echo dot smart speaker com alexa som vibrante",
-      "nombre": "Echo Dot Smart speaker com Alexa, som vibrante e potente, Wi-Fi e Bluetooth | Cor Preta, com Acesso Antecipado à Alexa+",
-      "precio_ref": 389.0,
+      "busqueda": "black decker mixer multiuso sem fio com haste",
+      "nombre": "BLACK+DECKER Mixer Multiuso Sem Fio com Haste Removível M150",
+      "precio_ref": 45.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "sanduicheira eletrica cadence click 220v",
+      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
+      "precio_ref": 69.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 64.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "tp link archer t2u nano adaptador wi fi",
+      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
+      "precio_ref": 72.3,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "jbl fone de ouvido in ear c50hi preto",
+      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
+      "precio_ref": 40.94,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "tp link switch gigabit de mesa com 5",
+      "nombre": "TP-Link Switch Gigabit De Mesa Com 5 Portas 10/100/1000 Ls1005G Smb",
+      "precio_ref": 88.0,
+      "categoria": "Casa & Móveis",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
+      "nombre": "UGREEN Adaptador USB Bluetooth para PC, receptor Dongle Bluetooth 6.0 EDR & BLE, Plug & Play para Windows 11/10/8.1, para fon",
+      "precio_ref": 56.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "apple iphone 17 de 256 gb preto",
-      "nombre": "Apple iPhone 17 de 256 GB — Preto",
-      "precio_ref": 6221.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "apple iphone 15 128 gb azul",
-      "nombre": "Apple iPhone 15 (128 GB) — Azul",
-      "precio_ref": 3799.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "stanley garrafa termica quick flip black 710ml",
-      "nombre": "Stanley Garrafa Térmica Quick Flip Black 710ml",
-      "precio_ref": 154.9,
+      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
+      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
+      "precio_ref": 87.89,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "amazon fire tv stick hd modelo mais recente",
-      "nombre": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simple",
-      "precio_ref": 269.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "conjunto de roteador sem fio wi fi 6",
-      "nombre": "Conjunto de Roteador Sem Fio WI-FI 6 Twibi Force AX Branco Intelbras",
-      "precio_ref": 339.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
-      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
-      "precio_ref": 120.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "smartphone motorola moto g06 128gb 4gb ram 8gb",
-      "nombre": "Smartphone Motorola Moto g06-128GB 4GB RAM + 8GB Ram Boost e Camera 50MP com AI Bateria de 5200 mAh Tela 6.9\" - Azul Marinho",
-      "precio_ref": 887.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
-      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
-      "precio_ref": 99.89,
+      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
+      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
+      "precio_ref": 36.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "apple iphone 16e de 128 gb preto",
-      "nombre": "Apple iPhone 16e de 128 GB — Preto",
-      "precio_ref": 3299.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "electrolux purificador de agua gelada fria e natural",
-      "nombre": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel",
-      "precio_ref": 639.0,
+      "busqueda": "950ml garrafa termica aco inoxidavel com alca paracord",
+      "nombre": "950mL Garrafa Térmica Aço Inoxidável Com Alça Paracord (Preto)",
+      "precio_ref": 69.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy a17 128gb 4gb 50mp tela",
-      "nombre": "Celular Samsung Galaxy A17, 128GB, 4GB, 50MP Tela 6.7\", IP54 - Preto",
-      "precio_ref": 1199.0,
-      "categoria": "Smartphones & Celulares",
+      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
+      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
+      "precio_ref": 89.99,
+      "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
+      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
+      "precio_ref": 19.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 65.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
       "busqueda": "smartphone motorola moto g35 5g 128gb 4gb ram",
@@ -297,95 +185,23 @@
       "precio_ref": 899.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "philips walita fritadeira airfryer serie 1000 xl 6",
-      "nombre": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V | Até 90% Menos Óleo – tecnologia RapidAir, 12 modos de pr",
-      "precio_ref": 329.0,
-      "categoria": "Cozinha & Eletro",
+      "busqueda": "apple iphone 15 128 gb azul",
+      "nombre": "Apple iPhone 15 (128 GB) — Azul",
+      "precio_ref": 3799.0,
+      "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
-      "busqueda": "stanley copo quencher rose quartz 1 18l",
-      "nombre": "Stanley Copo Quencher Rose Quartz 1.18L",
-      "precio_ref": 169.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "smartwatch samsung galaxy fit3 display 1 6 grafite",
-      "nombre": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
-      "precio_ref": 192.9,
-      "categoria": "Relógios & Smartwatches",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "switch gigabit de mesa com 8 portas tp",
-      "nombre": "Switch Gigabit de Mesa com 8 Portas TP-Link LS1008G",
-      "precio_ref": 118.0,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a57 5g 256gb 8gb ram",
-      "nombre": "Celular Samsung Galaxy A57 5G 256GB, 8GB RAM, Câmera Tripla de até 50MP, Selfie de 12MP, Tela Super AMOLED 6.7\", NFC, Recurso",
-      "precio_ref": 2776.67,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "smart tv lg 55 4k uhd nano ai",
-      "nombre": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
-      "precio_ref": 2150.0,
+      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
+      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
+      "precio_ref": 120.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "apple iphone 16 128 gb preto",
-      "nombre": "Apple iPhone 16 (128 GB) – Preto",
-      "precio_ref": 4776.67,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido sem fio tws tat1109wt",
-      "nombre": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAT1109WT/00, Bluetooth, Com Microfone, Até 24 horas de bateria, Branco",
-      "precio_ref": 99.0,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a07 128gb 4gb cam 50mp",
-      "nombre": "Celular Samsung Galaxy A07 128GB, 4GB, Câm. 50MP, Tela 6.7\"- Preto",
-      "precio_ref": 899.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "echo show 5 geracao mais recente smart display",
-      "nombre": "Echo Show 5 (Geração mais recente) | Smart display com Alexa, graves 2x mais potentes e som mais nítido | Cor Preta, com Aces",
-      "precio_ref": 629.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
-      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
-      "precio_ref": 526.2,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
       "busqueda": "air fryer philco 4l revestimento redstone 1500w paf40a",
@@ -393,7 +209,151 @@
       "precio_ref": 229.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "apple iphone 17 de 256 gb preto",
+      "nombre": "Apple iPhone 17 de 256 GB — Preto",
+      "precio_ref": 6221.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "mondial micro ondas preto 1200w 110v mo 01",
+      "nombre": "MONDIAL Micro-Ondas, Preto, 1200W, 110V - MO-01-21-B | Tira Odor",
+      "precio_ref": 439.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "conjunto de roteador sem fio wi fi 6",
+      "nombre": "Conjunto de Roteador Sem Fio WI-FI 6 Twibi Force AX Branco Intelbras",
+      "precio_ref": 339.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "apple iphone 16 128 gb preto",
+      "nombre": "Apple iPhone 16 (128 GB) – Preto",
+      "precio_ref": 4776.67,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "apple iphone 16e de 128 gb preto",
+      "nombre": "Apple iPhone 16e de 128 GB — Preto",
+      "precio_ref": 3299.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
+      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
+      "precio_ref": 99.89,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a17 128gb 4gb 50mp tela",
+      "nombre": "Celular Samsung Galaxy A17, 128GB, 4GB, 50MP Tela 6.7\", IP54 - Preto",
+      "precio_ref": 1199.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "smartwatch samsung galaxy fit3 display 1 6 grafite",
+      "nombre": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+      "precio_ref": 192.9,
+      "categoria": "Relógios & Smartwatches",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "amazon fire tv stick hd modelo mais recente",
+      "nombre": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simple",
+      "precio_ref": 269.0,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "electrolux purificador de agua gelada fria e natural",
+      "nombre": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel",
+      "precio_ref": 639.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "air fryer oven philco 11l 8 funcoes visor",
+      "nombre": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
+      "precio_ref": 283.42,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "switch gigabit de mesa com 8 portas tp",
+      "nombre": "Switch Gigabit de Mesa com 8 Portas TP-Link LS1008G",
+      "precio_ref": 118.0,
+      "categoria": "Casa & Móveis",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "stanley garrafa termica quick flip black 710ml",
+      "nombre": "Stanley Garrafa Térmica Quick Flip Black 710ml",
+      "precio_ref": 154.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "philips fone de ouvido sem fio tws tat1109wt",
+      "nombre": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAT1109WT/00, Bluetooth, Com Microfone, Até 24 horas de bateria, Branco",
+      "precio_ref": 99.0,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a07 128gb 4gb cam 50mp",
+      "nombre": "Celular Samsung Galaxy A07 128GB, 4GB, Câm. 50MP, Tela 6.7\"- Preto",
+      "precio_ref": 899.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "echo show 5 geracao mais recente smart display",
+      "nombre": "Echo Show 5 (Geração mais recente) | Smart display com Alexa, graves 2x mais potentes e som mais nítido | Cor Preta, com Aces",
+      "precio_ref": 629.0,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
+      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
+      "precio_ref": 526.2,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "philips walita fritadeira airfryer serie 1000 xl 6",
+      "nombre": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V | Até 90% Menos Óleo – tecnologia RapidAir, 12 modos de pr",
+      "precio_ref": 329.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
       "busqueda": "jbl tune 530bt fone bluetooth over ear sem",
@@ -401,7 +361,7 @@
       "precio_ref": 189.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
       "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
@@ -409,15 +369,7 @@
       "precio_ref": 1039.99,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
-    },
-    {
-      "busqueda": "liquidificador 1400 full oster preto 3 2l 127v",
-      "nombre": "Liquidificador 1400 Full Oster Preto 3,2L - 127V",
-      "precio_ref": 168.32,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
       "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
@@ -425,7 +377,7 @@
       "precio_ref": 231.01,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     },
     {
       "busqueda": "tramontina panela de pressao vancouver effect em aluminio",
@@ -433,7 +385,55 @@
       "precio_ref": 173.7,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T03:30:42+00:00"
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "smart tv lg 55 4k uhd nano ai",
+      "nombre": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+      "precio_ref": 2150.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a57 5g 256gb 8gb ram",
+      "nombre": "Celular Samsung Galaxy A57 5G 256GB, 8GB RAM, Câmera Tripla de até 50MP, Selfie de 12MP, Tela Super AMOLED 6.7\", NFC, Recurso",
+      "precio_ref": 2776.67,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "liquidificador 1400 full oster preto 3 2l 127v",
+      "nombre": "Liquidificador 1400 Full Oster Preto 3,2L - 127V",
+      "precio_ref": 168.32,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "stanley copo quencher rose quartz 1 18l",
+      "nombre": "Stanley Copo Quencher Rose Quartz 1.18L",
+      "precio_ref": 169.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g06 128gb 4gb ram 8gb",
+      "nombre": "Smartphone Motorola Moto g06-128GB 4GB RAM + 8GB Ram Boost e Camera 50MP com AI Bateria de 5200 mAh Tela 6.9\" - Azul Marinho",
+      "precio_ref": 887.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
+    },
+    {
+      "busqueda": "echo dot smart speaker com alexa som vibrante",
+      "nombre": "Echo Dot Smart speaker com Alexa, som vibrante e potente, Wi-Fi e Bluetooth | Cor Preta, com Acesso Antecipado à Alexa+",
+      "precio_ref": 389.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T03:37:43+00:00"
     }
   ]
 }
