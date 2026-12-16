@@ -1,31 +1,15 @@
 {
-  "actualizado": "2026-12-16T12:38:05+00:00",
+  "actualizado": "2026-12-16T12:44:59+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "lyor tapete de pedra diatomita para banheiro cinza",
-      "nombre": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm | Secagem rápida, super absorvente, diatomita antiderrapante",
-      "precio_ref": 42.63,
-      "categoria": "Beleza & Higiene",
+      "busqueda": "finish detergente para lava loucas em po 700g",
+      "nombre": "Finish Detergente para Lava Louças em pó 700g",
+      "precio_ref": 35.9,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
-      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
-      "precio_ref": 36.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
-      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
-      "precio_ref": 19.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "kit 4 unidades forma com tampa gelo ice",
@@ -33,31 +17,7 @@
       "precio_ref": 18.49,
       "categoria": "Bebê",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
-      "precio_ref": 21.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "limpador perfumado veja banho de cheiro 2l",
-      "nombre": "Limpador Perfumado Veja Banho de Cheiro 2L",
-      "precio_ref": 10.79,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "jbl fone de ouvido in ear c50hi preto",
-      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
-      "precio_ref": 40.94,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "sanremo rodo plastico para pia de 14cm cor",
@@ -65,15 +25,7 @@
       "precio_ref": 5.24,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "cif limpador especialista derrete gordura 500 ml",
-      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
-      "precio_ref": 15.2,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "chaleira eletrica 2 litros inox cor aco 110v",
@@ -81,55 +33,31 @@
       "precio_ref": 36.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "finish powerball detergente para lava loucas em tabletes",
-      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
-      "precio_ref": 39.52,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "finish detergente para lava loucas em po 700g",
-      "nombre": "Finish Detergente para Lava Louças em pó 700g",
-      "precio_ref": 35.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
-      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
-      "precio_ref": 32.4,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "ype detergente clear 5l detergente liquido",
-      "nombre": "Ypê Detergente Clear 5L | Detergente Líquido",
-      "precio_ref": 24.24,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
-      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
-      "precio_ref": 19.99,
+      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
+      "precio_ref": 21.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "limpador especialista cif derrete gordura 450 ml refil",
-      "nombre": "Limpador Especialista CIF Derrete Gordura 450 ml Refil Econômico (Packaging May Vary)",
-      "precio_ref": 7.97,
+      "busqueda": "limpador perfumado veja banho de cheiro 2l",
+      "nombre": "Limpador Perfumado Veja Banho de Cheiro 2L",
+      "precio_ref": 10.79,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
+      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
+      "precio_ref": 36.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "adaptador bluetooth usb 5 0 para pc e",
@@ -137,7 +65,63 @@
       "precio_ref": 13.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "finish powerball detergente para lava loucas em tabletes",
+      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
+      "precio_ref": 39.52,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "limpador especialista cif derrete gordura 450 ml refil",
+      "nombre": "Limpador Especialista CIF Derrete Gordura 450 ml Refil Econômico (Packaging May Vary)",
+      "precio_ref": 7.97,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "ype detergente clear 5l detergente liquido",
+      "nombre": "Ypê Detergente Clear 5L | Detergente Líquido",
+      "precio_ref": 24.24,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "cif limpador especialista derrete gordura 500 ml",
+      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
+      "precio_ref": 15.2,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
+      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
+      "precio_ref": 19.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
+      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
+      "precio_ref": 32.4,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
+      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
+      "precio_ref": 19.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
@@ -145,63 +129,7 @@
       "precio_ref": 83.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "switch gigabit de mesa com 8 portas tp",
-      "nombre": "Switch Gigabit de Mesa com 8 Portas TP-Link LS1008G",
-      "precio_ref": 118.0,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
-      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
-      "precio_ref": 43.44,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
-      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
-      "precio_ref": 50.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "finish power powder advanced detergente para lava loucas",
-      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
-      "precio_ref": 99.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "sanduicheira eletrica cadence click 220v",
-      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
-      "precio_ref": 69.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "950ml garrafa termica aco inoxidavel com alca paracord",
-      "nombre": "950mL Garrafa Térmica Aço Inoxidável Com Alça Paracord (Preto)",
-      "precio_ref": 69.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 64.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "philips fone de ouvido sem fio tws tat1109wt",
@@ -209,79 +137,23 @@
       "precio_ref": 99.0,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "filtro refil original de agua acqua pure para",
-      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
-      "precio_ref": 60.53,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
-      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
-      "precio_ref": 55.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
-      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
-      "precio_ref": 65.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
-      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
-      "precio_ref": 75.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
-      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
-      "precio_ref": 89.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "tp link archer t2u nano adaptador wi fi",
-      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
-      "precio_ref": 72.3,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua para purificador electrolux",
-      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
-      "precio_ref": 50.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
-      "nombre": "UGREEN Adaptador USB Bluetooth para PC, receptor Dongle Bluetooth 6.0 EDR & BLE, Plug & Play para Windows 11/10/8.1, para fon",
-      "precio_ref": 56.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "flash limp mop giratorio fit balde 8 litros",
-      "nombre": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
-      "precio_ref": 73.0,
+      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
+      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
+      "precio_ref": 43.44,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "finish power powder advanced detergente para lava loucas",
+      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
+      "precio_ref": 99.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "ventilador britania bvt301 tecnologia maxx force 60w 127v",
@@ -289,7 +161,127 @@
       "precio_ref": 99.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "sanduicheira eletrica cadence click 220v",
+      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
+      "precio_ref": 69.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "950ml garrafa termica aco inoxidavel com alca paracord",
+      "nombre": "950mL Garrafa Térmica Aço Inoxidável Com Alça Paracord (Preto)",
+      "precio_ref": 69.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 64.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
+      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
+      "precio_ref": 75.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 60.53,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
+      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
+      "precio_ref": 55.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 65.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "jbl fone de ouvido in ear c50hi preto",
+      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
+      "precio_ref": 40.94,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
+      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
+      "precio_ref": 89.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "tp link archer t2u nano adaptador wi fi",
+      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
+      "precio_ref": 72.3,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua para purificador electrolux",
+      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+      "precio_ref": 50.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
+      "nombre": "UGREEN Adaptador USB Bluetooth para PC, receptor Dongle Bluetooth 6.0 EDR & BLE, Plug & Play para Windows 11/10/8.1, para fon",
+      "precio_ref": 56.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
+      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
+      "precio_ref": 50.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "lyor tapete de pedra diatomita para banheiro cinza",
+      "nombre": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm | Secagem rápida, super absorvente, diatomita antiderrapante",
+      "precio_ref": 42.63,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "flash limp mop giratorio fit balde 8 litros",
+      "nombre": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
+      "precio_ref": 73.0,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "tp link switch gigabit de mesa com 5",
@@ -297,7 +289,7 @@
       "precio_ref": 88.0,
       "categoria": "Casa & Móveis",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
@@ -305,7 +297,7 @@
       "precio_ref": 99.89,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
@@ -313,7 +305,7 @@
       "precio_ref": 87.89,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "finish advanced detergente para lava loucas em po",
@@ -321,23 +313,23 @@
       "precio_ref": 44.49,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "air fryer oven philco 11l 8 funcoes visor",
-      "nombre": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
-      "precio_ref": 428.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "tablet vaio tl10 4gb ram 64gb 4g teclado",
-      "nombre": "Tablet VAIO TL10 4GB RAM 64GB, 4G, Teclado Magnético, Tela 10.4” 2K PRETO",
-      "precio_ref": 1329.0,
+      "busqueda": "celular samsung galaxy a57 5g 256gb 8gb ram",
+      "nombre": "Celular Samsung Galaxy A57 5G 256GB, 8GB RAM, Câmera Tripla de até 50MP, Selfie de 12MP, Tela Super AMOLED 6.7\", NFC, Recurso",
+      "precio_ref": 2776.67,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "samsung tablet galaxy tab s10 fe wifi 128gb",
+      "nombre": "Samsung Tablet Galaxy Tab S10 FE+ WiFi 128GB, 8GB, Tela 13.1\" 90Hz, S Pen e Capa Inclusas (Cinza, 128 GB)",
+      "precio_ref": 3249.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "echo show 5 geracao mais recente smart display",
@@ -345,23 +337,71 @@
       "precio_ref": 629.0,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
-      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
-      "precio_ref": 120.0,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
+      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
+      "precio_ref": 231.01,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "philips walita fritadeira airfryer serie 1000 xl 6",
-      "nombre": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V | Até 90% Menos Óleo – tecnologia RapidAir, 12 modos de pr",
-      "precio_ref": 329.0,
+      "busqueda": "electrolux purificador de agua gelada fria e natural",
+      "nombre": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel",
+      "precio_ref": 647.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "tablet mirage educativo infantil 7 pol wi fi",
+      "nombre": "Tablet Mirage Educativo Infantil 7 Pol. Wi-fi 64GB 4GB RAM Quad Core com Controle Parental- 2022TK",
+      "precio_ref": 379.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "wap ventilador de mesa e parede 50cm flow",
+      "nombre": "WAP Ventilador de Mesa e Parede 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
+      "precio_ref": 189.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "liquidificador 1400 full oster preto 3 2l 127v",
+      "nombre": "Liquidificador 1400 Full Oster Preto 3,2L - 127V",
+      "precio_ref": 168.32,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "tablet positivo vision tab 11 com capa teclado",
+      "nombre": "Tablet Positivo Vision TAB 11 com Capa Teclado + Caneta 8GB RAM 128GB SSD Wi-fi AC e 4G Octa-Core 13MP + 5MP 6000mAh, Tela 11",
+      "precio_ref": 1599.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "apple 2025 ipad wi fi 128 gb prateado",
+      "nombre": "Apple 2025 iPad (Wi-Fi, 128 GB) - Prateado (A16) | Wi-Fi",
+      "precio_ref": 5211.63,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "tablet xiaomi redmi pad 2 8gb de ram",
+      "nombre": "Tablet Xiaomi Redmi Pad 2 8gb de ram 256gb de armazenamento 11 polegadas cor verde (min green)",
+      "precio_ref": 1749.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "tcl tablet tab 10l gen 3 64gb rom",
@@ -369,63 +409,15 @@
       "precio_ref": 899.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
-      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
-      "precio_ref": 1039.99,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "switch gigabit de mesa com 8 portas tp",
+      "nombre": "Switch Gigabit de Mesa com 8 Portas TP-Link LS1008G",
+      "precio_ref": 118.0,
+      "categoria": "Casa & Móveis",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
-      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
-      "precio_ref": 526.2,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "echo dot smart speaker com alexa som vibrante",
-      "nombre": "Echo Dot Smart speaker com Alexa, som vibrante e potente, Wi-Fi e Bluetooth | Cor Preta, com Acesso Antecipado à Alexa+",
-      "precio_ref": 389.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "samsung tablet galaxy tab s10 lite wifi 256gb",
-      "nombre": "Samsung Tablet Galaxy Tab S10 Lite WiFi, 256GB, 8GB RAM, Tela 10.9\", S Pen e Capa Smartbook Cover Inclusas",
-      "precio_ref": 2699.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "tablet xiaomi redmi pad 2 4gb de ram",
-      "nombre": "Tablet Xiaomi Redmi Pad 2 4GB de Ram 128Gb de armazenamento, cor verde (mint green)",
-      "precio_ref": 1449.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "xiaomi redmi pad 2 8gb 256gb tablet com",
-      "nombre": "Xiaomi Redmi Pad 2 8GB + 256GB Tablet com Tela de 11 Polegadas 2.5K 90Hz, Mediatek Helio G100 Ultra, Roxo (Carregador Incluso",
-      "precio_ref": 1800.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
-    },
-    {
-      "busqueda": "mondial ventilador coluna 110v 40cm 6 pas super",
-      "nombre": "MONDIAL Ventilador Coluna 110V, 40cm, 6 pás, Super Power - VSP-40C-B",
-      "precio_ref": 246.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "jbl tune 530bt fone bluetooth over ear sem",
@@ -433,23 +425,23 @@
       "precio_ref": 189.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "amazon fire tv stick hd modelo mais recente",
-      "nombre": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simple",
-      "precio_ref": 269.0,
-      "categoria": "Pet Shop",
+      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
+      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
+      "precio_ref": 120.0,
+      "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "ventilador de coluna mallory air timer ts com",
-      "nombre": "Ventilador de Coluna Mallory Air Timer TS+ Com Controle Remoto 126W, Silencioso, Com Hélice de 6 pás, Auto desligamento progr",
-      "precio_ref": 249.99,
+      "busqueda": "mondial ventilador coluna 110v 40cm 6 pas super",
+      "nombre": "MONDIAL Ventilador Coluna 110V, 40cm, 6 pás, Super Power - VSP-40C-B",
+      "precio_ref": 246.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "aspirador de po vertical 2 em 1 electrolux",
@@ -457,7 +449,7 @@
       "precio_ref": 199.9,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
       "busqueda": "smartphone motorola moto g35 5g 128gb 4gb ram",
@@ -465,23 +457,31 @@
       "precio_ref": 899.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy a17 128gb 4gb 50mp tela",
-      "nombre": "Celular Samsung Galaxy A17, 128GB, 4GB, 50MP Tela 6.7\", IP54 - Preto",
-      "precio_ref": 1199.0,
+      "busqueda": "apple iphone 16e de 128 gb preto",
+      "nombre": "Apple iPhone 16e de 128 GB — Preto",
+      "precio_ref": 3299.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     },
     {
-      "busqueda": "stanley garrafa termica quick flip black 710ml",
-      "nombre": "Stanley Garrafa Térmica Quick Flip Black 710ml",
-      "precio_ref": 162.89,
+      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
+      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
+      "precio_ref": 526.2,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T12:38:05+00:00"
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
+    },
+    {
+      "busqueda": "tablet vaio tl10 8gb 128gb octa core tela",
+      "nombre": "Tablet VAIO TL10 8GB 128GB Octa-Core, Tela 10.4” 2K, 4G WiFi, Câmera 8MP + Selfie 5MP, 7000mAh, Android 13, com Teclado de Co",
+      "precio_ref": 1646.56,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T12:44:59+00:00"
     }
   ]
 }
