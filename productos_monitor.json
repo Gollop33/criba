@@ -1,47 +1,15 @@
 {
-  "actualizado": "2026-12-16T20:31:18+00:00",
+  "actualizado": "2026-12-16T20:38:43+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "ghost of tsushima edicao padrao playstation 4",
-      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
-      "precio_ref": 59.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "cera hidratante para couro jr 60g",
-      "nombre": "Cera Hidratante para Couro JR - 60g",
-      "precio_ref": 26.9,
+      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
+      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
+      "precio_ref": 17.49,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "kit 4 unidades forma com tampa gelo ice",
-      "nombre": "Kit 4 Unidades Forma Com Tampa Gelo Ice Flexivel Forminha Fundo Silicone 14 Cubos Alimentos Frutas Papinha",
-      "precio_ref": 17.0,
-      "categoria": "Bebê",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
-      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
-      "precio_ref": 40.0,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
-      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
-      "precio_ref": 21.29,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "filtro refil original de agua para purificador electrolux",
@@ -49,95 +17,7 @@
       "precio_ref": 50.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
-      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
-      "precio_ref": 23.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
-      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
-      "precio_ref": 17.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "bosch palheta dianteira aerofit af26 limpador de para",
-      "nombre": "Bosch Palheta Dianteira Aerofit AF26, Limpador de Para-brisa com Tratamento de Grafite, 26 Polegadas 650 mm, Unitário Preta",
-      "precio_ref": 40.48,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua acqua pure para",
-      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
-      "precio_ref": 60.53,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
-      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
-      "precio_ref": 37.49,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "oral b pasta de dente 3d white brilliant",
-      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
-      "precio_ref": 15.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
-      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte (Azul)",
-      "precio_ref": 42.73,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
-      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Clareador Dental Avançado",
-      "precio_ref": 18.14,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
-      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
-      "precio_ref": 46.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "colgate total antitartaro creme dental com fluor 3",
-      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
-      "precio_ref": 22.32,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
-      "nombre": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testa",
-      "precio_ref": 43.8,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
@@ -145,71 +25,7 @@
       "precio_ref": 26.7,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
-      "nombre": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades",
-      "precio_ref": 19.0,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
-      "precio_ref": 25.19,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
-      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
-      "precio_ref": 45.17,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 38.99,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "fralda turma da monica baby mega p 62",
-      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
-      "precio_ref": 39.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
-      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
-      "precio_ref": 13.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "bendita canfora pote com 30 tabletes multiuso odorizante",
-      "nombre": "Bendita Cânfora Pote Com 30 Tabletes Multiuso Odorizante Natural | Traças, Mofo, Casa",
-      "precio_ref": 37.89,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "god of war hits playstation 4",
-      "nombre": "God Of War Hits - PlayStation 4",
-      "precio_ref": 58.99,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "lyor forma quadrada de silicone para air fryer",
@@ -217,7 +33,23 @@
       "precio_ref": 13.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 60.53,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "cera hidratante para couro jr 60g",
+      "nombre": "Cera Hidratante para Couro JR - 60g",
+      "precio_ref": 26.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "absorvente noturno com abas sempre livre cobertura suave",
@@ -225,47 +57,7 @@
       "precio_ref": 17.52,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
-      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
-      "precio_ref": 36.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 13.94,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
-      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
-      "precio_ref": 7.79,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
-      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
-      "precio_ref": 26.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
-      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
-      "precio_ref": 34.98,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "limpador de para brisa luxcar 100ml",
@@ -273,79 +65,215 @@
       "precio_ref": 7.52,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
-      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
-      "precio_ref": 65.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "kit shampoo v floc cera tok final revitalizador",
-      "nombre": "KIT SHAMPOO V-FLOC CERA TOK FINAL REVITALIZADOR INTENSE 240ML VONIXX PRETINHO VINTEX",
-      "precio_ref": 122.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
-      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
-      "precio_ref": 68.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
-      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
-      "precio_ref": 87.89,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
-      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
-      "precio_ref": 99.89,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "wap aspirador de po automotivo car 12v2 portatil",
-      "nombre": "WAP Aspirador de Pó Automotivo Car 12V2, Portátil, 420ml, com Recipiente Removível e Filtro Lavável, 180W 12VDC",
-      "precio_ref": 82.63,
+      "busqueda": "bendita canfora pote com 30 tabletes multiuso odorizante",
+      "nombre": "Bendita Cânfora Pote Com 30 Tabletes Multiuso Odorizante Natural | Traças, Mofo, Casa",
+      "precio_ref": 37.89,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "street fighter 6 year 1 2 fighters edition",
-      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
-      "precio_ref": 119.9,
+      "busqueda": "ghost of tsushima edicao padrao playstation 4",
+      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
+      "precio_ref": 59.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "kit completo para estetica automotiva vonixx v floc",
-      "nombre": "Kit Completo para Estética Automotiva Vonixx | V-FLOC SINTRA FAST INTENSE TOK FINAL PNEU PRETINHO e ACESSÓRIOS",
-      "precio_ref": 139.92,
-      "categoria": "Automotivo",
+      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
+      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Clareador Dental Avançado",
+      "precio_ref": 18.14,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
-      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
-      "precio_ref": 89.99,
+      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
+      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
+      "precio_ref": 37.49,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "kit 4 unidades forma com tampa gelo ice",
+      "nombre": "Kit 4 Unidades Forma Com Tampa Gelo Ice Flexivel Forminha Fundo Silicone 14 Cubos Alimentos Frutas Papinha",
+      "precio_ref": 17.0,
+      "categoria": "Bebê",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
+      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
+      "precio_ref": 7.79,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
+      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
+      "precio_ref": 34.98,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
+      "nombre": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testa",
+      "precio_ref": 43.8,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "bosch palheta dianteira aerofit af26 limpador de para",
+      "nombre": "Bosch Palheta Dianteira Aerofit AF26, Limpador de Para-brisa com Tratamento de Grafite, 26 Polegadas 650 mm, Unitário Preta",
+      "precio_ref": 40.48,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 13.94,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "colgate total antitartaro creme dental com fluor 3",
+      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
+      "precio_ref": 22.32,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "god of war hits playstation 4",
+      "nombre": "God Of War Hits - PlayStation 4",
+      "precio_ref": 58.99,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
+      "precio_ref": 25.19,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
+      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
+      "precio_ref": 46.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
+      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte (Azul)",
+      "precio_ref": 42.73,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
+      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
+      "precio_ref": 26.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
+      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
+      "precio_ref": 45.17,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "oral b pasta de dente 3d white brilliant",
+      "nombre": "Oral-B Pasta de Dente 3D White Brilliant Fresh, 3 Unidades de 70 g | Sorriso branco em trio",
+      "precio_ref": 15.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
+      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
+      "precio_ref": 21.29,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
+      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+      "precio_ref": 13.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
+      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+      "precio_ref": 40.0,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
+      "nombre": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades",
+      "precio_ref": 19.0,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "fralda turma da monica baby mega p 62",
+      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
+      "precio_ref": 39.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 38.99,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
+      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
+      "precio_ref": 23.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
+      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
+      "precio_ref": 36.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "piracanjuba proforce 23g de proteinas zero lactose sabor",
@@ -353,23 +281,31 @@
       "precio_ref": 96.9,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "sanduicheira eletrica cadence click 220v",
-      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
-      "precio_ref": 94.9,
+      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
+      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
+      "precio_ref": 87.89,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "philips oneblade qp220 51 laminas de reposicao masculinas",
-      "nombre": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
-      "precio_ref": 99.9,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "street fighter 6 year 1 2 fighters edition",
+      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+      "precio_ref": 119.9,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
+      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
+      "precio_ref": 99.89,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "limpeza automotiva completa shampoo v floc revitalizador intense",
@@ -377,7 +313,23 @@
       "precio_ref": 129.92,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "kit shampoo v floc cera tok final revitalizador",
+      "nombre": "KIT SHAMPOO V-FLOC CERA TOK FINAL REVITALIZADOR INTENSE 240ML VONIXX PRETINHO VINTEX",
+      "precio_ref": 122.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "wap aspirador de po automotivo car 12v2 portatil",
+      "nombre": "WAP Aspirador de Pó Automotivo Car 12V2, Portátil, 420ml, com Recipiente Removível e Filtro Lavável, 180W 12VDC",
+      "precio_ref": 82.63,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "carregador controle ps5 base de carregamento ps5 duplo",
@@ -385,7 +337,7 @@
       "precio_ref": 75.98,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "marvel s spider man 2 ps5",
@@ -393,7 +345,71 @@
       "precio_ref": 133.5,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 65.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
+      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
+      "precio_ref": 68.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "philips oneblade qp220 51 laminas de reposicao masculinas",
+      "nombre": "Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades",
+      "precio_ref": 99.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "sanduicheira eletrica cadence click 220v",
+      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
+      "precio_ref": 94.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
+      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
+      "precio_ref": 89.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "the legend of zelda ocarina of time nintendo",
+      "nombre": "The Legend of Zelda: Ocarina of Time – Nintendo Switch 2 (Capa Padrão)",
+      "precio_ref": 439.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "fralda pampers premium care pants tamanho xxg facil",
+      "nombre": "Fralda Pampers Premium Care Pants Tamanho XXG, Fácil de Vestir, 90 Unidades | Material respirável",
+      "precio_ref": 149.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "batedeira planetaria oster bowl inox iii obat641 220v",
+      "nombre": "Batedeira Planetária Oster Bowl Inox III, OBAT641, 220V",
+      "precio_ref": 399.89,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "gamesir nova lite controle bluetooth e sem fio",
@@ -401,7 +417,15 @@
       "precio_ref": 169.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "8bitdo ultimate 2c wired controller for windows pc",
+      "nombre": "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android, with 1000Hz Polling Rate, Hall Effect Joysticks and Hall Trig",
+      "precio_ref": 157.88,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "pro controller nintendo switch",
@@ -409,31 +433,15 @@
       "precio_ref": 329.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
-      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
-      "precio_ref": 526.2,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "cartao nintendo switch 2 samsung microsd express 256",
-      "nombre": "Cartão Nintendo Switch 2 Samsung microSD Express 256 GB",
-      "precio_ref": 421.0,
+      "busqueda": "pokemon pokopia nintendo switch 2",
+      "nombre": "Pokémon Pokopia - Nintendo Switch 2",
+      "precio_ref": 439.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "bundle nintendo switch super mario bros wonder 3",
-      "nombre": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "precio_ref": 1599.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "playstation5 slim disk pacote astro bot e gran",
@@ -441,7 +449,15 @@
       "precio_ref": 5099.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
+    },
+    {
+      "busqueda": "stanley garrafa termica quick flip black 710ml",
+      "nombre": "Stanley Garrafa Térmica Quick Flip Black 710ml",
+      "precio_ref": 162.89,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
       "busqueda": "air fryer philco 4l revestimento redstone 1500w paf40a",
@@ -449,39 +465,23 @@
       "precio_ref": 229.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "kit lavagem completa shampoo cera tok final intense",
-      "nombre": "Kit Lavagem Completa Shampoo Cera Tok Final Intense Sintra Fast Pneu Pretinho Acessórios",
-      "precio_ref": 179.92,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "bundle nintendo switch oled super mario bros wonder",
-      "nombre": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "precio_ref": 1849.9,
+      "busqueda": "nintendo switch 2 the legend of zelda 40th",
+      "nombre": "Nintendo Switch 2 - The Legend of Zelda – 40th Anniversary Edition",
+      "precio_ref": 9016.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     },
     {
-      "busqueda": "electrolux purificador de agua gelada fria e natural",
-      "nombre": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel",
-      "precio_ref": 647.9,
+      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
+      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
+      "precio_ref": 526.2,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
-    },
-    {
-      "busqueda": "grand theft auto vi playstation 5",
-      "nombre": "Grand Theft Auto VI - PlayStation 5",
-      "precio_ref": 449.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-16T20:31:18+00:00"
+      "monitorizado_desde": "2026-12-16T20:38:43+00:00"
     }
   ]
 }
