@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-16T19:17:26+00:00",
-  "total": 482,
+  "actualizado": "2026-12-16T20:10:40+00:00",
+  "total": 483,
   "fuentes": [
     "ML Oficial",
     "Telegram ML Afiliados"
@@ -6237,26 +6237,13 @@
     {
       "codigo": "MELIGARANTE35",
       "desconto": "35% OFF",
-      "compra_minima": "",
+      "compra_minima": "R$1",
       "limite": "R$500",
       "hasta": "",
       "categoria": "Geral",
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-12-12T19:00:42+00:00",
-      "vigente": true,
-      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
-    },
-    {
-      "codigo": "MAISOFERTAS35",
-      "desconto": "35% OFF",
-      "compra_minima": "",
-      "limite": "R$500",
-      "hasta": "",
-      "categoria": "Geral",
-      "tienda": "Mercado Livre",
-      "fonte": "Telegram ML Afiliados",
-      "detectado_em": "2026-12-12T19:00:42+00:00",
+      "detectado_em": "2026-12-16T17:55:30+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     },
@@ -6469,6 +6456,32 @@
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-16T13:01:50+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "MELIMAISTECH",
+      "desconto": "10% OFF",
+      "compra_minima": "R$199",
+      "limite": "R$100",
+      "hasta": "2026-12-16",
+      "categoria": "Tecnologia",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-16T13:09:12+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "OFERTACOMDESCONTO30",
+      "desconto": "30% OFF",
+      "compra_minima": "R$1",
+      "limite": "R$500",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-16T13:09:12+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
