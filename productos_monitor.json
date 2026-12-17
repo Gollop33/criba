@@ -1,183 +1,15 @@
 {
-  "actualizado": "2026-12-17T08:52:42+00:00",
+  "actualizado": "2026-12-17T08:59:46+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "finish advanced detergente para lava loucas em po",
-      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "precio_ref": 44.49,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "clear shampoo men anticaspa ice cool menthol 400ml",
-      "nombre": "Clear Shampoo Men Anticaspa Ice Cool Menthol 400Ml | Anticaspa mentolado refrescante",
-      "precio_ref": 34.5,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
-      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
-      "precio_ref": 19.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
     {
       "busqueda": "limpador perfumado veja banho de cheiro 2l",
       "nombre": "Limpador Perfumado Veja Banho de Cheiro 2L",
       "precio_ref": 10.79,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "morte subita mascara super hidratante 450g lola cosmetics",
-      "nombre": "Morte Súbita Máscara Super Hidratante 450g , Lola Cosmetics | Tratamento intensivo, versão subita",
-      "precio_ref": 34.79,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "dove shampoo uv repair glow ferulico 600ml",
-      "nombre": "Dove Shampoo UV Repair & Glow + Ferúlico 600ml",
-      "precio_ref": 30.59,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
-      "precio_ref": 25.19,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "argan oleo reparador 50ml lola cosmetics fios brilhantes",
-      "nombre": "Argan Óleo Reparador 50ml , Lola Cosmetics | Fios brilhantes e reparação",
-      "precio_ref": 18.99,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
-      "precio_ref": 22.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
-      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
-      "precio_ref": 37.49,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "dove oleo de banho hidratacao intensa e limpeza",
-      "nombre": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
-      "precio_ref": 25.9,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "nivea hidratante labial melancia shine 4 8g hidratacao",
-      "nombre": "NIVEA Hidratante Labial Melancia Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de",
-      "precio_ref": 16.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "mascara de tratamento elseve l oreal paris colageno",
-      "nombre": "Máscara de Tratamento Elseve L'Oréal Paris Colágeno Encorpador 300g | Efeito teia, mais volume e densidade aos fios, ideal pa",
-      "precio_ref": 24.97,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "skin care hidratante facial garnier uniform matte toque",
-      "nombre": "Skin Care Hidratante Facial Garnier Uniform & Matte Toque Seco 85g | Creme com vitamina C e ácido hialurônico, reduz poros e",
-      "precio_ref": 27.96,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
-      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
-      "precio_ref": 50.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
-      "precio_ref": 13.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
-      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
-      "precio_ref": 34.98,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
-      "nombre": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testa",
-      "precio_ref": 43.8,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "ype detergente em po para maquina 1kg formula",
-      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
-      "precio_ref": 41.02,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "finish powerball detergente para lava loucas em tabletes",
-      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
-      "precio_ref": 39.52,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "pantene pro v oleo capilar queratina milagroso finalizador",
-      "nombre": "Pantene Pro-V Óleo Capilar Queratina Milagroso Finalizador Leave-in 95 ml",
-      "precio_ref": 34.4,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
-      "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
-      "precio_ref": 14.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
       "busqueda": "fralda turma da monica baby mega p 62",
@@ -185,95 +17,47 @@
       "precio_ref": 39.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "nivea sabonete liquido frangipani oil 250ml limpeza corporal",
-      "nombre": "NIVEA Sabonete Líquido Frangipani & Oil 250ml, Limpeza Corporal, Pele Macia, Óleos e Vitaminas, Equilíbrio com o pH, Sensação",
-      "precio_ref": 15.99,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
+      "precio_ref": 13.9,
+      "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "colgate total antitartaro creme dental com fluor 3",
-      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
-      "precio_ref": 22.32,
+      "busqueda": "nivea hidratante labial melancia shine 4 8g hidratacao",
+      "nombre": "NIVEA Hidratante Labial Melancia Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de",
+      "precio_ref": 16.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 13.94,
+      "busqueda": "dove shampoo uv repair glow ferulico 600ml",
+      "nombre": "Dove Shampoo UV Repair & Glow + Ferúlico 600ml",
+      "precio_ref": 30.59,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
-      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
-      "precio_ref": 45.17,
-      "categoria": "Beleza & Higiene",
+      "busqueda": "pantene pro v oleo capilar queratina milagroso finalizador",
+      "nombre": "Pantene Pro-V Óleo Capilar Queratina Milagroso Finalizador Leave-in 95 ml",
+      "precio_ref": 34.4,
+      "categoria": "Automotivo",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
-      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
-      "precio_ref": 46.9,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "finish advanced detergente para lava loucas em po",
+      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+      "precio_ref": 44.49,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
-      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
-      "precio_ref": 13.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
-      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Clareador Dental Avançado",
-      "precio_ref": 18.14,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
-      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
-      "precio_ref": 23.9,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
-      "nombre": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades",
-      "precio_ref": 19.0,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
-      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
-      "precio_ref": 32.4,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
-      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
-      "precio_ref": 39.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
       "busqueda": "serum leave in elseve colageno lifter l oreal",
@@ -281,103 +65,15 @@
       "precio_ref": 31.56,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "absorvente noturno com abas sempre livre cobertura suave",
-      "nombre": "Absorvente Noturno com Abas Sempre Livre, Cobertura Suave, 32 Unidades | Cobertura Seca, Com Abas, Neutralizador de Odor",
-      "precio_ref": 17.52,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
-      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
-      "precio_ref": 19.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "cif limpador especialista derrete gordura 500 ml",
-      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
-      "precio_ref": 15.2,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "gillette desodorante antitranspirante em gel cool wave 113",
-      "nombre": "Gillette Desodorante Antitranspirante em Gel Cool Wave 113 g",
-      "precio_ref": 23.64,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "lyor tapete de pedra diatomita para banheiro cinza",
-      "nombre": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm | Secagem rápida, super absorvente, diatomita antiderrapante",
-      "precio_ref": 42.63,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "protetor solar facial neutrogena sun fresh derm care",
-      "nombre": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não Comedogênico, Antioxidante, Res",
-      "precio_ref": 38.3,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "dove serum hidratante corporal niacinamida 380ml",
-      "nombre": "Dove Sérum Hidratante Corporal Niacinamida 380ml",
-      "precio_ref": 33.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
-      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
-      "precio_ref": 40.0,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "pinga acai e pracaxi oleo capilar 50ml lola",
-      "nombre": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics",
-      "precio_ref": 18.9,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "sanremo rodo plastico para pia de 14cm cor",
-      "nombre": "Sanremo - Rodo Plástico para Pia de 14cm, Cor Preta Linha Casar",
-      "precio_ref": 5.24,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "suporte para notebook e macbook em aluminio com",
-      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
-      "precio_ref": 15.5,
+      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
+      "precio_ref": 22.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
-      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
-      "precio_ref": 17.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
       "busqueda": "ype detergente clear 5l detergente liquido",
@@ -385,15 +81,111 @@
       "precio_ref": 24.24,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
-      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
-      "precio_ref": 17.58,
-      "categoria": "Smartphones & Celulares",
+      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
+      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
+      "precio_ref": 37.49,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "clear shampoo men anticaspa ice cool menthol 400ml",
+      "nombre": "Clear Shampoo Men Anticaspa Ice Cool Menthol 400Ml | Anticaspa mentolado refrescante",
+      "precio_ref": 34.5,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "protetor solar facial neutrogena sun fresh derm care",
+      "nombre": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não Comedogênico, Antioxidante, Res",
+      "precio_ref": 38.3,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
+      "precio_ref": 25.19,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
+      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
+      "precio_ref": 19.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
+      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
+      "precio_ref": 34.98,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
+      "nombre": "Bepantol Baby Pomada Assadura Bebe, Hipoalergênica,100g | 100g, Com Pró-Vitamina B5, Hipoalergênico, Dermatologicamente testa",
+      "precio_ref": 43.8,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "finish powerball detergente para lava loucas em tabletes",
+      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
+      "precio_ref": 39.52,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "sanremo rodo plastico para pia de 14cm cor",
+      "nombre": "Sanremo - Rodo Plástico para Pia de 14cm, Cor Preta Linha Casar",
+      "precio_ref": 5.24,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
+      "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
+      "precio_ref": 14.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "pinga acai e pracaxi oleo capilar 50ml lola",
+      "nombre": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics",
+      "precio_ref": 18.9,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "nivea sabonete liquido frangipani oil 250ml limpeza corporal",
+      "nombre": "NIVEA Sabonete Líquido Frangipani & Oil 250ml, Limpeza Corporal, Pele Macia, Óleos e Vitaminas, Equilíbrio com o pH, Sensação",
+      "precio_ref": 15.99,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "colgate total antitartaro creme dental com fluor 3",
+      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
+      "precio_ref": 22.32,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
       "busqueda": "integralmedica creatina em po hardcore 100 pura e",
@@ -401,55 +193,47 @@
       "precio_ref": 38.99,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
-      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
-      "precio_ref": 43.44,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
-    },
-    {
-      "busqueda": "dove sabonete em barra original 90g 6 unidades",
-      "nombre": "Dove Sabonete em Barra Original 90g 6 Unidades | Limpeza diária, fragrância pack dove",
-      "precio_ref": 20.9,
+      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
+      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
+      "precio_ref": 45.17,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "limpador especialista cif derrete gordura 450 ml refil",
-      "nombre": "Limpador Especialista CIF Derrete Gordura 450 ml Refil Econômico (Packaging May Vary)",
-      "precio_ref": 7.97,
-      "categoria": "Casa & Limpeza",
+      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
+      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
+      "precio_ref": 46.9,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "elg suporte para notebook 10 a 17 3",
-      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
-      "precio_ref": 21.75,
-      "categoria": "Notebooks & PCs",
+      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
+      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+      "precio_ref": 13.99,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "l oreal paris elseve oleo extraordinario finalizador capilar",
-      "nombre": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Profunda com 6 Óleos Preciosos, Anti-Frizz, Proteção T",
-      "precio_ref": 34.9,
-      "categoria": "Automotivo",
+      "busqueda": "colgate luminous white carvao ativado creme dental clareador",
+      "nombre": "Colgate Luminous White Carvão Ativado Creme Dental Clareador, 3x70g | Clareador Dental Avançado",
+      "precio_ref": 18.14,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "finish detergente para lava loucas em po 700g",
-      "nombre": "Finish Detergente para Lava Louças em pó 700g",
-      "precio_ref": 35.9,
-      "categoria": "Casa & Limpeza",
+      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
+      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
+      "precio_ref": 23.9,
+      "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
       "busqueda": "principia protetor solar 16 5 mix de filtros",
@@ -457,7 +241,215 @@
       "precio_ref": 39.9,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "skin care hidratante facial garnier uniform matte toque",
+      "nombre": "Skin Care Hidratante Facial Garnier Uniform & Matte Toque Seco 85g | Creme com vitamina C e ácido hialurônico, reduz poros e",
+      "precio_ref": 27.96,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
+      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
+      "precio_ref": 32.4,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
+      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
+      "precio_ref": 39.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "argan oleo reparador 50ml lola cosmetics fios brilhantes",
+      "nombre": "Argan Óleo Reparador 50ml , Lola Cosmetics | Fios brilhantes e reparação",
+      "precio_ref": 18.99,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "absorvente noturno com abas sempre livre cobertura suave",
+      "nombre": "Absorvente Noturno com Abas Sempre Livre, Cobertura Suave, 32 Unidades | Cobertura Seca, Com Abas, Neutralizador de Odor",
+      "precio_ref": 17.52,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
+      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
+      "precio_ref": 19.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "cif limpador especialista derrete gordura 500 ml",
+      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
+      "precio_ref": 15.2,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "gillette desodorante antitranspirante em gel cool wave 113",
+      "nombre": "Gillette Desodorante Antitranspirante em Gel Cool Wave 113 g",
+      "precio_ref": 23.64,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "lyor tapete de pedra diatomita para banheiro cinza",
+      "nombre": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm | Secagem rápida, super absorvente, diatomita antiderrapante",
+      "precio_ref": 42.63,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "morte subita mascara super hidratante 450g lola cosmetics",
+      "nombre": "Morte Súbita Máscara Super Hidratante 450g , Lola Cosmetics | Tratamento intensivo, versão subita",
+      "precio_ref": 34.79,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "mascara de tratamento elseve l oreal paris colageno",
+      "nombre": "Máscara de Tratamento Elseve L'Oréal Paris Colágeno Encorpador 300g | Efeito teia, mais volume e densidade aos fios, ideal pa",
+      "precio_ref": 24.97,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
+      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+      "precio_ref": 40.0,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "dove serum hidratante corporal niacinamida 380ml",
+      "nombre": "Dove Sérum Hidratante Corporal Niacinamida 380ml",
+      "precio_ref": 33.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "dove sabonete em barra original 90g 6 unidades",
+      "nombre": "Dove Sabonete em Barra Original 90g 6 Unidades | Limpeza diária, fragrância pack dove",
+      "precio_ref": 20.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "suporte para notebook e macbook em aluminio com",
+      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
+      "precio_ref": 15.5,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 13.94,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "finish detergente para lava loucas em po 700g",
+      "nombre": "Finish Detergente para Lava Louças em pó 700g",
+      "precio_ref": 35.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
+      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
+      "precio_ref": 17.58,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
+      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
+      "precio_ref": 17.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
+      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
+      "precio_ref": 43.44,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "l oreal paris elseve oleo extraordinario finalizador capilar",
+      "nombre": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Profunda com 6 Óleos Preciosos, Anti-Frizz, Proteção T",
+      "precio_ref": 34.9,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "limpador especialista cif derrete gordura 450 ml refil",
+      "nombre": "Limpador Especialista CIF Derrete Gordura 450 ml Refil Econômico (Packaging May Vary)",
+      "precio_ref": 7.97,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "elg suporte para notebook 10 a 17 3",
+      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
+      "precio_ref": 21.75,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "dove oleo de banho hidratacao intensa e limpeza",
+      "nombre": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
+      "precio_ref": 25.9,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "ype detergente em po para maquina 1kg formula",
+      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
+      "precio_ref": 41.02,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
+      "nombre": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades",
+      "precio_ref": 19.0,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
       "busqueda": "cabo usb para lightning reforcado 1m compativel com",
@@ -465,23 +457,31 @@
       "precio_ref": 9.2,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "flash limp mop giratorio fit balde 8 litros",
-      "nombre": "Flash Limp - Mop Giratório Fit, Balde 8 litros - MOP5010 - ABS Cinza",
-      "precio_ref": 71.0,
-      "categoria": "Casa & Limpeza",
+      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
+      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
+      "precio_ref": 53.51,
+      "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     },
     {
-      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
-      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
-      "precio_ref": 55.0,
+      "busqueda": "tp link archer t2u plus adaptador wi fi",
+      "nombre": "TP-Link Archer T2U Plus Adaptador Wi-Fi AC600 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps, Antena Ajustável de Al",
+      "precio_ref": 106.16,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T08:52:42+00:00"
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
+    },
+    {
+      "busqueda": "cetaphil creme hidratante",
+      "nombre": "Cetaphil Creme Hidratante",
+      "precio_ref": 74.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T08:59:46+00:00"
     }
   ]
 }
