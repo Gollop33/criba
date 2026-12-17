@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-17T20:11:51+00:00",
-  "total": 483,
+  "actualizado": "2026-12-17T20:15:53+00:00",
+  "total": 486,
   "fuentes": [
     "ML Oficial",
     "Telegram ML Afiliados"
@@ -6481,6 +6481,45 @@
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-17T13:02:39+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "VICHY15OFF",
+      "desconto": "15% OFF",
+      "compra_minima": "",
+      "limite": "R$300",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-17T20:08:01+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "LAROCHE15OFF",
+      "desconto": "15% OFF",
+      "compra_minima": "",
+      "limite": "R$300",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-17T20:08:01+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "CERAVE15OFF",
+      "desconto": "15% OFF",
+      "compra_minima": "",
+      "limite": "R$300",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-17T20:08:01+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
