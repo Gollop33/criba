@@ -1,55 +1,15 @@
 {
-  "actualizado": "2026-12-17T23:24:52+00:00",
+  "actualizado": "2026-12-17T23:31:51+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "limpador de para brisa luxcar 100ml",
-      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
-      "precio_ref": 5.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
     {
       "busqueda": "cera hidratante para couro jr 60g",
       "nombre": "Cera Hidratante para Couro JR - 60g",
       "precio_ref": 26.9,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 13.94,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
-      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
-      "precio_ref": 38.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
-      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
-      "precio_ref": 46.5,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 38.99,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
@@ -57,71 +17,15 @@
       "precio_ref": 40.0,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
-      "busqueda": "protetor diario carefree com fragrancia 80 unidades protecao",
-      "nombre": "Protetor Diário Carefree, Com Fragrância, 80 Unidades | Proteção íntima, versão perfume carefree",
-      "precio_ref": 21.49,
-      "categoria": "Perfumes & Fragrâncias",
+      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
+      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
+      "precio_ref": 38.9,
+      "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
-      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
-      "precio_ref": 69.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "god of war hits playstation 4",
-      "nombre": "God Of War Hits - PlayStation 4",
-      "precio_ref": 58.99,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "omo sabao liquido puro cuidado 5l tampa pode",
-      "nombre": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
-      "precio_ref": 59.98,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "personal vip papel higienico folha dupla branco 24",
-      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
-      "precio_ref": 43.15,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "ghost of tsushima edicao padrao playstation 4",
-      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
-      "precio_ref": 59.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "omo sabao liquido lavagem perfeita 5l tampa pode",
-      "nombre": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
-      "precio_ref": 77.97,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "kit 4 unidades forma com tampa gelo ice",
-      "nombre": "Kit 4 Unidades Forma Com Tampa Gelo Ice Flexivel Forminha Fundo Silicone 14 Cubos Alimentos Frutas Papinha",
-      "precio_ref": 17.0,
-      "categoria": "Bebê",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "bosch palheta dianteira aerofit af18 limpador de para",
@@ -129,199 +33,23 @@
       "precio_ref": 24.59,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
-      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
-      "precio_ref": 22.9,
-      "categoria": "Notebooks & PCs",
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 38.99,
+      "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
-      "busqueda": "amaciante downy flor de baunilha 1 5l",
-      "nombre": "Amaciante Downy Flor de Baunilha 1.5L",
-      "precio_ref": 25.99,
-      "categoria": "Casa & Limpeza",
+      "busqueda": "protetor diario carefree com fragrancia 80 unidades protecao",
+      "nombre": "Protetor Diário Carefree, Com Fragrância, 80 Unidades | Proteção íntima, versão perfume carefree",
+      "precio_ref": 21.49,
+      "categoria": "Perfumes & Fragrâncias",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "lava roupas em po omo puro cuidado 2kg",
-      "nombre": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
-      "precio_ref": 24.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
-      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
-      "precio_ref": 24.22,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
-      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
-      "precio_ref": 21.29,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "protetor solar para brisa quebra sol portatil protecao",
-      "nombre": "Protetor Solar Para-brisa, Quebra Sol Portátil, Proteção Térmica UV, Protetor Solar com Isolamento Térmico, Retrátil, Proteto",
-      "precio_ref": 24.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
-      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
-      "precio_ref": 55.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "jbl fone de ouvido in ear c50hi preto",
-      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
-      "precio_ref": 40.94,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "carregador controle ps5 base de carregamento ps5 duplo",
-      "nombre": "Carregador Controle PS5 Base de Carregamento PS5 Duplo com Carregamento Rápido, Adaptador USB, Indicador LED, base Carregador",
-      "precio_ref": 75.98,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 49.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
-      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
-      "precio_ref": 61.62,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua para purificador electrolux",
-      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
-      "precio_ref": 50.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
-      "nombre": "Limpador Líquido de Pneus e Borrachas Vonixx Delet, 500ml | Remove Pretinho Antigo, Devolve Originalidade da Borracha, Ação R",
-      "precio_ref": 26.7,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
-      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
-      "precio_ref": 26.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "brilhante limpeza total sabao em po 2 2kg",
-      "nombre": "Brilhante Limpeza Total - Sabão Em Pó 2 2Kg",
-      "precio_ref": 18.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
-      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
-      "precio_ref": 41.97,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
-      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte (Azul)",
-      "precio_ref": 42.73,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "colgate total antitartaro creme dental com fluor 3",
-      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
-      "precio_ref": 22.32,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "copo termico 1 18l em aco inoxidavel com",
-      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Preto | Tampa antivazamento e isolamento a vácuo de parede dup",
-      "precio_ref": 42.72,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "boni natural creme dental com oleos naturais de",
-      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
-      "precio_ref": 12.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
-      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
-      "precio_ref": 7.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
-      "precio_ref": 25.19,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
-      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
-      "precio_ref": 17.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
-    },
-    {
-      "busqueda": "tp link archer t2u nano adaptador wi fi",
-      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
-      "precio_ref": 77.5,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "ype amaciante tradicional ultra aconchego 5l embalagem pode",
@@ -329,7 +57,279 @@
       "precio_ref": 23.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
+      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
+      "precio_ref": 69.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "god of war hits playstation 4",
+      "nombre": "God Of War Hits - PlayStation 4",
+      "precio_ref": 58.99,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "omo sabao liquido puro cuidado 5l tampa pode",
+      "nombre": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
+      "precio_ref": 59.98,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "personal vip papel higienico folha dupla branco 24",
+      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
+      "precio_ref": 43.15,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "ghost of tsushima edicao padrao playstation 4",
+      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
+      "precio_ref": 59.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "omo sabao liquido lavagem perfeita 5l tampa pode",
+      "nombre": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
+      "precio_ref": 77.97,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "kit 4 unidades forma com tampa gelo ice",
+      "nombre": "Kit 4 Unidades Forma Com Tampa Gelo Ice Flexivel Forminha Fundo Silicone 14 Cubos Alimentos Frutas Papinha",
+      "precio_ref": 17.0,
+      "categoria": "Bebê",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "brilhante limpeza total sabao em po 2 2kg",
+      "nombre": "Brilhante Limpeza Total - Sabão Em Pó 2 2Kg",
+      "precio_ref": 18.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth usb 5 4 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
+      "precio_ref": 22.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "amaciante downy flor de baunilha 1 5l",
+      "nombre": "Amaciante Downy Flor de Baunilha 1.5L",
+      "precio_ref": 25.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "lava roupas em po omo puro cuidado 2kg",
+      "nombre": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
+      "precio_ref": 24.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
+      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
+      "precio_ref": 24.22,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
+      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
+      "precio_ref": 7.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "protetor solar para brisa quebra sol portatil protecao",
+      "nombre": "Protetor Solar Para-brisa, Quebra Sol Portátil, Proteção Térmica UV, Protetor Solar com Isolamento Térmico, Retrátil, Proteto",
+      "precio_ref": 24.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
+      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
+      "precio_ref": 55.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "jbl fone de ouvido in ear c50hi preto",
+      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
+      "precio_ref": 40.94,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "carregador controle ps5 base de carregamento ps5 duplo",
+      "nombre": "Carregador Controle PS5 Base de Carregamento PS5 Duplo com Carregamento Rápido, Adaptador USB, Indicador LED, base Carregador",
+      "precio_ref": 75.98,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 49.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 61.62,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua para purificador electrolux",
+      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+      "precio_ref": 50.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
+      "nombre": "Limpador Líquido de Pneus e Borrachas Vonixx Delet, 500ml | Remove Pretinho Antigo, Devolve Originalidade da Borracha, Ação R",
+      "precio_ref": 26.7,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
+      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
+      "precio_ref": 26.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 13.94,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
+      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+      "precio_ref": 41.97,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
+      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte (Azul)",
+      "precio_ref": 42.73,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
+      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
+      "precio_ref": 46.5,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "copo termico 1 18l em aco inoxidavel com",
+      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Preto | Tampa antivazamento e isolamento a vácuo de parede dup",
+      "precio_ref": 42.72,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "colgate total antitartaro creme dental com fluor 3",
+      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
+      "precio_ref": 22.32,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "boni natural creme dental com oleos naturais de",
+      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
+      "precio_ref": 12.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "limpador de para brisa luxcar 100ml",
+      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
+      "precio_ref": 5.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
+      "precio_ref": 25.19,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
+      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
+      "precio_ref": 17.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "tp link archer t2u nano adaptador wi fi",
+      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
+      "precio_ref": 77.5,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
+    },
+    {
+      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
+      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
+      "precio_ref": 21.29,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "omo lava roupas liquido ultra power frasco 1",
@@ -337,7 +337,7 @@
       "precio_ref": 23.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
@@ -345,7 +345,7 @@
       "precio_ref": 19.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "filtro refil original de agua acqua pure para",
@@ -353,7 +353,7 @@
       "precio_ref": 60.53,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
@@ -361,7 +361,7 @@
       "precio_ref": 68.9,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "balanca de cozinha digital 10kg precisao 1g funcao",
@@ -369,7 +369,7 @@
       "precio_ref": 13.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "adaptador bluetooth usb 5 0 para pc e",
@@ -377,7 +377,7 @@
       "precio_ref": 13.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "papel higienico neve folha tripla leve 24 pague",
@@ -385,7 +385,7 @@
       "precio_ref": 41.9,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
@@ -393,7 +393,7 @@
       "precio_ref": 46.46,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "downy amaciante concentrado lirios do campo 3l rende",
@@ -401,7 +401,7 @@
       "precio_ref": 49.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
@@ -409,7 +409,7 @@
       "precio_ref": 19.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "lg ultragear monitor gamer 24 ips 144hz nativo",
@@ -417,7 +417,7 @@
       "precio_ref": 599.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "monitor lg fhd gamer office tela ips 27",
@@ -425,7 +425,7 @@
       "precio_ref": 709.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "notebook acer aspire go 15 ag15 71p 777t",
@@ -433,7 +433,7 @@
       "precio_ref": 5499.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "air fryer philco 4l revestimento redstone 1500w paf40a",
@@ -441,7 +441,7 @@
       "precio_ref": 229.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "batedeira planetaria oster bowl inox iii obat641 220v",
@@ -449,7 +449,7 @@
       "precio_ref": 399.89,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "the legend of zelda ocarina of time nintendo",
@@ -457,7 +457,7 @@
       "precio_ref": 436.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "notebook gamer acer nitro v15 anv15 52 57mc",
@@ -465,7 +465,7 @@
       "precio_ref": 5999.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
@@ -473,7 +473,7 @@
       "precio_ref": 1245.92,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     },
     {
       "busqueda": "kit shampoo v floc cera tok final revitalizador",
@@ -481,7 +481,7 @@
       "precio_ref": 132.9,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T23:24:52+00:00"
+      "monitorizado_desde": "2026-12-17T23:31:51+00:00"
     }
   ]
 }
