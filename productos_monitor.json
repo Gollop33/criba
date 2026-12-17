@@ -1,87 +1,15 @@
 {
-  "actualizado": "2026-12-17T01:52:45+00:00",
+  "actualizado": "2026-12-17T01:58:14+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
-      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
-      "precio_ref": 23.9,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
-      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
-      "precio_ref": 63.05,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
-      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
-      "precio_ref": 39.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
-      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
-      "precio_ref": 17.58,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
     {
       "busqueda": "kit 4 unidades forma com tampa gelo ice",
       "nombre": "Kit 4 Unidades Forma Com Tampa Gelo Ice Flexivel Forminha Fundo Silicone 14 Cubos Alimentos Frutas Papinha",
       "precio_ref": 18.49,
       "categoria": "Bebê",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
-      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
-      "precio_ref": 53.51,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua para purificador electrolux",
-      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
-      "precio_ref": 50.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "jbl fone de ouvido in ear c50hi preto",
-      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
-      "precio_ref": 40.94,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "suporte para notebook e macbook em aluminio com",
-      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
-      "precio_ref": 15.5,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
-      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
-      "precio_ref": 36.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "lyor forma quadrada de silicone para air fryer",
@@ -89,7 +17,39 @@
       "precio_ref": 13.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
+      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
+      "precio_ref": 17.58,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
+      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
+      "precio_ref": 23.9,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
+      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
+      "precio_ref": 53.51,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua para purificador electrolux",
+      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+      "precio_ref": 50.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "garrafa termica 800ml aco inox 304 com 2",
@@ -97,39 +57,7 @@
       "precio_ref": 42.73,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "elg suporte para notebook 10 a 17 3",
-      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
-      "precio_ref": 21.75,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 56.22,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "cabo usb para lightning reforcado 1m compativel com",
-      "nombre": "Cabo USB para Lightning Reforçado 1M, Compatível com iPhone 6 7 8 X Xs 11 Se 12 Xr 13 14 Pro Max – Carregamento Turbo e Trans",
-      "precio_ref": 9.2,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua acqua pure para",
-      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
-      "precio_ref": 60.53,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
@@ -137,79 +65,63 @@
       "precio_ref": 14.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
-      "busqueda": "sanduicheira eletrica cadence click 220v",
-      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
-      "precio_ref": 94.9,
+      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
+      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
+      "precio_ref": 36.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
-      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
-      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
-      "precio_ref": 120.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido sem fio tws tat1109wt",
-      "nombre": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAT1109WT/00, Bluetooth, Com Microfone, Até 24 horas de bateria, Branco",
-      "precio_ref": 102.46,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
-      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
-      "precio_ref": 89.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "mochila de viagem expansivel masculina feminina para notebook",
-      "nombre": "Mochila de Viagem Expansivel Masculina Feminina Para Notebook",
-      "precio_ref": 94.96,
+      "busqueda": "elg suporte para notebook 10 a 17 3",
+      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
+      "precio_ref": 21.75,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
-      "busqueda": "romantic crown mochila masculina de viagem para notebook",
-      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
-      "precio_ref": 96.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
-      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
-      "precio_ref": 87.89,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
-      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
-      "precio_ref": 75.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "combo de teclado e mouse sem fio logitech",
-      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
-      "precio_ref": 136.9,
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 56.22,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "cabo usb para lightning reforcado 1m compativel com",
+      "nombre": "Cabo USB para Lightning Reforçado 1M, Compatível com iPhone 6 7 8 X Xs 11 Se 12 Xr 13 14 Pro Max – Carregamento Turbo e Trans",
+      "precio_ref": 9.2,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "suporte para notebook e macbook em aluminio com",
+      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
+      "precio_ref": 15.5,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "jbl fone de ouvido in ear c50hi preto",
+      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
+      "precio_ref": 40.94,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
+      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
+      "precio_ref": 39.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "mouse sem fio logitech pebble 2 m350s com",
@@ -217,7 +129,71 @@
       "precio_ref": 93.27,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 63.05,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "duracell pilha alcalina aa pequena com 16 unidades",
+      "nombre": "Duracell Pilha Alcalina AA Pequena Com 16 Unidades – Dura até 10x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
+      "precio_ref": 75.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
+      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
+      "precio_ref": 120.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "romantic crown mochila masculina de viagem para notebook",
+      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
+      "precio_ref": 96.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "mochila de viagem expansivel masculina feminina para notebook",
+      "nombre": "Mochila de Viagem Expansivel Masculina Feminina Para Notebook",
+      "precio_ref": 94.96,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
+      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
+      "precio_ref": 89.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "philips fone de ouvido sem fio tws tat1109wt",
+      "nombre": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAT1109WT/00, Bluetooth, Com Microfone, Até 24 horas de bateria, Branco",
+      "precio_ref": 102.46,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
+      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
+      "precio_ref": 87.89,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
@@ -225,55 +201,23 @@
       "precio_ref": 99.89,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
-      "busqueda": "notebook vaio fe16 amd ryzen 5 5625u 16gb",
-      "nombre": "Notebook VAIO FE16 AMD Ryzen 5-5625U - 16GB RAM 512GB SSD Linux - Wi-Fi 6 - Tela 16\" IPS WUXGA - VJFE69F11X-B0711H Antirrefle",
-      "precio_ref": 3999.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "lg ultragear monitor gamer 27 ips 144hz nativo",
-      "nombre": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto -",
-      "precio_ref": 798.97,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor lg fhd home office 22u403a b 22",
-      "nombre": "Monitor LG FHD Home & Office 22U403A-B 22”, 1ms (MBR), 120Hz (O/C), Modo leitura, Flicker Safe, HDMI, Switch, Black Stabilize",
-      "precio_ref": 409.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "havit fone de ouvido headset gamer fuxi h3",
-      "nombre": "Havit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio, Wireless 2,4GHz, Bluetooth, Cabo USB-C",
-      "precio_ref": 178.94,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "smartphone motorola moto g06 128gb 4gb ram 8gb",
-      "nombre": "Smartphone Motorola Moto g06-128GB 4GB RAM + 8GB Ram Boost e Camera 50MP com AI Bateria de 5200 mAh Tela 6.9\" - Azul Marinho",
-      "precio_ref": 999.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "air fryer philco 4l revestimento redstone 1500w paf40a",
-      "nombre": "Air Fryer Philco 4L Revestimento Redstone 1500W PAF40A 220V",
-      "precio_ref": 229.0,
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 60.53,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "sanduicheira eletrica cadence click 220v",
+      "nombre": "Sanduicheira Elétrica Cadence Click - 220V",
+      "precio_ref": 94.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "apple iphone 16e de 128 gb preto",
@@ -281,7 +225,15 @@
       "precio_ref": 3299.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a17 128gb 4gb 50mp tela",
+      "nombre": "Celular Samsung Galaxy A17, 128GB, 4GB, 50MP Tela 6.7\", IP54 - Preto",
+      "precio_ref": 1199.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "monitor gamer aoc 27b30h3 fhd 100hz 27 1ms",
@@ -289,7 +241,23 @@
       "precio_ref": 619.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor lg fhd home office 22u403a b 22",
+      "nombre": "Monitor LG FHD Home & Office 22U403A-B 22”, 1ms (MBR), 120Hz (O/C), Modo leitura, Flicker Safe, HDMI, Switch, Black Stabilize",
+      "precio_ref": 409.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "lg ultragear monitor gamer 27 ips 144hz nativo",
+      "nombre": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto -",
+      "precio_ref": 798.97,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "notebook asus vivobook 15 amd ryzen 7 8",
@@ -297,119 +265,7 @@
       "precio_ref": 3769.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "notebook gamer lenovo loq 15irx9 intel core i5",
-      "nombre": "Notebook Gamer Lenovo LOQ 15IRX9 Intel Core i5-13450HX 16GB 512GB SSD RTX 3050 Linux 15.6\" - 83KHS00200 Luna Grey",
-      "precio_ref": 6554.05,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor lg fhd gamer office tela ips 27",
-      "nombre": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI,",
-      "precio_ref": 679.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
-      "nombre": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0.5ms IPS HDR10 Base Ajustável Q27G4F",
-      "precio_ref": 1298.97,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor gamer oled lg ultragear 27gx704a 27 polegadas",
-      "nombre": "Monitor Gamer OLED LG UltraGear 27GX704A, 27 polegadas, 240Hz | QHD 2560x1440, 0,03ms, HDR True Black 400, G-SYNC, FreeSync P",
-      "precio_ref": 3484.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "notebook 2 em 1 positivo duo intel celeron",
-      "nombre": "Notebook 2 em 1 Positivo Duo Intel Celeron N4500 4GB RAM 128GB de Armazenamento Tela 11\" HD IPS touch com caneta capacitiva,",
-      "precio_ref": 1749.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "notebook lenovo ideapad slim 3 15 3 luna",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Luna Grey - Intel Core 3 100U, 8GB RAM, 256GB SSD, Windows 11",
-      "precio_ref": 3159.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor aoc 27 4k ips 106 ntsc 97",
-      "nombre": "Monitor AOC 27\" 4K IPS 106% NTSC 97% DCI-P3 Speakers U27B3A",
-      "precio_ref": 1104.11,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor gamer curvo aoc agon quad 32 180hz",
-      "nombre": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E",
-      "precio_ref": 1189.12,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor lg ultragear tela va fhd 32 144hz",
-      "nombre": "Monitor LG UltraGear - Tela VA FHD 32”, 144Hz nativo, 1ms (MBR), AMD FreeSync, HDR10, sRGB 99%, Preto - 32G403B",
-      "precio_ref": 938.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "echo show 5 geracao mais recente smart display",
-      "nombre": "Echo Show 5 (Geração mais recente) | Smart display com Alexa, graves 2x mais potentes e som mais nítido | Cor Preta, com Aces",
-      "precio_ref": 629.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "notebook asus vivobook go 15 amd ryzen 5",
-      "nombre": "Notebook ASUS VivoBook Go 15, AMD RYZEN 5 7520U, 8GB, 512GB SSD, KeepOS/Linux, Tela 15,6\" FHD, Mixed Black - E1504FA-NJ732",
-      "precio_ref": 3599.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "notebook dell 15 intel core i5 1334u 13a",
-      "nombre": "Notebook Dell 15, Intel Core i5-1334U 13ª Geração, 8 GB RAM DDR5, 512 GB SSD NVMe, Tela 15.6\" Full HD 120 Hz Antirreflexo, Wi",
-      "precio_ref": 4830.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "tablet samsung galaxy tab a11 64gb 4gb ram",
-      "nombre": "Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7\" | Bateria 5.100mAh, Câmera frontal 5MP, Câmera traseira 8MP, Wi-Fi",
-      "precio_ref": 1120.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "tramontina panela de pressao vancouver effect em aluminio",
-      "nombre": "Tramontina Panela de Pressão Vancouver Effect em Alumínio com Revestimento Interno e Externo em Antiaderente Starflon Max Pre",
-      "precio_ref": 153.17,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "monitor philips 22 120hz 1ms gaming 221v8lb3",
@@ -417,39 +273,39 @@
       "precio_ref": 443.42,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
-      "busqueda": "monitor gamer lg 20 20u401a b 75hz 2ms",
-      "nombre": "Monitor Gamer LG 20\" 20U401A-B - 75hz, 2ms, UHD, LED, TN HD+",
-      "precio_ref": 309.9,
+      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
+      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
+      "precio_ref": 526.2,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "combo de teclado e mouse sem fio logitech",
+      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
+      "precio_ref": 136.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "notebook dell 15 intel core i5 1334u 13a",
+      "nombre": "Notebook Dell 15, Intel Core i5-1334U 13ª Geração, 8 GB RAM DDR5, 512 GB SSD NVMe, Tela 15.6\" Full HD 120 Hz Antirreflexo, Wi",
+      "precio_ref": 4830.0,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor gamer curvo aoc agon quad 32 180hz",
+      "nombre": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E",
+      "precio_ref": 1189.12,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor gamer tcl 25 polegadas qd mini led",
-      "nombre": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
-      "precio_ref": 1219.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "smartwatch samsung galaxy fit3 display 1 6 grafite",
-      "nombre": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
-      "precio_ref": 189.45,
-      "categoria": "Relógios & Smartwatches",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
-    },
-    {
-      "busqueda": "monitor brx 20 led 75hz hdmi vga preto",
-      "nombre": "Monitor BRX 20\" LED 75hz HDMI VGA Preto",
-      "precio_ref": 229.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
@@ -457,15 +313,135 @@
       "precio_ref": 1039.99,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
-      "busqueda": "notebook acer aspire go intel core i5 13420h",
-      "nombre": "Notebook Acer Aspire Go Intel Core i5 13420H 8GB RAM 512GB SSD 15,6\" Full HD Windows 11 AG15-71P-53GM",
-      "precio_ref": 4099.0,
+      "busqueda": "tablet samsung galaxy tab s10 fe cinza 128gb",
+      "nombre": "Tablet Samsung Galaxy Tab S10 FE, Cinza, 128GB, 8GB RAM, Tela Imersiva de 10.9\" 90Hz, Camera Traseira de 13MP, Câmera Frontal",
+      "precio_ref": 2990.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
+      "nombre": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0.5ms IPS HDR10 Base Ajustável Q27G4F",
+      "precio_ref": 1298.97,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
+      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI (Azul Escuro)",
+      "precio_ref": 2221.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "stanley garrafa termica quick flip black 710ml",
+      "nombre": "Stanley Garrafa Térmica Quick Flip Black 710ml",
+      "precio_ref": 162.89,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor lg ultragear tela va fhd 32 144hz",
+      "nombre": "Monitor LG UltraGear - Tela VA FHD 32”, 144Hz nativo, 1ms (MBR), AMD FreeSync, HDR10, sRGB 99%, Preto - 32G403B",
+      "precio_ref": 938.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor gamer lg 20 20u401a b 75hz 2ms",
+      "nombre": "Monitor Gamer LG 20\" 20U401A-B - 75hz, 2ms, UHD, LED, TN HD+",
+      "precio_ref": 309.9,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor gamer tcl 25 polegadas qd mini led",
+      "nombre": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
+      "precio_ref": 1219.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor aoc 27 4k ips 106 ntsc 97",
+      "nombre": "Monitor AOC 27\" 4K IPS 106% NTSC 97% DCI-P3 Speakers U27B3A",
+      "precio_ref": 1104.11,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor brx 20 led 75hz hdmi vga preto",
+      "nombre": "Monitor BRX 20\" LED 75hz HDMI VGA Preto",
+      "precio_ref": 229.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "headset gamer redragon zeus lite preto p3 h510",
+      "nombre": "Headset Gamer Redragon Zeus Lite Preto P3 H510-LT",
+      "precio_ref": 152.76,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "galaxy tab s10 lite 128gb tela 10 9",
+      "nombre": "Galaxy Tab S10 Lite, 128GB, Tela 10.9\", WIFI, Cinza",
+      "precio_ref": 2367.63,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor gamer oled lg ultragear 27gx704a 27 polegadas",
+      "nombre": "Monitor Gamer OLED LG UltraGear 27GX704A, 27 polegadas, 240Hz | QHD 2560x1440, 0,03ms, HDR True Black 400, G-SYNC, FreeSync P",
+      "precio_ref": 3484.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "notebook lenovo ideapad slim 3 15 3 luna",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Luna Grey - Intel Core 3 100U, 8GB RAM, 256GB SSD, Windows 11",
+      "precio_ref": 3159.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "notebook samsung galaxy book go windows 11 home",
+      "nombre": "Notebook Samsung Galaxy Book Go, Windows 11 Home, Snapdragon | Windows 11 Home, 4GB RAM, 128GB UFS, 1.38kg",
+      "precio_ref": 2469.05,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "notebook asus vivobook go 15 amd ryzen 5",
+      "nombre": "Notebook ASUS VivoBook Go 15, AMD RYZEN 5 7520U, 8GB, 512GB SSD, KeepOS/Linux, Tela 15,6\" FHD, Mixed Black - E1504FA-NJ732",
+      "precio_ref": 3599.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "batedeira planetaria oster bowl inox iii obat641 220v",
+      "nombre": "Batedeira Planetária Oster Bowl Inox III, OBAT641, 220V",
+      "precio_ref": 399.89,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "notebook dell inspiron i15 i1300 a30p 15 6",
@@ -473,7 +449,15 @@
       "precio_ref": 3799.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "elg suporte articulado para monitor 17 a 35",
+      "nombre": "ELG Suporte Articulado para Monitor 17 a 35 Polegadas Pistão a Gás Preto | Monitores de 2 a 9kg, VESA 75x75 e 100x100mm, Altu",
+      "precio_ref": 154.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     },
     {
       "busqueda": "jbl tune 530bt fone bluetooth over ear sem",
@@ -481,7 +465,23 @@
       "precio_ref": 189.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-17T01:52:45+00:00"
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "smart tv lg 55 4k uhd nano ai",
+      "nombre": "Smart TV LG 55\" 4K UHD NANO AI 55UN85CBPSA.BWZ",
+      "precio_ref": 2395.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
+    },
+    {
+      "busqueda": "monitor gamer lcd 20 polegadas pc 1600x900 hd",
+      "nombre": "Monitor Gamer LCD 20 Polegadas pc,1600x900 HD,Alto-falantes Integrados,75Hz,Tempo de Resposta 5ms,250cd/m²,72% NTSC,1000:1,HD",
+      "precio_ref": 355.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-17T01:58:14+00:00"
     }
   ]
 }
