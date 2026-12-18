@@ -1,39 +1,15 @@
 {
-  "actualizado": "2026-12-18T23:03:24+00:00",
+  "actualizado": "2026-12-18T23:09:27+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
-      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
-      "precio_ref": 43.77,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
     {
       "busqueda": "sanremo rodo plastico para pia de 14cm cor",
       "nombre": "Sanremo - Rodo Plástico para Pia de 14cm, Cor Preta Linha Casar",
       "precio_ref": 5.24,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
-      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
-      "precio_ref": 50.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "ype detergente clear 5l detergente liquido",
-      "nombre": "Ypê Detergente Clear 5L | Detergente Líquido",
-      "precio_ref": 24.24,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "cabo usb para lightning reforcado 1m compativel com",
@@ -41,31 +17,7 @@
       "precio_ref": 9.2,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "lyor tapete de pedra diatomita para banheiro cinza",
-      "nombre": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm | Secagem rápida, super absorvente, diatomita antiderrapante",
-      "precio_ref": 42.63,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "pato desodorizador sanitario gel adesivo 2 refis marine",
-      "nombre": "Pato Desodorizador Sanitário Gel Adesivo 2 Refis Marine, 12 Discos",
-      "precio_ref": 17.36,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
-      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
-      "precio_ref": 9.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
@@ -73,55 +25,15 @@
       "precio_ref": 14.5,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "ype detergente em po para maquina 1kg formula",
-      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
-      "precio_ref": 42.11,
+      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
+      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
+      "precio_ref": 9.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
-      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
-      "precio_ref": 53.51,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "elg suporte para notebook 10 a 17 3",
-      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
-      "precio_ref": 21.75,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "suporte para notebook e macbook em aluminio com",
-      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
-      "precio_ref": 15.5,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
-      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
-      "precio_ref": 39.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "finish advanced detergente para lava loucas em po",
-      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "precio_ref": 44.49,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
@@ -129,47 +41,7 @@
       "precio_ref": 32.4,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "cif limpador especialista derrete gordura 500 ml",
-      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
-      "precio_ref": 15.2,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "finish powerball detergente para lava loucas em tabletes",
-      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
-      "precio_ref": 39.82,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
-      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
-      "precio_ref": 17.58,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "finish detergente para lava loucas em po 700g",
-      "nombre": "Finish Detergente para Lava Louças em pó 700g",
-      "precio_ref": 35.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "god of war hits playstation 4",
-      "nombre": "God Of War Hits - PlayStation 4",
-      "precio_ref": 58.99,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "limpador especialista cif derrete gordura 450 ml refil",
@@ -177,15 +49,55 @@
       "precio_ref": 8.0,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 49.9,
-      "categoria": "Periféricos & Setup Gamer",
+      "busqueda": "pato desodorizador sanitario gel adesivo 2 refis marine",
+      "nombre": "Pato Desodorizador Sanitário Gel Adesivo 2 Refis Marine, 12 Discos",
+      "precio_ref": 17.36,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "ype detergente clear 5l detergente liquido",
+      "nombre": "Ypê Detergente Clear 5L | Detergente Líquido",
+      "precio_ref": 24.24,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "cif limpador especialista derrete gordura 500 ml",
+      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
+      "precio_ref": 15.2,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "elg suporte para notebook 10 a 17 3",
+      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
+      "precio_ref": 21.75,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "suporte para notebook e macbook em aluminio com",
+      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
+      "precio_ref": 15.5,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
+      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
+      "precio_ref": 39.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "limpador perfumado veja banho de cheiro 2l",
@@ -193,55 +105,87 @@
       "precio_ref": 10.87,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 64.9,
-      "categoria": "Notebooks & PCs",
+      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
+      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
+      "precio_ref": 53.51,
+      "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "marvel s spider man 2 ps5",
-      "nombre": "Marvel's Spider-Man 2 PS5",
-      "precio_ref": 110.02,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "romantic crown mochila masculina de viagem para notebook",
-      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
-      "precio_ref": 99.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "finish power powder advanced detergente para lava loucas",
-      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
-      "precio_ref": 99.9,
+      "busqueda": "finish advanced detergente para lava loucas em po",
+      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+      "precio_ref": 44.49,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "ventilador britania bvt301 tecnologia maxx force 60w 127v",
-      "nombre": "Ventilador Britânia BVT301 Tecnologia Maxx Force 60W 127V",
-      "precio_ref": 119.9,
-      "categoria": "Cozinha & Eletro",
+      "busqueda": "ype detergente em po para maquina 1kg formula",
+      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
+      "precio_ref": 42.11,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "cartao presente do xbox r 100 xbox series",
-      "nombre": "Cartão-presente do Xbox - R$ 100 - Xbox Series X|S & Windows - [Código Digital]",
-      "precio_ref": 100.0,
-      "categoria": "Games & Gift Cards",
+      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
+      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
+      "precio_ref": 43.77,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
+      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
+      "precio_ref": 17.58,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "finish detergente para lava loucas em po 700g",
+      "nombre": "Finish Detergente para Lava Louças em pó 700g",
+      "precio_ref": 35.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "finish powerball detergente para lava loucas em tabletes",
+      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
+      "precio_ref": 39.82,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
+      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
+      "precio_ref": 50.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 49.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "lyor tapete de pedra diatomita para banheiro cinza",
+      "nombre": "LYOR - Tapete de Pedra Diatomita para Banheiro Cinza 60cm x 39cm | Secagem rápida, super absorvente, diatomita antiderrapante",
+      "precio_ref": 42.63,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "mouse sem fio logitech pebble 2 m350s com",
@@ -249,23 +193,7 @@
       "precio_ref": 93.27,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "street fighter 6 year 1 2 fighters edition",
-      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
-      "precio_ref": 119.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
-      "nombre": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
-      "precio_ref": 115.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "carregador controle ps5 base de carregamento ps5 duplo",
@@ -273,7 +201,79 @@
       "precio_ref": 72.18,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "romantic crown mochila masculina de viagem para notebook",
+      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
+      "precio_ref": 99.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "cartao presente do xbox r 100 xbox series",
+      "nombre": "Cartão-presente do Xbox - R$ 100 - Xbox Series X|S & Windows - [Código Digital]",
+      "precio_ref": 100.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
+      "nombre": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
+      "precio_ref": 115.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "marvel s spider man 2 ps5",
+      "nombre": "Marvel's Spider-Man 2 PS5",
+      "precio_ref": 110.02,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "finish power powder advanced detergente para lava loucas",
+      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
+      "precio_ref": 99.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "street fighter 6 year 1 2 fighters edition",
+      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+      "precio_ref": 119.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "ventilador britania bvt301 tecnologia maxx force 60w 127v",
+      "nombre": "Ventilador Britânia BVT301 Tecnologia Maxx Force 60W 127V",
+      "precio_ref": 119.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 64.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "god of war hits playstation 4",
+      "nombre": "God Of War Hits - PlayStation 4",
+      "precio_ref": 58.99,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "notebook acer aspire go 15 core i5 16gb",
@@ -281,15 +281,7 @@
       "precio_ref": 4699.9,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "monitor philips 22 120hz 1ms gaming 221v8lb3",
-      "nombre": "Monitor Philips 22\" 120Hz 1ms Gaming 221V8LB3",
-      "precio_ref": 443.42,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "havit fone de ouvido headset gamer fuxi h3",
@@ -297,55 +289,55 @@
       "precio_ref": 178.94,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "monitor lg ultragear tela ips de 25 200hz",
-      "nombre": "Monitor LG UltraGear -Tela IPS de 25”, 200Hz, 1ms (GtG), NVIDIA G-SYNC e AMD FreeSync Premium, HDR10, sRGB 99%, Preto - 25G52",
-      "precio_ref": 798.97,
-      "categoria": "Monitores & Displays",
+      "busqueda": "combo de teclado e mouse sem fio logitech",
+      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
+      "precio_ref": 136.87,
+      "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "8bitdo ultimate 2c wired controller for windows pc",
-      "nombre": "8Bitdo Ultimate 2C Wired Controller for Windows PC and Android, with 1000Hz Polling Rate, Hall Effect Joysticks and Hall Trig",
-      "precio_ref": 176.46,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "007 first light specialist edition exclusivo amazon playstation",
+      "nombre": "007 First Light - Specialist Edition (Exclusivo Amazon) - PlayStation 5",
+      "precio_ref": 199.9,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "notebook gamer lenovo loq 15irx9 intel core i7",
-      "nombre": "Notebook Gamer Lenovo LOQ 15IRX9 Intel Core i7-13645HX 16GB 512GB SSD RTX 4050 Windows 11 15.6\" - 83KH000MBR Luna Grey",
-      "precio_ref": 8499.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "controle sem fio 8bitdo ultimate 2c bluetooth para",
+      "nombre": "Controle sem fio 8BitDo Ultimate 2C Bluetooth para PC e Android - Verde, joysticks Hall Effect, 81HD02",
+      "precio_ref": 210.0,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "monitor portatil aoc 15 6 fhd ips usb",
-      "nombre": "Monitor Portátil AOC 15.6\" FHD IPS USB-C Capa Magnética Alto-falantes 16T20E2",
-      "precio_ref": 552.0,
-      "categoria": "Monitores & Displays",
+      "busqueda": "ghost of yoteitm complete edition playstation 5",
+      "nombre": "Ghost of Yōtei™ Complete Edition - PlayStation 5",
+      "precio_ref": 269.0,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "notebook asus vivobook 15 amd ryzen 7 8",
-      "nombre": "Notebook ASUS Vivobook 15 AMD Ryzen 7, 8 GB, 512 GB SSD, KeepOS/Linux, 15.6'' FHD, Cool Silver - M1502YA-NJ611",
-      "precio_ref": 3769.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "galaxy tab s10 lite 128gb tela 10 9",
+      "nombre": "Galaxy Tab S10 Lite, 128GB, Tela 10.9\", WIFI, Cinza",
+      "precio_ref": 2100.0,
+      "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "monitor aoc 27 4k ips 106 ntsc 97",
-      "nombre": "Monitor AOC 27\" 4K IPS 106% NTSC 97% DCI-P3 Speakers U27B3A",
-      "precio_ref": 1199.0,
-      "categoria": "Monitores & Displays",
+      "busqueda": "bundle nintendo switch oled super mario bros wonder",
+      "nombre": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "precio_ref": 1849.9,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "jbl quantum 100m2 fone de ouvido gamer com",
@@ -353,23 +345,7 @@
       "precio_ref": 145.8,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "gamesir nova lite controle bluetooth e sem fio",
-      "nombre": "GameSir Nova Lite Controle Bluetooth e Sem Fio 2.4G para PC Windows, Celular Android iPhone, Nintendo Switch e Steam Deck, Ga",
-      "precio_ref": 151.04,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "headset gamer sem fio redragon zeus pro preto",
-      "nombre": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
-      "precio_ref": 308.07,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "monitor brx 20 led 75hz hdmi vga preto",
@@ -377,63 +353,23 @@
       "precio_ref": 229.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "notebook lenovo ideapad slim 3 15 3 luna",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Luna Grey - Intel Core 3 100U, 8GB RAM, 256GB SSD, Windows 11",
-      "precio_ref": 3159.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "notebook asus vivobook 15 intel core i5 8",
-      "nombre": "Notebook ASUS Vivobook 15, Intel Core i5, 8 GB, 512 GB SSD, KeepOS/Linux, 15.6'' FHD, Cool Silver - X1504VA-NJ1741",
-      "precio_ref": 3799.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "notebook gamer asus tuf gaming a15 rtx3050 amd",
-      "nombre": "Notebook Gamer ASUS TUF Gaming A15, RTX3050 AMD RYZEN 7, 16 GB, 512 GB SSD, W11 Home, 15.6'' IPS 144Hz, Graphite Black - FA50",
-      "precio_ref": 7346.07,
+      "busqueda": "monitor philips 22 120hz 1ms gaming 221v8lb3",
+      "nombre": "Monitor Philips 22\" 120Hz 1ms Gaming 221V8LB3",
+      "precio_ref": 443.42,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "monitor gamer samsung odyssey g5 32 resolucao qhd",
-      "nombre": "Monitor Gamer Samsung Odyssey G5 32, Resolução QHD, Taxa de atualização de 165Hz & 1ms de tempo de resposta (MPRT), Curvatura",
-      "precio_ref": 1120.88,
+      "busqueda": "monitor aoc 27 4k ips 106 ntsc 97",
+      "nombre": "Monitor AOC 27\" 4K IPS 106% NTSC 97% DCI-P3 Speakers U27B3A",
+      "precio_ref": 1199.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "monitor aoc 21 22b30hm23 fhd 120hz 1ms preto",
-      "nombre": "Monitor AOC 21\" 22B30HM23 FHD, 120Hz, 1MS, Preto",
-      "precio_ref": 442.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
-      "nombre": "Monitor Gamer Samsung 24\" FHD, 120 Hz, HDMI, Preto, S3",
-      "precio_ref": 534.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
-      "nombre": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0.5ms IPS HDR10 Base Ajustável Q27G4F",
-      "precio_ref": 1245.92,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "ea sports fc 27 playstation 5",
@@ -441,23 +377,55 @@
       "precio_ref": 249.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "aspirador de po vertical 2 em 1 electrolux",
-      "nombre": "Aspirador de Pó Vertical 2 em 1 Electrolux STK15, 127V, 1,6L | Com fio, portátil de mão, potente, cabo de 6m e capacidade de",
-      "precio_ref": 199.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
-    },
-    {
-      "busqueda": "elg suporte articulado para monitor 17 a 35",
-      "nombre": "ELG Suporte Articulado para Monitor 17 a 35 Polegadas Pistão a Gás Preto | Monitores de 2 a 9kg, VESA 75x75 e 100x100mm, Altu",
-      "precio_ref": 153.0,
+      "busqueda": "notebook gamer asus tuf gaming a15 rtx3050 amd",
+      "nombre": "Notebook Gamer ASUS TUF Gaming A15, RTX3050 AMD RYZEN 7, 16 GB, 512 GB SSD, W11 Home, 15.6'' IPS 144Hz, Graphite Black - FA50",
+      "precio_ref": 7346.07,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "monitor lg ultragear tela ips de 25 200hz",
+      "nombre": "Monitor LG UltraGear -Tela IPS de 25”, 200Hz, 1ms (GtG), NVIDIA G-SYNC e AMD FreeSync Premium, HDR10, sRGB 99%, Preto - 25G52",
+      "precio_ref": 798.97,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "monitor aoc 21 22b30hm23 fhd 120hz 1ms preto",
+      "nombre": "Monitor AOC 21\" 22B30HM23 FHD, 120Hz, 1MS, Preto",
+      "precio_ref": 442.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
+      "nombre": "Monitor Gamer Samsung 24\" FHD, 120 Hz, HDMI, Preto, S3",
+      "precio_ref": 534.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
+      "nombre": "Monitor Gamer AOC AGON QUAD 27\" QHD 180Hz 0.5ms IPS HDR10 Base Ajustável Q27G4F",
+      "precio_ref": 1245.92,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "playstation5 slim disk pacote astro bot e gran",
+      "nombre": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
+      "precio_ref": 4899.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
       "busqueda": "ventilador de mesa mondial vsp 40 w super",
@@ -465,23 +433,55 @@
       "precio_ref": 139.04,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "notebook dell 15 intel core 3 100u 13a",
-      "nombre": "Notebook Dell 15, Intel Core 3 100U 13ª Geração, 8 GB RAM DDR5, 512GB SSD NVMe, Tela 15.6\" Full HD 120 Hz Antirreflexo, Windo",
-      "precio_ref": 3599.0,
+      "busqueda": "notebook dell 15 intel core i5 1334u 13a",
+      "nombre": "Notebook Dell 15, Intel Core i5-1334U 13ª Geração, 8 GB RAM DDR5, 512 GB SSD NVMe, Tela 15.6\" Full HD 120 Hz Antirreflexo, Wi",
+      "precio_ref": 4830.0,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     },
     {
-      "busqueda": "tablet samsung galaxy tab a11 64gb 4gb ram",
-      "nombre": "Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7\" | Bateria 5.100mAh, Câmera frontal 5MP, Câmera traseira 8MP, Wi-Fi",
-      "precio_ref": 1170.34,
+      "busqueda": "luczeng monitor portatil 15 6 fhd 1080p extensor",
+      "nombre": "LucZeng Monitor Portatil 15,6'', FHD 1080P Extensor de Monitor Com USB C Dupla/HDMI, Segunda de Notebook Extensor De Tela, Ul",
+      "precio_ref": 499.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "notebook asus vivobook 15 intel core i5 8",
+      "nombre": "Notebook ASUS Vivobook 15, Intel Core i5, 8 GB, 512 GB SSD, KeepOS/Linux, 15.6'' FHD, Cool Silver - X1504VA-NJ1741",
+      "precio_ref": 3799.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T23:03:24+00:00"
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "monitor gamer tcl 25 polegadas qd mini led",
+      "nombre": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
+      "precio_ref": 1139.05,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "notebook lenovo ideapad slim 3 15 3 luna",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 15.3\" Luna Grey - Intel Core 3 100U, 8GB RAM, 256GB SSD, Windows 11",
+      "precio_ref": 3159.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
+    },
+    {
+      "busqueda": "monitor 23 8 aoc 24b30hm2 full hd 100hz",
+      "nombre": "MONITOR 23.8 AOC 24B30HM2 FULL HD 100HZ",
+      "precio_ref": 479.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T23:09:27+00:00"
     }
   ]
 }
