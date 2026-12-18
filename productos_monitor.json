@@ -1,327 +1,15 @@
 {
-  "actualizado": "2026-12-18T04:58:19+00:00",
+  "actualizado": "2026-12-18T05:01:59+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "ype amaciante tradicional ultra aconchego 5l embalagem pode",
-      "nombre": "Ypê Amaciante Tradicional Ultra Aconchego 5L (Embalagem pode variar)",
-      "precio_ref": 23.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "lava roupas em po omo puro cuidado 2kg",
-      "nombre": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
-      "precio_ref": 24.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
-      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
-      "precio_ref": 19.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "nivea sun protetor solar facial toque seco antissinais",
-      "nombre": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com muito alta proteção contra raios UVA/UVB, controla o",
-      "precio_ref": 38.98,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 38.99,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "dove oleo de banho hidratacao intensa e limpeza",
-      "nombre": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
-      "precio_ref": 28.99,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua para purificador electrolux",
-      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
-      "precio_ref": 50.38,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "l oreal paris elseve oleo extraordinario finalizador capilar",
-      "nombre": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Profunda com 6 Óleos Preciosos, Anti-Frizz, Proteção T",
-      "precio_ref": 34.9,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
-      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
-      "precio_ref": 19.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "boni natural creme dental com oleos naturais de",
-      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
-      "precio_ref": 12.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
     {
       "busqueda": "adaptador bluetooth usb 5 4 para pc e",
       "nombre": "Adaptador Bluetooth USB 5.4 para PC e Notebook – Receptor USB Plug and Play, Alcance de Até 10 m, Compatível com Fone, Mouse,",
       "precio_ref": 22.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "finish advanced detergente para lava loucas em po",
-      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "precio_ref": 44.49,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
-      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte (Azul)",
-      "precio_ref": 44.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "pinga acai e pracaxi oleo capilar 50ml lola",
-      "nombre": "Pinga Açaí e Pracaxi Óleo Capilar 50ml, Lola Cosmetics",
-      "precio_ref": 25.99,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
-      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
-      "precio_ref": 69.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
-      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
-      "precio_ref": 59.41,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 64.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "pack racao umida pedigree sache carne ao molho",
-      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
-      "precio_ref": 41.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "pack nestle purina friskies racao umida para gatos",
-      "nombre": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Frango Ao Molho - Com 15 Sachês 85g",
-      "precio_ref": 35.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
-      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
-      "precio_ref": 17.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "wanpy truly creamy petisco cremoso para gatos 40",
-      "nombre": "Wanpy/Truly Creamy Petisco Cremoso para Gatos, 40 Sachês, 560g, Frango + Frango e Caranguejo",
-      "precio_ref": 65.25,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
-      "nombre": "NexGard Spectra Antipulgas e Vermífugo para Cães de 3,6 a 7,5 kg – 1 Tablete",
-      "precio_ref": 69.8,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
-      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
-      "precio_ref": 49.52,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "balanca de cozinha digital 10kg precisao 1g funcao",
-      "nombre": "Balança de Cozinha Digital 10kg Precisão 1g Função Tara, Display LCD, Múltiplas Unidades, Plataforma Antiderrapante, Design C",
-      "precio_ref": 15.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "isdin protetor solar facial fusion water 5 stars",
-      "nombre": "ISDIN Protetor Solar Facial Fusion Water 5 Stars",
-      "precio_ref": 57.85,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua acqua pure para",
-      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
-      "precio_ref": 60.53,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "dove sabonete em barra original 90g 6 unidades",
-      "nombre": "Dove Sabonete em Barra Original 90g 6 Unidades | Limpeza diária, fragrância pack dove",
-      "precio_ref": 20.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "kit sabonete phebo amarelo 720g",
-      "nombre": "Kit Sabonete, PHEBO, Amarelo, 720g",
-      "precio_ref": 34.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
-      "precio_ref": 13.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "finish powerball detergente para lava loucas em tabletes",
-      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
-      "precio_ref": 39.52,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
-      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
-      "precio_ref": 46.46,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
-      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
-      "precio_ref": 47.31,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
-      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
-      "precio_ref": 63.05,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido frangipani oil 250ml limpeza corporal",
-      "nombre": "NIVEA Sabonete Líquido Frangipani & Oil 250ml, Limpeza Corporal, Pele Macia, Óleos e Vitaminas, Equilíbrio com o pH, Sensação",
-      "precio_ref": 15.99,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 56.64,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "protetor solar facial neutrogena sun fresh derm care",
-      "nombre": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não Comedogênico, Antioxidante, Res",
-      "precio_ref": 38.3,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "tapete higienico descartavel para caes blue premium 30",
-      "nombre": "Tapete Higiênico Descartável para Cães Blue Premium, 30 Unidades",
-      "precio_ref": 70.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "limpador perfumado veja banho de cheiro 2l",
-      "nombre": "Limpador Perfumado Veja Banho de Cheiro 2L",
-      "precio_ref": 10.79,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "brilhante limpeza total sabao em po 2 2kg",
-      "nombre": "Brilhante Limpeza Total - Sabão Em Pó 2 2Kg",
-      "precio_ref": 18.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
-      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
-      "precio_ref": 33.82,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "brilhante limpeza total lava roupas liquido 3l",
@@ -329,63 +17,79 @@
       "precio_ref": 41.97,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
-      "busqueda": "cooler fan c3tech f7 50bk 8cm para gabinete",
-      "nombre": "Cooler Fan C3Tech F7-50BK 8cm para Gabinete Rolamento FDB Preto | refrigeração eficiente e silenciosa: 7 pás, rolamento FDB,",
-      "precio_ref": 11.75,
+      "busqueda": "ype amaciante tradicional ultra aconchego 5l embalagem pode",
+      "nombre": "Ypê Amaciante Tradicional Ultra Aconchego 5L (Embalagem pode variar)",
+      "precio_ref": 23.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "pack racao umida pedigree sache carne ao molho",
+      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
+      "precio_ref": 41.9,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
-      "busqueda": "elg suporte para notebook 10 a 17 3",
-      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
-      "precio_ref": 21.75,
+      "busqueda": "protetor diario carefree com fragrancia 80 unidades protecao",
+      "nombre": "Protetor Diário Carefree, Com Fragrância, 80 Unidades | Proteção íntima, versão perfume carefree",
+      "precio_ref": 21.49,
+      "categoria": "Perfumes & Fragrâncias",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "wanpy truly creamy petisco cremoso para gatos 40",
+      "nombre": "Wanpy/Truly Creamy Petisco Cremoso para Gatos, 40 Sachês, 560g, Frango + Frango e Caranguejo",
+      "precio_ref": 65.25,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "finish powerball detergente para lava loucas em tabletes",
+      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
+      "precio_ref": 39.52,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
+      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
+      "precio_ref": 19.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "balanca de cozinha digital 10kg precisao 1g funcao",
+      "nombre": "Balança de Cozinha Digital 10kg Precisão 1g Função Tara, Display LCD, Múltiplas Unidades, Plataforma Antiderrapante, Design C",
+      "precio_ref": 15.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
+      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
+      "precio_ref": 19.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
-      "busqueda": "ype detergente em po para maquina 1kg formula",
-      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
-      "precio_ref": 41.84,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "colgate total antitartaro creme dental com fluor 3",
-      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
-      "precio_ref": 22.32,
+      "busqueda": "kit sabonete phebo amarelo 720g",
+      "nombre": "Kit Sabonete, PHEBO, Amarelo, 720g",
+      "precio_ref": 34.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
-      "nombre": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
-      "precio_ref": 13.62,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "omo sabao liquido puro cuidado 5l tampa pode",
-      "nombre": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
-      "precio_ref": 59.98,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
-    },
-    {
-      "busqueda": "nivea hidratante labial amora shine 4 8g hidratacao",
-      "nombre": "NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de Kar",
-      "precio_ref": 16.12,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "principia protetor solar 16 5 mix de filtros",
@@ -393,15 +97,279 @@
       "precio_ref": 39.9,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
-      "busqueda": "limpador especialista cif derrete gordura 450 ml refil",
-      "nombre": "Limpador Especialista CIF Derrete Gordura 450 ml Refil Econômico (Packaging May Vary)",
-      "precio_ref": 8.0,
+      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
+      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
+      "precio_ref": 68.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "pack nestle purina friskies racao umida para gatos",
+      "nombre": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Frango Ao Molho - Com 15 Sachês 85g",
+      "precio_ref": 35.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
+      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
+      "precio_ref": 47.31,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 64.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "dove shampoo uv repair glow ferulico 600ml",
+      "nombre": "Dove Shampoo UV Repair & Glow + Ferúlico 600ml",
+      "precio_ref": 30.59,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "pantene pro v oleo capilar queratina milagroso finalizador",
+      "nombre": "Pantene Pro-V Óleo Capilar Queratina Milagroso Finalizador Leave-in 95 ml",
+      "precio_ref": 24.9,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "nivea sun protetor solar facial toque seco antissinais",
+      "nombre": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com muito alta proteção contra raios UVA/UVB, controla o",
+      "precio_ref": 38.98,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "finish advanced detergente para lava loucas em po",
+      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+      "precio_ref": 44.49,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina",
+      "precio_ref": 25.19,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "dove oleo de banho hidratacao intensa e limpeza",
+      "nombre": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
+      "precio_ref": 28.99,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 60.53,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "dove sabonete em barra original 90g 6 unidades",
+      "nombre": "Dove Sabonete em Barra Original 90g 6 Unidades | Limpeza diária, fragrância pack dove",
+      "precio_ref": 20.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "boni natural creme dental com oleos naturais de",
+      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
+      "precio_ref": 12.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
+      "precio_ref": 13.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
+      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
+      "precio_ref": 46.46,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "nexgard antipulgas e carrapatos para caes de 4",
+      "nombre": "NexGard Antipulgas e Carrapatos para Cães de 4,1 a 10kg, 1 tablete | Antipulgas",
+      "precio_ref": 56.8,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "creatina pura 1kg dark lab refil monohidratada 100",
+      "nombre": "Creatina Pura, 1kg, Dark Lab, Refil, Monohidratada, 100% de Pureza | A mais vendida da América Latina (Euromonitor). certific",
+      "precio_ref": 69.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
+      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
+      "precio_ref": 59.41,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua para purificador electrolux",
+      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+      "precio_ref": 50.38,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 63.05,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "gillette desodorante antitranspirante em gel cool wave 113",
+      "nombre": "Gillette Desodorante Antitranspirante em Gel Cool Wave 113 g",
+      "precio_ref": 23.64,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 56.64,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "l oreal paris elseve oleo extraordinario finalizador capilar",
+      "nombre": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Profunda com 6 Óleos Preciosos, Anti-Frizz, Proteção T",
+      "precio_ref": 34.9,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "tapete higienico descartavel para caes blue premium 30",
+      "nombre": "Tapete Higiênico Descartável para Cães Blue Premium, 30 Unidades",
+      "precio_ref": 70.0,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "limpador perfumado veja banho de cheiro 2l",
+      "nombre": "Limpador Perfumado Veja Banho de Cheiro 2L",
+      "precio_ref": 10.79,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "brilhante limpeza total sabao em po 2 2kg",
+      "nombre": "Brilhante Limpeza Total - Sabão Em Pó 2 2Kg",
+      "precio_ref": 18.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
+      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
+      "precio_ref": 17.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "cooler fan c3tech f7 50bk 8cm para gabinete",
+      "nombre": "Cooler Fan C3Tech F7-50BK 8cm para Gabinete Rolamento FDB Preto | refrigeração eficiente e silenciosa: 7 pás, rolamento FDB,",
+      "precio_ref": 11.75,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "elg suporte para notebook 10 a 17 3",
+      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
+      "precio_ref": 21.75,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "ype detergente em po para maquina 1kg formula",
+      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
+      "precio_ref": 41.84,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "colgate total antitartaro creme dental com fluor 3",
+      "nombre": "Colgate Total Antitártaro Creme Dental com Flúor, 3 x 90 g | Prevenção Eficaz do Acúmulo de Tártaro e Cáries",
+      "precio_ref": 22.32,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
+      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
+      "precio_ref": 33.82,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "omo sabao liquido puro cuidado 5l tampa pode",
+      "nombre": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
+      "precio_ref": 59.98,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "nivea hidratante labial amora shine 4 8g hidratacao",
+      "nombre": "NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de Kar",
+      "precio_ref": 16.12,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "morte subita mascara super hidratante 450g lola cosmetics",
@@ -409,7 +377,23 @@
       "precio_ref": 34.79,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "limpador especialista cif derrete gordura 450 ml refil",
+      "nombre": "Limpador Especialista CIF Derrete Gordura 450 ml Refil Econômico (Packaging May Vary)",
+      "precio_ref": 8.0,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
+      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
+      "precio_ref": 49.52,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "dove serum hidratante corporal niacinamida 380ml",
@@ -417,7 +401,7 @@
       "precio_ref": 33.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
@@ -425,7 +409,7 @@
       "precio_ref": 43.77,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "pasta termica snowdog husky 1g 12 8w m",
@@ -433,7 +417,7 @@
       "precio_ref": 58.81,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
@@ -441,7 +425,7 @@
       "precio_ref": 19.0,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "pack racao umida whiskas sache carne ao molho",
@@ -449,7 +433,7 @@
       "precio_ref": 51.39,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "fio dental reach essencial 100m menta 1 unidade",
@@ -457,7 +441,7 @@
       "precio_ref": 13.94,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
@@ -465,7 +449,7 @@
       "precio_ref": 53.51,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
       "busqueda": "amaciante downy flor de baunilha 1 5l",
@@ -473,15 +457,31 @@
       "precio_ref": 25.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     },
     {
-      "busqueda": "omo lava roupas liquido ultra power frasco 1",
-      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
-      "precio_ref": 23.99,
+      "busqueda": "serum leave in elseve colageno lifter l oreal",
+      "nombre": "Sérum Leave-in Elseve Colágeno Lifter L'Oréal Paris Cabelos Finos 100ml | Sem enxágue, efeito encorpador, mais volume e densi",
+      "precio_ref": 31.56,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
+      "nombre": "Pasta Térmica PCYES Nitrogen Basic, 1,5g | Condutividade de 5,5W/mK",
+      "precio_ref": 16.46,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
+    },
+    {
+      "busqueda": "downy amaciante concentrado lirios do campo 3l rende",
+      "nombre": "Downy Amaciante Concentrado Lirios Do Campo 3L Rende 12L",
+      "precio_ref": 49.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-18T04:58:19+00:00"
+      "monitorizado_desde": "2026-12-18T05:01:59+00:00"
     }
   ]
 }
