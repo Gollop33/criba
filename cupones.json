@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-19T13:23:56+00:00",
-  "total": 482,
+  "actualizado": "2026-12-19T13:45:53+00:00",
+  "total": 484,
   "fuentes": [
     "ML Oficial",
     "Telegram ML Afiliados"
@@ -6461,6 +6461,32 @@
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-18T20:02:04+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "MELIGARANTEOFF",
+      "desconto": "10% OFF",
+      "compra_minima": "R$199",
+      "limite": "R$100",
+      "hasta": "",
+      "categoria": "Tecnologia",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-19T13:01:05+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "POUPAAGORA15",
+      "desconto": "15% OFF",
+      "compra_minima": "R$1",
+      "limite": "R$500",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-19T13:01:05+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
