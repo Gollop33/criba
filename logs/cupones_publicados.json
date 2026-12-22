@@ -11,11 +11,6 @@
       "publicado_em": "2026-11-28T00:50:51+00:00",
       "motivo": "tanda"
     },
-    "MELIACHA25": {
-      "detectado_em": "2026-11-22T13:01:01+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "OFERTAML": {
       "detectado_em": "2026-11-23T13:06:01+00:00",
       "publicado_em": null,
@@ -1165,7 +1160,17 @@
       "detectado_em": "2026-12-21T13:00:31+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
+    },
+    "OFERTASELECIONADA30": {
+      "detectado_em": "2026-12-22T13:00:12+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
+    },
+    "OFERTASELECIONADA25": {
+      "detectado_em": "2026-12-22T13:00:12+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
     }
   },
-  "actualizado": "2026-12-22T08:16:55+00:00"
+  "actualizado": "2026-12-22T16:24:42+00:00"
 }
