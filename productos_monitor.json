@@ -1,63 +1,15 @@
 {
-  "actualizado": "2026-12-22T06:18:43+00:00",
+  "actualizado": "2026-12-22T06:22:53+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 64.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "limpador de para brisa luxcar 100ml",
-      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
-      "precio_ref": 7.55,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 49.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "suporte para notebook e macbook em aluminio com",
-      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
-      "precio_ref": 15.5,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
-      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
-      "precio_ref": 7.51,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
     {
       "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
       "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
       "precio_ref": 14.39,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "protetor solar para brisa quebra sol portatil protecao",
-      "nombre": "Protetor Solar Para-brisa, Quebra Sol Portátil, Proteção Térmica UV, Protetor Solar com Isolamento Térmico, Retrátil, Proteto",
-      "precio_ref": 24.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
@@ -65,31 +17,47 @@
       "precio_ref": 28.57,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
-      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
-      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
-      "precio_ref": 17.58,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "kit v floc shampoo neutro super concentrado automotivo",
-      "nombre": "Kit V-Floc Shampoo Neutro Super Concentrado Automotivo + Cera Liquida Protetora Tok Final Vonixx Luva Pano Microfibra",
-      "precio_ref": 72.92,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "bendita canfora pote com 30 tabletes multiuso odorizante",
-      "nombre": "Bendita Cânfora Pote Com 30 Tabletes Multiuso Odorizante Natural | Traças, Mofo, Casa",
-      "precio_ref": 36.89,
+      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
+      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
+      "precio_ref": 7.51,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "limpador de para brisa luxcar 100ml",
+      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
+      "precio_ref": 7.55,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "protetor solar para brisa quebra sol portatil protecao",
+      "nombre": "Protetor Solar Para-brisa, Quebra Sol Portátil, Proteção Térmica UV, Protetor Solar com Isolamento Térmico, Retrátil, Proteto",
+      "precio_ref": 24.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 64.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 49.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
@@ -97,39 +65,7 @@
       "precio_ref": 26.79,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
-      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
-      "precio_ref": 23.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
-      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
-      "precio_ref": 22.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "elg suporte para notebook 10 a 17 3",
-      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
-      "precio_ref": 21.75,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "vonixx shampoo automotivo concentrado 1 400 v floc",
-      "nombre": "vonixx Shampoo Automotivo Concentrado 1:400 V-floc 3 Litros",
-      "precio_ref": 74.35,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "garrafa de tinta original epson ecotank t544 preto",
@@ -137,7 +73,55 @@
       "precio_ref": 39.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "bendita canfora pote com 30 tabletes multiuso odorizante",
+      "nombre": "Bendita Cânfora Pote Com 30 Tabletes Multiuso Odorizante Natural | Traças, Mofo, Casa",
+      "precio_ref": 36.89,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
+      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
+      "precio_ref": 23.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "elg suporte para notebook 10 a 17 3",
+      "nombre": "ELG Suporte para Notebook 10 a 17,3 Polegadas Dobrável 10 Alturas Preto | Suporta até 14,5kg, Base Antiderrapante, Apoios de",
+      "precio_ref": 21.75,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "suporte para notebook e macbook em aluminio com",
+      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
+      "precio_ref": 15.5,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
+      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
+      "precio_ref": 22.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
+      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
+      "precio_ref": 17.58,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
@@ -145,7 +129,7 @@
       "precio_ref": 23.9,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
@@ -153,15 +137,7 @@
       "precio_ref": 26.7,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "combo de teclado e mouse sem fio logitech",
-      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
-      "precio_ref": 136.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "mouse sem fio logitech pebble 2 m350s com",
@@ -169,7 +145,7 @@
       "precio_ref": 93.27,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "wap aspirador de po automotivo car 12v2 portatil",
@@ -177,15 +153,15 @@
       "precio_ref": 89.8,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
-      "busqueda": "combo teclado e mouse sem fio dell km3322w",
-      "nombre": "Combo Teclado e Mouse Sem Fio Dell KM3322W 1858, Receptor USB 2,4 GHz | 2 pilhas AAA para o teclado e 1 AA para o mouse, DPI",
-      "precio_ref": 146.72,
-      "categoria": "Periféricos & Setup Gamer",
+      "busqueda": "kit v floc shampoo neutro super concentrado automotivo",
+      "nombre": "Kit V-Floc Shampoo Neutro Super Concentrado Automotivo + Cera Liquida Protetora Tok Final Vonixx Luva Pano Microfibra",
+      "precio_ref": 72.92,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "romantic crown mochila masculina de viagem para notebook",
@@ -193,7 +169,31 @@
       "precio_ref": 99.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "combo de teclado e mouse sem fio logitech",
+      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
+      "precio_ref": 136.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "combo teclado e mouse sem fio dell km3322w",
+      "nombre": "Combo Teclado e Mouse Sem Fio Dell KM3322W 1858, Receptor USB 2,4 GHz | 2 pilhas AAA para o teclado e 1 AA para o mouse, DPI",
+      "precio_ref": 146.72,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "vonixx shampoo automotivo concentrado 1 400 v floc",
+      "nombre": "vonixx Shampoo Automotivo Concentrado 1:400 V-floc 3 Litros",
+      "precio_ref": 74.35,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "monitor led 19 0 brazilpc 18887 hdmi bi",
@@ -201,247 +201,7 @@
       "precio_ref": 195.69,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "galaxy tab s10 lite 128gb tela 10 9",
-      "nombre": "Galaxy Tab S10 Lite, 128GB, Tela 10.9\", WIFI, Cinza",
-      "precio_ref": 2449.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "tablet samsung galaxy tab a11 128gb 6gb ram",
-      "nombre": "Tablet Samsung Galaxy TAB A11+, 128GB, 6GB RAM, WiFi",
-      "precio_ref": 1636.81,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
-      "nombre": "Monitor Gamer Samsung 24\" FHD, 120 Hz, HDMI, Preto, S3",
-      "precio_ref": 534.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer philips evnia 23 8 200hz 0",
-      "nombre": "Monitor Gamer Philips Evnia 23.8\" 200HZ 0,3MS 24M2N3200FQ",
-      "precio_ref": 653.54,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "lg ultragear monitor gamer 27 ips 200hz 1ms",
-      "nombre": "LG UltraGear Monitor Gamer 27\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99",
-      "precio_ref": 849.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "notebook dell inspiron i15 i1300 a30p 15 6",
-      "nombre": "Notebook Dell Inspiron I15-I1300-A30P 15.6\" Full HD 13ª Gen Intel Core i5 8GB 512GB SSD Win 11 Preto Carbono",
-      "precio_ref": 3799.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "jbl quantum 100m2 fone de ouvido gamer com",
-      "nombre": "JBL Quantum 100M2 Fone de Ouvido Gamer com Fio e Microfone Removível Preto | Headset Gamer, Drivers de 40 mm, Microfone Boom",
-      "precio_ref": 159.72,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor portatil aoc 15 6 fhd ips usb",
-      "nombre": "Monitor Portátil AOC 15.6\" FHD IPS USB-C Capa Magnética Alto-falantes 16T20E2",
-      "precio_ref": 484.03,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer samsung odyssey g5 32 resolucao qhd",
-      "nombre": "Monitor Gamer Samsung Odyssey G5 32, Resolução QHD, Taxa de atualização de 165Hz & 1ms de tempo de resposta (MPRT), Curvatura",
-      "precio_ref": 1249.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor lg ultragear tela ips de 25 200hz",
-      "nombre": "Monitor LG UltraGear -Tela IPS de 25”, 200Hz, 1ms (GtG), NVIDIA G-SYNC e AMD FreeSync Premium, HDR10, sRGB 99%, Preto - 25G52",
-      "precio_ref": 798.97,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "havit fone de ouvido headset gamer fuxi h3",
-      "nombre": "Havit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio, Wireless 2,4GHz, Bluetooth, Cabo USB-C",
-      "precio_ref": 178.94,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "headset gamer sem fio redragon zeus pro preto",
-      "nombre": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
-      "precio_ref": 310.38,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "mini rack montado intelbras 3u 370mm mrm 337",
-      "nombre": "Mini Rack Montado Intelbras 3U 370mm MRM 337 Preto",
-      "precio_ref": 320.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer oled lg ultragear 27gx704a 27 polegadas",
-      "nombre": "Monitor Gamer OLED LG UltraGear 27GX704A, 27 polegadas, 240Hz | QHD 2560x1440, 0,03ms, HDR True Black 400, G-SYNC, FreeSync P",
-      "precio_ref": 4104.2,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer curvo aoc agon quad 32 180hz",
-      "nombre": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E",
-      "precio_ref": 1238.97,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor aoc 21 22b30hm23 fhd 120hz 1ms preto",
-      "nombre": "Monitor AOC 21\" 22B30HM23 FHD, 120Hz, 1MS, Preto",
-      "precio_ref": 449.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "armazem brasil monitor portatil 15 6 fhd 1080p",
-      "nombre": "Armazém Brasil, Monitor Portatil 15,6'', FHD 1080P Monitor Portátil Conectado Com USB C Dupla/HDMI, IPS Extensor De Tela para",
-      "precio_ref": 409.99,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "tablet samsung galaxy tab s10 fe cinza 128gb",
-      "nombre": "Tablet Samsung Galaxy Tab S10 FE, Cinza, 128GB, 8GB RAM, Tela Imersiva de 10.9\" 90Hz, Camera Traseira de 13MP, Câmera Frontal",
-      "precio_ref": 2990.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer lg ultragear 24 ips full hd",
-      "nombre": "Monitor Gamer LG UltraGear 24” IPS, Full HD, 180Hz, 1ms (GtG), HDMI, DisplayPort, HDR10, sRGB 99%, NVIDIA® G-SYNC®, AMD FreeS",
-      "precio_ref": 795.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor 23 8 aoc 24b30hm2 full hd 100hz",
-      "nombre": "MONITOR 23.8 AOC 24B30HM2 FULL HD 100HZ",
-      "precio_ref": 479.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "headset gamer redragon zeus lite preto p3 h510",
-      "nombre": "Headset Gamer Redragon Zeus Lite Preto P3 H510-LT",
-      "precio_ref": 174.79,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer aoc agon g50 27 144hz 0",
-      "nombre": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
-      "precio_ref": 759.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer curvo samsung odyssey 34 ultra wqhd",
-      "nombre": "Monitor Gamer Curvo Samsung Odyssey 34’’, Ultra WQHD, 165Hz, 1ms, tela ultrawide, HDMI, Display Port, Freesync Premium, preto",
-      "precio_ref": 1929.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "antuvi monitor portatil 15 6 1080p mini segunda",
-      "nombre": "ANTUVI Monitor Portátil 15.6'', 1080P, MINI Segunda de Notebook Extensor De Tela, Ultra-Slim e portátil, com alto-falante de",
-      "precio_ref": 342.91,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor gamer aoc agon g50 24 144hz 0",
-      "nombre": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
-      "precio_ref": 681.84,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
-      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
-      "precio_ref": 1039.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor brx 20 led 75hz hdmi vga preto",
-      "nombre": "Monitor BRX 20\" LED 75hz HDMI VGA Preto",
-      "precio_ref": 229.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "monitor lg fhd gamer office tela ips 27",
-      "nombre": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI,",
-      "precio_ref": 699.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "lg ultragear monitor gamer 24 ips 144hz nativo",
-      "nombre": "LG UltraGear Monitor Gamer 24\" IPS 144Hz nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync sRGB, Pre",
-      "precio_ref": 735.8,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
-    },
-    {
-      "busqueda": "elg suporte articulado para monitor 17 a 35",
-      "nombre": "ELG Suporte Articulado para Monitor 17 a 35 Polegadas Pistão a Gás Preto | Monitores de 2 a 9kg, VESA 75x75 e 100x100mm, Altu",
-      "precio_ref": 153.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "monitor gamer aoc agon quad 27 qhd 180hz",
@@ -449,15 +209,239 @@
       "precio_ref": 1260.1,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
-      "busqueda": "monitor gamer lg 20 20u401a b 75hz 2ms",
-      "nombre": "Monitor Gamer LG 20\" 20U401A-B - 75hz, 2ms, UHD, LED, TN HD+",
-      "precio_ref": 399.0,
+      "busqueda": "lg ultragear monitor gamer 27 ips 200hz 1ms",
+      "nombre": "LG UltraGear Monitor Gamer 27\" IPS 200Hz, 1ms (GtG), Full HD (1920x1080), HDR10, NVIDIA G-SYNC AMD, FreeSync Premium, sRGB 99",
+      "precio_ref": 849.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
+      "nombre": "Monitor Gamer Samsung 24\" FHD, 120 Hz, HDMI, Preto, S3",
+      "precio_ref": 534.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer oled lg ultragear 27gx704a 27 polegadas",
+      "nombre": "Monitor Gamer OLED LG UltraGear 27GX704A, 27 polegadas, 240Hz | QHD 2560x1440, 0,03ms, HDR True Black 400, G-SYNC, FreeSync P",
+      "precio_ref": 4104.2,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor portatil aoc 15 6 fhd ips usb",
+      "nombre": "Monitor Portátil AOC 15.6\" FHD IPS USB-C Capa Magnética Alto-falantes 16T20E2",
+      "precio_ref": 484.03,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "headset gamer sem fio redragon zeus pro preto",
+      "nombre": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
+      "precio_ref": 310.38,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer philips evnia 23 8 200hz 0",
+      "nombre": "Monitor Gamer Philips Evnia 23.8\" 200HZ 0,3MS 24M2N3200FQ",
+      "precio_ref": 653.54,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "elg suporte articulado para monitor 17 a 35",
+      "nombre": "ELG Suporte Articulado para Monitor 17 a 35 Polegadas Pistão a Gás Preto | Monitores de 2 a 9kg, VESA 75x75 e 100x100mm, Altu",
+      "precio_ref": 153.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor lg ultragear tela ips de 25 200hz",
+      "nombre": "Monitor LG UltraGear -Tela IPS de 25”, 200Hz, 1ms (GtG), NVIDIA G-SYNC e AMD FreeSync Premium, HDR10, sRGB 99%, Preto - 25G52",
+      "precio_ref": 798.97,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "notebook dell inspiron i15 i1300 a30p 15 6",
+      "nombre": "Notebook Dell Inspiron I15-I1300-A30P 15.6\" Full HD 13ª Gen Intel Core i5 8GB 512GB SSD Win 11 Preto Carbono",
+      "precio_ref": 3799.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "galaxy tab s10 lite 128gb tela 10 9",
+      "nombre": "Galaxy Tab S10 Lite, 128GB, Tela 10.9\", WIFI, Cinza",
+      "precio_ref": 2449.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "tablet samsung galaxy tab a11 128gb 6gb ram",
+      "nombre": "Tablet Samsung Galaxy TAB A11+, 128GB, 6GB RAM, WiFi",
+      "precio_ref": 1636.81,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer curvo aoc agon quad 32 180hz",
+      "nombre": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E",
+      "precio_ref": 1238.97,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "mini rack montado intelbras 3u 370mm mrm 337",
+      "nombre": "Mini Rack Montado Intelbras 3U 370mm MRM 337 Preto",
+      "precio_ref": 320.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor aoc 21 22b30hm23 fhd 120hz 1ms preto",
+      "nombre": "Monitor AOC 21\" 22B30HM23 FHD, 120Hz, 1MS, Preto",
+      "precio_ref": 449.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "antuvi monitor portatil 15 6 1080p mini segunda",
+      "nombre": "ANTUVI Monitor Portátil 15.6'', 1080P, MINI Segunda de Notebook Extensor De Tela, Ultra-Slim e portátil, com alto-falante de",
+      "precio_ref": 342.91,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "tablet samsung galaxy tab s10 fe cinza 128gb",
+      "nombre": "Tablet Samsung Galaxy Tab S10 FE, Cinza, 128GB, 8GB RAM, Tela Imersiva de 10.9\" 90Hz, Camera Traseira de 13MP, Câmera Frontal",
+      "precio_ref": 2990.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
+      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
+      "precio_ref": 1039.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer curvo samsung odyssey 34 ultra wqhd",
+      "nombre": "Monitor Gamer Curvo Samsung Odyssey 34’’, Ultra WQHD, 165Hz, 1ms, tela ultrawide, HDMI, Display Port, Freesync Premium, preto",
+      "precio_ref": 1929.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor 23 8 aoc 24b30hm2 full hd 100hz",
+      "nombre": "MONITOR 23.8 AOC 24B30HM2 FULL HD 100HZ",
+      "precio_ref": 479.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon g50 24 144hz 0",
+      "nombre": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
+      "precio_ref": 681.84,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor brx 20 led 75hz hdmi vga preto",
+      "nombre": "Monitor BRX 20\" LED 75hz HDMI VGA Preto",
+      "precio_ref": 229.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor lg fhd gamer office tela ips 27",
+      "nombre": "Monitor LG FHD Gamer & Office tela IPS 27”, 1ms (MBR), 144Hz Nativo, FreeSync, HDR10, sRGB, Modo leitura, Flicker Safe, HDMI,",
+      "precio_ref": 699.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "lg ultragear monitor gamer 24 ips 144hz nativo",
+      "nombre": "LG UltraGear Monitor Gamer 24\" IPS 144Hz nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync sRGB, Pre",
+      "precio_ref": 735.8,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "havit fone de ouvido headset gamer fuxi h3",
+      "nombre": "Havit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio, Wireless 2,4GHz, Bluetooth, Cabo USB-C",
+      "precio_ref": 178.94,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer lg ultragear 24 ips full hd",
+      "nombre": "Monitor Gamer LG UltraGear 24” IPS, Full HD, 180Hz, 1ms (GtG), HDMI, DisplayPort, HDR10, sRGB 99%, NVIDIA® G-SYNC®, AMD FreeS",
+      "precio_ref": 795.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon g50 27 144hz 0",
+      "nombre": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
+      "precio_ref": 759.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "headset gamer redragon zeus lite preto p3 h510",
+      "nombre": "Headset Gamer Redragon Zeus Lite Preto P3 H510-LT",
+      "precio_ref": 174.79,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "jbl quantum 100m2 fone de ouvido gamer com",
+      "nombre": "JBL Quantum 100M2 Fone de Ouvido Gamer com Fio e Microfone Removível Preto | Headset Gamer, Drivers de 40 mm, Microfone Boom",
+      "precio_ref": 159.72,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "armazem brasil monitor portatil 15 6 fhd 1080p",
+      "nombre": "Armazém Brasil, Monitor Portatil 15,6'', FHD 1080P Monitor Portátil Conectado Com USB C Dupla/HDMI, IPS Extensor De Tela para",
+      "precio_ref": 409.99,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "monitor portatil ips 15 6 full hd 1080p",
@@ -465,7 +449,7 @@
       "precio_ref": 399.99,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "monitor philips 22 120hz 1ms gaming 221v8lb3",
@@ -473,7 +457,7 @@
       "precio_ref": 443.42,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     },
     {
       "busqueda": "tablet samsung galaxy tab a11 64gb 4gb ram",
@@ -481,7 +465,23 @@
       "precio_ref": 1119.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-22T06:18:43+00:00"
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor gamer tcl 25 polegadas qd mini led",
+      "nombre": "Monitor Gamer TCL 25 Polegadas QD-Mini LED Full HD G64 300Hz 1ms (GtG) Freesync HDR 600 nits 25G64",
+      "precio_ref": 1199.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
+    },
+    {
+      "busqueda": "monitor lg 24 ips 144hz 1ms 24u411b b",
+      "nombre": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
+      "precio_ref": 549.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-22T06:22:53+00:00"
     }
   ]
 }
