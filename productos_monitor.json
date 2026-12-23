@@ -1,71 +1,15 @@
 {
-  "actualizado": "2026-12-23T03:24:28+00:00",
+  "actualizado": "2026-12-23T03:31:09+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "mascara de tratamento elseve l oreal paris colageno",
-      "nombre": "Máscara de Tratamento Elseve L'Oréal Paris Colágeno Encorpador 300g | Efeito teia, mais volume e densidade aos fios, ideal pa",
-      "precio_ref": 27.19,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "gloss fran by franciny ehlke liphoney",
+      "nombre": "GLOSS FRAN BY FRANCINY EHLKE LIPHONEY",
+      "precio_ref": 18.9,
+      "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "isdin protetor solar facial fusion water 5 stars",
-      "nombre": "ISDIN Protetor Solar Facial Fusion Water 5 Stars",
-      "precio_ref": 57.85,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido oleo de banho 200ml limpeza",
-      "nombre": "NIVEA Sabonete Líquido Óleo de Banho 200ml, Limpeza Corporal, Pele Macia, 55% Óleos Naturais, Sensação Hidratante",
-      "precio_ref": 32.89,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "skin care hidratante facial garnier uniform matte toque",
-      "nombre": "Skin Care Hidratante Facial Garnier Uniform & Matte Toque Seco 85g | Creme com vitamina C e ácido hialurônico, reduz poros e",
-      "precio_ref": 28.59,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "dove oleo de banho hidratacao intensa e limpeza",
-      "nombre": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
-      "precio_ref": 28.99,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "nivea sun protetor solar facial toque seco antissinais",
-      "nombre": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com muito alta proteção contra raios UVA/UVB, controla o",
-      "precio_ref": 27.39,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
-      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
-      "precio_ref": 39.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "god of war hits playstation 4",
-      "nombre": "God Of War Hits - PlayStation 4",
-      "precio_ref": 58.99,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
@@ -73,31 +17,7 @@
       "precio_ref": 26.0,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache carne ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 51.35,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
-      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
-      "precio_ref": 47.66,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "racao umida pedigree sache carne cordeiro e frango",
-      "nombre": "Ração Úmida Pedigree Sachê Carne, Cordeiro e Frango para Cães Adultos de Raças Pequenas 100 g - LEVE 9 PAGUE 7",
-      "precio_ref": 20.93,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
@@ -105,7 +25,15 @@
       "precio_ref": 13.62,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "nivea sun protetor solar facial toque seco antissinais",
+      "nombre": "NIVEA SUN Protetor Solar Facial Toque Seco Antissinais FPS 70 40ml - Com muito alta proteção contra raios UVA/UVB, controla o",
+      "precio_ref": 27.39,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "serum leave in elseve colageno lifter l oreal",
@@ -113,87 +41,7 @@
       "precio_ref": 36.9,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "dove shampoo reconstrucao aminoacido 600ml pump",
-      "nombre": "Dove Shampoo Reconstrução + Aminoácido 600ml Pump",
-      "precio_ref": 26.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "bepantol derma rosa mosqueta hidratante multirrestaurador 20g rosa",
-      "nombre": "Bepantol Derma Rosa Mosqueta Hidratante Multirrestaurador 20g | Rosa Mosqueta 20g, Com dexpantenol, Uniformiza o tom, Rápida",
-      "precio_ref": 29.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "purina friskies racao umida frango ao molho para",
-      "nombre": "Purina Friskies Ração Úmida Frango ao Molho Para Gatos Adultos - Leve 15 Pague 12",
-      "precio_ref": 28.49,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "nexgard antipulgas e carrapatos para caes de 4",
-      "nombre": "NexGard Antipulgas e Carrapatos para Cães de 4,1 a 10kg, 1 tablete | Antipulgas",
-      "precio_ref": 56.8,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "nivea hidratante labial amora shine 4 8g hidratacao",
-      "nombre": "NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de Kar",
-      "precio_ref": 15.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "eliminador de odores liquido para pets wap cereja",
-      "nombre": "Eliminador de Odores Líquido para Pets WAP, Cereja e Avelã, 1 litro | Neutralizador de Odores com fragrância",
-      "precio_ref": 52.16,
-      "categoria": "Perfumes & Fragrâncias",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "eudora siage promopack liso intenso shampoo 250ml condicionador",
-      "nombre": "Eudora Siàge Promopack Liso Intenso Shampoo 250ml + Condicionador 125ml",
-      "precio_ref": 47.41,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
-      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
-      "precio_ref": 49.18,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "dove shampoo uv repair glow ferulico 600ml",
-      "nombre": "Dove Shampoo UV Repair & Glow + Ferúlico 600ml",
-      "precio_ref": 27.1,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "l oreal paris elseve oleo extraordinario finalizador capilar",
-      "nombre": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Profunda com 6 Óleos Preciosos, Anti-Frizz, Proteção T",
-      "precio_ref": 31.99,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
@@ -201,87 +49,23 @@
       "precio_ref": 34.07,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
-      "busqueda": "gloss fran by franciny ehlke liphoney",
-      "nombre": "GLOSS FRAN BY FRANCINY EHLKE LIPHONEY",
-      "precio_ref": 18.9,
-      "categoria": "Smartphones & Celulares",
+      "busqueda": "eliminador de odores liquido para pets wap cereja",
+      "nombre": "Eliminador de Odores Líquido para Pets WAP, Cereja e Avelã, 1 litro | Neutralizador de Odores com fragrância",
+      "precio_ref": 52.16,
+      "categoria": "Perfumes & Fragrâncias",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
-      "busqueda": "protetor solar facial neutrogena sun fresh derm care",
-      "nombre": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não Comedogênico, Antioxidante, Res",
-      "precio_ref": 38.3,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "principia protetor solar 16 5 mix de filtros",
-      "nombre": "Principia Protetor Solar 16,5% Mix de Filtros UV + 5% Niacinamida FPS 60 Principia Skincare PS-01 com 40ml",
-      "precio_ref": 46.12,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
-      "nombre": "Kädi Areia Biodegradavel, Grãos Finos 4Kg Milho e Mandioca",
+      "busqueda": "bepantol derma rosa mosqueta hidratante multirrestaurador 20g rosa",
+      "nombre": "Bepantol Derma Rosa Mosqueta Hidratante Multirrestaurador 20g | Rosa Mosqueta 20g, Com dexpantenol, Uniformiza o tom, Rápida",
       "precio_ref": 29.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "purina friskies racao umida carne ao molho para",
-      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
-      "precio_ref": 28.49,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "clear shampoo men anticaspa ice cool menthol 400ml",
-      "nombre": "Clear Shampoo Men Anticaspa Ice Cool Menthol 400Ml | Anticaspa mentolado refrescante",
-      "precio_ref": 23.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "ghost of tsushima edicao padrao playstation 4",
-      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
-      "precio_ref": 59.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "dove shampoo bond intense repair peptideo 600ml pump",
-      "nombre": "Dove Shampoo Bond Intense Repair + Peptídeo 600ml Pump",
-      "precio_ref": 27.9,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "morte subita mascara super hidratante 450g lola cosmetics",
-      "nombre": "Morte Súbita Máscara Super Hidratante 450g , Lola Cosmetics | Tratamento intensivo, versão subita",
-      "precio_ref": 32.62,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "kit sabonete phebo amarelo 720g",
-      "nombre": "Kit Sabonete, PHEBO, Amarelo, 720g",
-      "precio_ref": 34.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "tapete higienico para caes good pad 60cmx60cm 50",
@@ -289,15 +73,39 @@
       "precio_ref": 49.8,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
-      "busqueda": "argan oleo reparador 50ml lola cosmetics fios brilhantes",
-      "nombre": "Argan Óleo Reparador 50ml , Lola Cosmetics | Fios brilhantes e reparação",
-      "precio_ref": 13.82,
+      "busqueda": "dove shampoo uv repair glow ferulico 600ml",
+      "nombre": "Dove Shampoo UV Repair & Glow + Ferúlico 600ml",
+      "precio_ref": 27.1,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "principia protetor solar 16 5 mix de filtros",
+      "nombre": "Principia Protetor Solar 16,5% Mix de Filtros UV + 5% Niacinamida FPS 60 Principia Skincare PS-01 com 40ml",
+      "precio_ref": 46.12,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "purina friskies racao umida carne ao molho para",
+      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
+      "precio_ref": 28.49,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "kit sabonete phebo amarelo 720g",
+      "nombre": "Kit Sabonete, PHEBO, Amarelo, 720g",
+      "precio_ref": 34.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "pack nestle purina friskies racao umida para gatos",
@@ -305,7 +113,39 @@
       "precio_ref": 35.22,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "nexgard antipulgas e carrapatos para caes de 4",
+      "nombre": "NexGard Antipulgas e Carrapatos para Cães de 4,1 a 10kg, 1 tablete | Antipulgas",
+      "precio_ref": 56.8,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "eudora siage promopack liso intenso shampoo 250ml condicionador",
+      "nombre": "Eudora Siàge Promopack Liso Intenso Shampoo 250ml + Condicionador 125ml",
+      "precio_ref": 47.41,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
+      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
+      "precio_ref": 47.66,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "dove shampoo bond intense repair peptideo 600ml pump",
+      "nombre": "Dove Shampoo Bond Intense Repair + Peptídeo 600ml Pump",
+      "precio_ref": 27.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "dove sabonete em barra original 90g 6 unidades",
@@ -313,15 +153,143 @@
       "precio_ref": 24.08,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
-      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
-      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
-      "precio_ref": 59.41,
+      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
+      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
+      "precio_ref": 49.18,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "purina friskies racao umida frango ao molho para",
+      "nombre": "Purina Friskies Ração Úmida Frango ao Molho Para Gatos Adultos - Leve 15 Pague 12",
+      "precio_ref": 28.49,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "dove shampoo reconstrucao aminoacido 600ml pump",
+      "nombre": "Dove Shampoo Reconstrução + Aminoácido 600ml Pump",
+      "precio_ref": 26.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
+      "nombre": "Kädi Areia Biodegradavel, Grãos Finos 4Kg Milho e Mandioca",
+      "precio_ref": 29.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "dove oleo de banho hidratacao intensa e limpeza",
+      "nombre": "Dove Óleo de Banho Hidratação Intensa e Limpeza Delicada, Glicerinado com 96% Ingredientes de Origem Natural 240 ml",
+      "precio_ref": 28.99,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
+      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
+      "precio_ref": 39.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "nivea hidratante labial amora shine 4 8g hidratacao",
+      "nombre": "NIVEA Hidratante Labial Amora Shine 4,8g, Hidratação Intensa 24h, Cor Suave, Brilho Delicado, Cuidado Diário, Manteiga de Kar",
+      "precio_ref": 15.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "l oreal paris elseve oleo extraordinario finalizador capilar",
+      "nombre": "L'Oréal Paris Elseve Óleo Extraordinário Finalizador Capilar, Nutrição Profunda com 6 Óleos Preciosos, Anti-Frizz, Proteção T",
+      "precio_ref": 31.99,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "isdin protetor solar facial fusion water 5 stars",
+      "nombre": "ISDIN Protetor Solar Facial Fusion Water 5 Stars",
+      "precio_ref": 57.85,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "morte subita mascara super hidratante 450g lola cosmetics",
+      "nombre": "Morte Súbita Máscara Super Hidratante 450g , Lola Cosmetics | Tratamento intensivo, versão subita",
+      "precio_ref": 32.62,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "clear shampoo men anticaspa ice cool menthol 400ml",
+      "nombre": "Clear Shampoo Men Anticaspa Ice Cool Menthol 400Ml | Anticaspa mentolado refrescante",
+      "precio_ref": 23.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "skin care hidratante facial garnier uniform matte toque",
+      "nombre": "Skin Care Hidratante Facial Garnier Uniform & Matte Toque Seco 85g | Creme com vitamina C e ácido hialurônico, reduz poros e",
+      "precio_ref": 28.59,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "nivea sabonete liquido oleo de banho 200ml limpeza",
+      "nombre": "NIVEA Sabonete Líquido Óleo de Banho 200ml, Limpeza Corporal, Pele Macia, 55% Óleos Naturais, Sensação Hidratante",
+      "precio_ref": 32.89,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "protetor solar facial neutrogena sun fresh derm care",
+      "nombre": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care, Sem Cor, FPS 70, 40g | Pele Oleosa, Não Comedogênico, Antioxidante, Res",
+      "precio_ref": 38.3,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "pack racao umida whiskas sache carne ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "precio_ref": 51.35,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "mascara de tratamento elseve l oreal paris colageno",
+      "nombre": "Máscara de Tratamento Elseve L'Oréal Paris Colágeno Encorpador 300g | Efeito teia, mais volume e densidade aos fios, ideal pa",
+      "precio_ref": 27.19,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "argan oleo reparador 50ml lola cosmetics fios brilhantes",
+      "nombre": "Argan Óleo Reparador 50ml , Lola Cosmetics | Fios brilhantes e reparação",
+      "precio_ref": 13.82,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "pack racao umida pedigree sache carne ao molho",
@@ -329,15 +297,15 @@
       "precio_ref": 43.89,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
-      "busqueda": "street fighter 6 year 1 2 fighters edition",
-      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
-      "precio_ref": 119.9,
-      "categoria": "Games & Gift Cards",
+      "busqueda": "racao umida pedigree sache carne cordeiro e frango",
+      "nombre": "Ração Úmida Pedigree Sachê Carne, Cordeiro e Frango para Cães Adultos de Raças Pequenas 100 g - LEVE 9 PAGUE 7",
+      "precio_ref": 20.93,
+      "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "tapete higienico descartavel para caes blue premium 30",
@@ -345,39 +313,23 @@
       "precio_ref": 62.9,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
-      "busqueda": "cetaphil creme hidratante",
-      "nombre": "Cetaphil Creme Hidratante",
-      "precio_ref": 74.49,
-      "categoria": "Beleza & Higiene",
+      "busqueda": "street fighter 6 year 1 2 fighters edition",
+      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+      "precio_ref": 119.9,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
-      "busqueda": "granplus choice racao para gatos adultos frango e",
-      "nombre": "GranPlus Choice - Ração para Gatos Adultos Frango e Carne, 10.1 kg (Pacote de 1), Roxo",
-      "precio_ref": 115.99,
-      "categoria": "Pet Shop",
+      "busqueda": "god of war hits playstation 4",
+      "nombre": "God Of War Hits - PlayStation 4",
+      "precio_ref": 58.99,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "chalesco tapete higienico premium para caes 90 x",
-      "nombre": "Chalesco Tapete Higiênico Premium para Cães 90 x 60 cm – Super Absorção, Controle de Odores e Base Antivazamento | 50 Unidade",
-      "precio_ref": 117.53,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "mouse gamer sem fio redragon invader pro hibrido",
-      "nombre": "Mouse Gamer Sem Fio Redragon Invader Pro Híbrido 2.4GHz Cabo Paracord USB-C Removível 10000 DPI 9 Botões Preto M719RGB-PRO",
-      "precio_ref": 105.67,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
@@ -385,7 +337,31 @@
       "precio_ref": 66.18,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "chalesco tapete higienico premium para caes 90 x",
+      "nombre": "Chalesco Tapete Higiênico Premium para Cães 90 x 60 cm – Super Absorção, Controle de Odores e Base Antivazamento | 50 Unidade",
+      "precio_ref": 117.53,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
+      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
+      "precio_ref": 59.41,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "granplus choice racao para gatos adultos frango e",
+      "nombre": "GranPlus Choice - Ração para Gatos Adultos Frango e Carne, 10.1 kg (Pacote de 1), Roxo",
+      "precio_ref": 115.99,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "kiko milano 3d hydra lipgloss gloss hidratante para",
@@ -393,15 +369,7 @@
       "precio_ref": 109.9,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "cerave locao hidratante corporal com textura fluida e",
-      "nombre": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
-      "precio_ref": 92.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "teclado mecanico redragon dark avenger preto iluminacao rainbow",
@@ -409,7 +377,23 @@
       "precio_ref": 120.0,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "cetaphil creme hidratante",
+      "nombre": "Cetaphil Creme Hidratante",
+      "precio_ref": 74.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "ghost of tsushima edicao padrao playstation 4",
+      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
+      "precio_ref": 59.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "wanpy truly creamy petisco cremoso para gatos 40",
@@ -417,7 +401,23 @@
       "precio_ref": 68.68,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "mouse gamer sem fio redragon invader pro hibrido",
+      "nombre": "Mouse Gamer Sem Fio Redragon Invader Pro Híbrido 2.4GHz Cabo Paracord USB-C Removível 10000 DPI 9 Botões Preto M719RGB-PRO",
+      "precio_ref": 105.67,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "cerave locao hidratante corporal com textura fluida e",
+      "nombre": "CeraVe, Loção Hidratante Corporal, com textura Fluida e Ácido Hialurônico",
+      "precio_ref": 92.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "coleira antipulgas e carrapatos para caes acima de",
@@ -425,7 +425,7 @@
       "precio_ref": 127.44,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "cartao presente do xbox r 100 xbox series",
@@ -433,39 +433,7 @@
       "precio_ref": 100.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "marvel tokon fighting souls ps5",
-      "nombre": "MARVEL Tōkon: Fighting Souls - PS5",
-      "precio_ref": 176.35,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "monitor gamer aoc agon g50 24 144hz 0",
-      "nombre": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
-      "precio_ref": 684.9,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "monitor lg 24 ips 144hz 1ms 24u411b b",
-      "nombre": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
-      "precio_ref": 549.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
-    },
-    {
-      "busqueda": "monitor gamer oled lg ultragear 27gx704a 27 polegadas",
-      "nombre": "Monitor Gamer OLED LG UltraGear 27GX704A, 27 polegadas, 240Hz | QHD 2560x1440, 0,03ms, HDR True Black 400, G-SYNC, FreeSync P",
-      "precio_ref": 4104.2,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "monitor gamer curvo samsung odyssey 34 ultra wqhd",
@@ -473,7 +441,39 @@
       "precio_ref": 1929.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon g50 24 144hz 0",
+      "nombre": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
+      "precio_ref": 684.9,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "monitor lg 24 ips 144hz 1ms 24u411b b",
+      "nombre": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
+      "precio_ref": 549.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "marvel tokon fighting souls ps5",
+      "nombre": "MARVEL Tōkon: Fighting Souls - PS5",
+      "precio_ref": 176.35,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
+    },
+    {
+      "busqueda": "gift card digital nintendo cash r 150 nintendo",
+      "nombre": "Gift Card Digital Nintendo Cash - R$ 150 - Nintendo Switch - [Código Digital]",
+      "precio_ref": 150.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     },
     {
       "busqueda": "monitor gamer lg ultragear 24 ips full hd",
@@ -481,7 +481,7 @@
       "precio_ref": 795.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T03:24:28+00:00"
+      "monitorizado_desde": "2026-12-23T03:31:09+00:00"
     }
   ]
 }
