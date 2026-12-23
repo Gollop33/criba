@@ -1,23 +1,15 @@
 {
-  "actualizado": "2026-12-23T22:51:45+00:00",
+  "actualizado": "2026-12-23T22:58:49+00:00",
   "total": 33,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "jbl fone de ouvido in ear c50hi preto",
-      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
-      "precio_ref": 45.47,
-      "categoria": "Periféricos & Setup Gamer",
+      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
+      "precio_ref": 15.9,
+      "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "adaptador usb wi fi 6 bluetooth 1300mbps internet",
-      "nombre": "Adaptador USB Wi-Fi 6 + Bluetooth 1300Mbps | Internet Ultra Rápida 2.4/5GHz, 2 Antenas.",
-      "precio_ref": 41.99,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
@@ -25,15 +17,15 @@
       "precio_ref": 19.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
-      "busqueda": "adaptador bluetooth 5 0 usb receptor dongle para",
-      "nombre": "Adaptador Bluetooth 5.0 USB Receptor Dongle Para PC e Notebook Compatível Com Fone De Ouvido Mouse Teclado Windows Linux",
-      "precio_ref": 19.69,
-      "categoria": "Notebooks & PCs",
+      "busqueda": "adaptador usb wi fi 6 bluetooth 1300mbps internet",
+      "nombre": "Adaptador USB Wi-Fi 6 + Bluetooth 1300Mbps | Internet Ultra Rápida 2.4/5GHz, 2 Antenas.",
+      "precio_ref": 41.99,
+      "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
@@ -41,7 +33,15 @@
       "precio_ref": 19.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "jbl fone de ouvido in ear c50hi preto",
+      "nombre": "JBL, Fone de Ouvido in Ear, C50HI - Preto | Drivers de 8,6 mm, Microfone Integrado, Controle de 1 Botão, Ponteiras P/M/G, Cab",
+      "precio_ref": 45.47,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "adaptador wifi 6 usb dual band ate 1300mbps",
@@ -49,7 +49,15 @@
       "precio_ref": 34.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth 5 0 usb receptor dongle para",
+      "nombre": "Adaptador Bluetooth 5.0 USB Receptor Dongle Para PC e Notebook Compatível Com Fone De Ouvido Mouse Teclado Windows Linux",
+      "precio_ref": 19.69,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
@@ -57,55 +65,7 @@
       "precio_ref": 57.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
-      "precio_ref": 15.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "switch gigabit 5 portas tenda divisor ethernet de",
-      "nombre": "Switch Gigabit 5 Portas Tenda, Divisor Ethernet de Mesa Plug & Play | Hub Switch Não Gerenciável, LED, Montagem em Parede, Si",
-      "precio_ref": 62.99,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "tp link switch gigabit de mesa com 5",
-      "nombre": "TP-Link Switch Gigabit De Mesa Com 5 Portas 10/100/1000 Ls1005G Smb",
-      "precio_ref": 83.3,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "duracell pilha optimum aa pequena com 12 unidades",
-      "nombre": "Duracell Pilha Optimum AA Pequena Com 12 Unidades – Dura até 30x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
-      "precio_ref": 74.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 62.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "tp link archer t2u nano adaptador wi fi",
-      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
-      "precio_ref": 72.3,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "philips fone de ouvido sem fio tws tat1109bk",
@@ -113,63 +73,47 @@
       "precio_ref": 114.78,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
-      "busqueda": "apple iphone 16 128 gb preto",
-      "nombre": "Apple iPhone 16 (128 GB) – Preto",
-      "precio_ref": 4776.67,
-      "categoria": "Smartphones & Celulares",
+      "busqueda": "switch gigabit 5 portas tenda divisor ethernet de",
+      "nombre": "Switch Gigabit 5 Portas Tenda, Divisor Ethernet de Mesa Plug & Play | Hub Switch Não Gerenciável, LED, Montagem em Parede, Si",
+      "precio_ref": 62.99,
+      "categoria": "Casa & Móveis",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
-      "busqueda": "apple iphone 17 de 256 gb preto",
-      "nombre": "Apple iPhone 17 de 256 GB — Preto",
-      "precio_ref": 6221.0,
-      "categoria": "Smartphones & Celulares",
+      "busqueda": "tp link archer t2u nano adaptador wi fi",
+      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
+      "precio_ref": 72.3,
+      "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
-      "busqueda": "amazon fire tv stick hd modelo mais recente",
-      "nombre": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simple",
-      "precio_ref": 332.22,
-      "categoria": "Pet Shop",
+      "busqueda": "tp link switch gigabit de mesa com 5",
+      "nombre": "TP-Link Switch Gigabit De Mesa Com 5 Portas 10/100/1000 Ls1005G Smb",
+      "precio_ref": 83.3,
+      "categoria": "Casa & Móveis",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
-      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
-      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
-      "precio_ref": 149.0,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "duracell pilha optimum aa pequena com 12 unidades",
+      "nombre": "Duracell Pilha Optimum AA Pequena Com 12 Unidades – Dura até 30x Mais – Ideal para Controle Xbox™, Brinquedos e Lanternas",
+      "precio_ref": 74.9,
+      "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
-      "busqueda": "smartphone motorola moto g86 5g 256gb 8gb ram",
-      "nombre": "Smartphone Motorola Moto g86 5G - 256GB 8GB RAM+16GB Ram Boost Tela 1.5K pOLED, 50MP Sony camera OIS Moto AI, videos em 4K, I",
-      "precio_ref": 1799.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 62.9,
+      "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "tablet samsung galaxy tab a11 64gb 4gb ram",
-      "nombre": "Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7\" | Bateria 5.100mAh, Câmera frontal 5MP, Câmera traseira 8MP, Wi-Fi",
-      "precio_ref": 1120.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a17 256gb 8gb 50mp tela",
-      "nombre": "Celular Samsung Galaxy A17, 256GB, 8GB, 50MP Tela 6.7\", IP54 - Cinza",
-      "precio_ref": 1424.05,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "apple iphone 16e de 128 gb preto",
@@ -177,31 +121,7 @@
       "precio_ref": 3299.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "jbl tune 530bt fone bluetooth over ear sem",
-      "nombre": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida, 2 M",
-      "precio_ref": 189.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "roteador wi fi 6 dual band w6 1500",
-      "nombre": "Roteador Wi-Fi 6 Dual band W6-1500 Intelbras",
-      "precio_ref": 199.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a07 128gb 4gb cam 50mp",
-      "nombre": "Celular Samsung Galaxy A07 128GB, 4GB, Câm. 50MP, Tela 6.7\"- Preto",
-      "precio_ref": 898.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "echo show 5 geracao mais recente smart display",
@@ -209,23 +129,39 @@
       "precio_ref": 698.86,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
-      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
-      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
-      "precio_ref": 269.9,
-      "categoria": "Games & Gift Cards",
+      "busqueda": "amazon fire tv stick hd modelo mais recente",
+      "nombre": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa, alimentado pela TV, com configuração simple",
+      "precio_ref": 332.22,
+      "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
-      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI (Azul Escuro)",
-      "precio_ref": 2053.66,
+      "busqueda": "celular samsung galaxy a17 256gb 8gb 50mp tela",
+      "nombre": "Celular Samsung Galaxy A17, 256GB, 8GB, 50MP Tela 6.7\", IP54 - Cinza",
+      "precio_ref": 1424.05,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "apple iphone 16 128 gb preto",
+      "nombre": "Apple iPhone 16 (128 GB) – Preto",
+      "precio_ref": 4776.67,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g86 5g 256gb 8gb ram",
+      "nombre": "Smartphone Motorola Moto g86 5G - 256GB 8GB RAM+16GB Ram Boost Tela 1.5K pOLED, 50MP Sony camera OIS Moto AI, videos em 4K, I",
+      "precio_ref": 1799.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "smartwatch samsung galaxy fit3 display 1 6 grafite",
@@ -233,7 +169,23 @@
       "precio_ref": 199.0,
       "categoria": "Relógios & Smartwatches",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "jbl tune 530bt fone bluetooth over ear sem",
+      "nombre": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto | Até 76h de Bateria, Drivers de 33 mm, JBL Pure Bass, Carga Rápida, 2 M",
+      "precio_ref": 189.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "roteador wi fi 6 dual band w6 1500",
+      "nombre": "Roteador Wi-Fi 6 Dual band W6-1500 Intelbras",
+      "precio_ref": 199.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
@@ -241,7 +193,47 @@
       "precio_ref": 1079.99,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a07 128gb 4gb cam 50mp",
+      "nombre": "Celular Samsung Galaxy A07 128GB, 4GB, Câm. 50MP, Tela 6.7\"- Preto",
+      "precio_ref": 898.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "roku streaming stick hd 2025 dispositivo de streaming",
+      "nombre": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com",
+      "precio_ref": 269.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
+      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI (Azul Escuro)",
+      "precio_ref": 2053.66,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "soundcore p20i da anker fone de ouvido bluetooth",
+      "nombre": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA | Bass UP, Graves Potentes, Drivers de 10mm, 30H, Re",
+      "precio_ref": 149.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "tablet samsung galaxy tab a11 64gb 4gb ram",
+      "nombre": "Tablet Samsung Galaxy Tab A11, 64GB, 4GB RAM, Tela de 8,7\" | Bateria 5.100mAh, Câmera frontal 5MP, Câmera traseira 8MP, Wi-Fi",
+      "precio_ref": 1120.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "smart tv lg 55 4k uhd nano ai",
@@ -249,7 +241,7 @@
       "precio_ref": 2399.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "smartphone motorola moto g06 128gb 4gb ram 8gb",
@@ -257,7 +249,7 @@
       "precio_ref": 799.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     },
     {
       "busqueda": "echo dot smart speaker com alexa som vibrante",
@@ -265,7 +257,15 @@
       "precio_ref": 432.22,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T22:51:45+00:00"
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
+    },
+    {
+      "busqueda": "apple iphone 17 de 256 gb preto",
+      "nombre": "Apple iPhone 17 de 256 GB — Preto",
+      "precio_ref": 6221.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T22:58:49+00:00"
     }
   ]
 }
