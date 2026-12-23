@@ -11,11 +11,6 @@
       "publicado_em": "2026-11-28T00:50:51+00:00",
       "motivo": "tanda"
     },
-    "OFERTASEMPREML": {
-      "detectado_em": "2026-11-23T19:05:21+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "CURTAMELI": {
       "detectado_em": "2026-11-24T19:07:17+00:00",
       "publicado_em": null,
@@ -1150,7 +1145,12 @@
       "detectado_em": "2026-12-23T17:00:12+00:00",
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
+    },
+    "AVANT20OFF": {
+      "detectado_em": "2026-12-23T18:00:07+00:00",
+      "publicado_em": null,
+      "motivo": "no está activado en la cuenta del usuario"
     }
   },
-  "actualizado": "2026-12-23T17:47:45+00:00"
+  "actualizado": "2026-12-23T21:48:53+00:00"
 }

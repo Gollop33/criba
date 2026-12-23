@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-23T20:53:55+00:00",
-  "total": 477,
+  "actualizado": "2026-12-23T21:46:26+00:00",
+  "total": 478,
   "fuentes": [
-    "Telegram ML Afiliados",
-    "ML Oficial"
+    "ML Oficial",
+    "Telegram ML Afiliados"
   ],
   "cupones": [
     {
@@ -6380,6 +6380,19 @@
       "tienda": "Mercado Livre",
       "fonte": "Telegram ML Afiliados",
       "detectado_em": "2026-12-23T17:00:12+00:00",
+      "vigente": true,
+      "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
+    },
+    {
+      "codigo": "AVANT20OFF",
+      "desconto": "20% OFF",
+      "compra_minima": "",
+      "limite": "",
+      "hasta": "",
+      "categoria": "Geral",
+      "tienda": "Mercado Livre",
+      "fonte": "Telegram ML Afiliados",
+      "detectado_em": "2026-12-23T18:00:07+00:00",
       "vigente": true,
       "url_afiliado": "https://www.mercadolivre.com.br/cupons#D[A:ja20250119201346]"
     }
