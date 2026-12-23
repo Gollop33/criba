@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T00:11:19+00:00",
+  "actualizado": "2026-12-23T00:18:22+00:00",
   "total": 38,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,7 +9,7 @@
       "precio_ref": 14.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
@@ -17,7 +17,7 @@
       "precio_ref": 19.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
@@ -25,39 +25,7 @@
       "precio_ref": 19.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
-      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
-      "precio_ref": 57.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "mercusys ms108g switch gigabit 8 portas rj45 10",
-      "nombre": "Mercusys MS108G Switch Gigabit 8 Portas RJ45 10/100/1000 Mbps, Não Gerenciável, Plug and Play, Compacto, Green Ethernet, para",
-      "precio_ref": 86.87,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "tp link archer t2u nano adaptador wi fi",
-      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
-      "precio_ref": 77.5,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "adaptador usb wi fi 6 bluetooth 1300mbps internet",
-      "nombre": "Adaptador USB Wi-Fi 6 + Bluetooth 1300Mbps | Internet Ultra Rápida 2.4/5GHz, 2 Antenas.",
-      "precio_ref": 41.99,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "switch gigabit 5 portas tenda divisor ethernet de",
@@ -65,7 +33,31 @@
       "precio_ref": 62.99,
       "categoria": "Casa & Móveis",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "adaptador wifi usb dual band 5ghz 2 4ghz",
+      "nombre": "Adaptador WiFi USB Dual Band 5GHz 2.4GHz Até 1300Mbps Antena Wireless Para PC Notebook Compatível Com Windows Andarix",
+      "precio_ref": 57.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "tp link archer t2u nano adaptador wi fi",
+      "nombre": "TP-Link Archer T2U Nano Adaptador Wi-Fi 5 AC600 USB 2.0 para PC e Notebook, Dual Band 2,4 e 5 GHz, até 433 Mbps e Design Ultr",
+      "precio_ref": 77.5,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "adaptador usb wi fi 6 bluetooth 1300mbps internet",
+      "nombre": "Adaptador USB Wi-Fi 6 + Bluetooth 1300Mbps | Internet Ultra Rápida 2.4/5GHz, 2 Antenas.",
+      "precio_ref": 41.99,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "ugreen adaptador usb bluetooth para pc receptor dongle",
@@ -73,7 +65,15 @@
       "precio_ref": 55.35,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "mercusys ms108g switch gigabit 8 portas rj45 10",
+      "nombre": "Mercusys MS108G Switch Gigabit 8 Portas RJ45 10/100/1000 Mbps, Não Gerenciável, Plug and Play, Compacto, Green Ethernet, para",
+      "precio_ref": 86.87,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "tp link ub500 adaptador bluetooth para pc e",
@@ -81,15 +81,7 @@
       "precio_ref": 64.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "god of war hits playstation 4",
-      "nombre": "God Of War Hits - PlayStation 4",
-      "precio_ref": 58.99,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "tp link switch gigabit de mesa com 5",
@@ -97,15 +89,15 @@
       "precio_ref": 79.9,
       "categoria": "Casa & Móveis",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
-      "busqueda": "cartao presente do xbox r 100 xbox series",
-      "nombre": "Cartão-presente do Xbox - R$ 100 - Xbox Series X|S & Windows - [Código Digital]",
-      "precio_ref": 100.0,
+      "busqueda": "god of war hits playstation 4",
+      "nombre": "God Of War Hits - PlayStation 4",
+      "precio_ref": 58.99,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "the legend of zelda ocarina of time nintendo",
@@ -113,7 +105,7 @@
       "precio_ref": 429.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "gamesir g7 se controle com fio para pc",
@@ -121,7 +113,7 @@
       "precio_ref": 251.77,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "playstation5 slim digital 825gb pacote astro bot e",
@@ -129,7 +121,7 @@
       "precio_ref": 4299.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "grand theft auto vi playstation 5",
@@ -137,7 +129,7 @@
       "precio_ref": 449.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "marvel tokon fighting souls ps5",
@@ -145,7 +137,7 @@
       "precio_ref": 176.35,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "roteador wi fi 6 dual band w6 1500",
@@ -153,7 +145,7 @@
       "precio_ref": 199.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "ea sports fc 27 playstation 5",
@@ -161,119 +153,7 @@
       "precio_ref": 249.9,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "headset gamer com microfone havit h2002d 53mm conector",
-      "nombre": "Headset Gamer com Microfone Havit H2002d, 53mm, Conector 3,5mm | Compatível com Xbox One e PS4",
-      "precio_ref": 199.99,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "bundle nintendo switch oled super mario bros wonder",
-      "nombre": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "precio_ref": 1949.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "marvel s spider man 2 ps5",
-      "nombre": "Marvel's Spider-Man 2 PS5",
-      "precio_ref": 146.17,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "street fighter 6 year 1 2 fighters edition",
-      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
-      "precio_ref": 119.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "mouse gamer sem fio redragon invader pro hibrido",
-      "nombre": "Mouse Gamer Sem Fio Redragon Invader Pro Híbrido 2.4GHz Cabo Paracord USB-C Removível 10000 DPI 9 Botões Preto M719RGB-PRO",
-      "precio_ref": 105.67,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "marvel s wolverine playstation 5",
-      "nombre": "Marvel's Wolverine - PlayStation 5",
-      "precio_ref": 210.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "base de carregamento do dualsense playstation 5",
-      "nombre": "Base De Carregamento Do Dualsense - PlayStation 5",
-      "precio_ref": 192.44,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "super mario bros wonder nintendo switch",
-      "nombre": "Super Mario Bros. Wonder - Nintendo Switch",
-      "precio_ref": 268.77,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "gamesir nova lite controle bluetooth e sem fio",
-      "nombre": "GameSir Nova Lite Controle Bluetooth e Sem Fio 2.4G para PC Windows, Celular Android iPhone, Nintendo Switch e Steam Deck, Ga",
-      "precio_ref": 161.47,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "bundle nintendo switch 2 nintendo switch sports resort",
-      "nombre": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 Meses de Assinatura Nintendo Switch Online",
-      "precio_ref": 3999.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "playstation5 slim disk pacote astro bot e gran",
-      "nombre": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
-      "precio_ref": 4816.08,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "gift card digital playstation store r 360 playstation",
-      "nombre": "Gift Card Digital Playstation Store - R$ 360 - PlayStation - [Código Digital]",
-      "precio_ref": 360.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "stellar blade ps5",
-      "nombre": "Stellar Blade PS5",
-      "precio_ref": 169.9,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
-    },
-    {
-      "busqueda": "pro controller nintendo switch 2",
-      "nombre": "Pro Controller Nintendo Switch 2",
-      "precio_ref": 1059.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "teclado mecanico redragon dark avenger preto iluminacao rainbow",
@@ -281,23 +161,95 @@
       "precio_ref": 120.0,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
-      "busqueda": "controle sem fio playstation dualsensetm branco",
-      "nombre": "Controle sem fio PlayStation DualSense™ – Branco",
-      "precio_ref": 372.89,
+      "busqueda": "bundle nintendo switch oled super mario bros wonder",
+      "nombre": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "precio_ref": 1949.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
-      "busqueda": "bundle nintendo switch super mario bros wonder 3",
-      "nombre": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
-      "precio_ref": 1599.0,
+      "busqueda": "marvel s spider man 2 ps5",
+      "nombre": "Marvel's Spider-Man 2 PS5",
+      "precio_ref": 146.17,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "street fighter 6 year 1 2 fighters edition",
+      "nombre": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+      "precio_ref": 119.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "stellar blade ps5",
+      "nombre": "Stellar Blade PS5",
+      "precio_ref": 169.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "marvel s wolverine playstation 5",
+      "nombre": "Marvel's Wolverine - PlayStation 5",
+      "precio_ref": 210.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "base de carregamento do dualsense playstation 5",
+      "nombre": "Base De Carregamento Do Dualsense - PlayStation 5",
+      "precio_ref": 192.44,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "super mario bros wonder nintendo switch",
+      "nombre": "Super Mario Bros. Wonder - Nintendo Switch",
+      "precio_ref": 268.77,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "gamesir nova lite controle bluetooth e sem fio",
+      "nombre": "GameSir Nova Lite Controle Bluetooth e Sem Fio 2.4G para PC Windows, Celular Android iPhone, Nintendo Switch e Steam Deck, Ga",
+      "precio_ref": 161.47,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "gift card digital playstation store r 360 playstation",
+      "nombre": "Gift Card Digital Playstation Store - R$ 360 - PlayStation - [Código Digital]",
+      "precio_ref": 360.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "bundle nintendo switch 2 nintendo switch sports resort",
+      "nombre": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort + 3 Meses de Assinatura Nintendo Switch Online",
+      "precio_ref": 3999.9,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "playstation5 slim disk pacote astro bot e gran",
+      "nombre": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
+      "precio_ref": 4816.08,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     },
     {
       "busqueda": "gift card digital nintendo cash r 150 nintendo",
@@ -305,7 +257,55 @@
       "precio_ref": 150.0,
       "categoria": "Games & Gift Cards",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-23T00:11:19+00:00"
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "cartao presente do xbox r 100 xbox series",
+      "nombre": "Cartão-presente do Xbox - R$ 100 - Xbox Series X|S & Windows - [Código Digital]",
+      "precio_ref": 100.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "pro controller nintendo switch 2",
+      "nombre": "Pro Controller Nintendo Switch 2",
+      "precio_ref": 1059.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "mouse gamer sem fio redragon invader pro hibrido",
+      "nombre": "Mouse Gamer Sem Fio Redragon Invader Pro Híbrido 2.4GHz Cabo Paracord USB-C Removível 10000 DPI 9 Botões Preto M719RGB-PRO",
+      "precio_ref": 105.67,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "controle sem fio playstation dualsensetm branco",
+      "nombre": "Controle sem fio PlayStation DualSense™ – Branco",
+      "precio_ref": 372.89,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "bundle nintendo switch super mario bros wonder 3",
+      "nombre": "Bundle Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura Nintendo Switch Online",
+      "precio_ref": 1599.0,
+      "categoria": "Games & Gift Cards",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
+    },
+    {
+      "busqueda": "headset gamer com microfone havit h2002d 53mm conector",
+      "nombre": "Headset Gamer com Microfone Havit H2002d, 53mm, Conector 3,5mm | Compatível com Xbox One e PS4",
+      "precio_ref": 199.99,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-23T00:18:22+00:00"
     }
   ]
 }
