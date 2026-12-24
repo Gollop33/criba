@@ -1,191 +1,15 @@
 {
-  "actualizado": "2026-12-24T06:30:55+00:00",
+  "actualizado": "2026-12-24T06:37:46+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
-      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
-      "precio_ref": 48.95,
+      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
+      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
+      "precio_ref": 45.9,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
-      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
-      "precio_ref": 43.14,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
-      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
-      "precio_ref": 35.5,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
-      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
-      "precio_ref": 26.79,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "ype detergente em po para maquina 1kg formula",
-      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
-      "precio_ref": 42.7,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
-      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
-      "precio_ref": 37.49,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "personal vip papel higienico folha dupla branco 24",
-      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
-      "precio_ref": 46.01,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina leme aco inox preto 20 pecas",
-      "nombre": "Faqueiro Tramontina Leme Aço Inox Preto 20 Peças",
-      "precio_ref": 29.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "adaptador wifi 6 usb dual band ate 1300mbps",
-      "nombre": "Adaptador WiFi 6 USB Dual Band Até 1300Mbps 2.4GHz e 5GHz com 2 Antenas Wireless para PC Desktop e Notebook Compatível com Wi",
-      "precio_ref": 34.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "ype detergente neutro 5l",
-      "nombre": "Ypê Detergente Neutro 5L",
-      "precio_ref": 27.39,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
-      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
-      "precio_ref": 15.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "copo termico 1 18l em aco inoxidavel com",
-      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Rosa Claro | Tampa antivazamento e isolamento a vácuo de pared",
-      "precio_ref": 47.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "finish detergente para lava loucas em po 700g",
-      "nombre": "Finish Detergente para Lava Louças em pó 700g",
-      "precio_ref": 39.6,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "fralda turma da monica baby mega p 62",
-      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
-      "precio_ref": 36.81,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "finish advanced detergente para lava loucas em po",
-      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "precio_ref": 40.66,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
-      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
-      "precio_ref": 17.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "purina friskies racao umida frango ao molho para",
-      "nombre": "Purina Friskies Ração Úmida Frango ao Molho Para Gatos Adultos - Leve 15 Pague 12",
-      "precio_ref": 28.49,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "papel higienico neve folha tripla leve 24 pague",
-      "nombre": "Papel Higiênico Neve Folha Tripla Leve 24 Pague 21 20 Metros",
-      "precio_ref": 41.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "finish powerball detergente para lava loucas em tabletes",
-      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
-      "precio_ref": 39.52,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache carne ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 51.35,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
-      "nombre": "Pasta Térmica PCYES Nitrogen Basic, 1,5g | Condutividade de 5,5W/mK",
-      "precio_ref": 17.64,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
-      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
-      "precio_ref": 34.07,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "papel higienico neve toque das ondas folha tripla",
-      "nombre": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
-      "precio_ref": 18.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
       "busqueda": "sanremo rodo plastico para pia de 14cm cor",
@@ -193,215 +17,15 @@
       "precio_ref": 5.24,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
-      "busqueda": "limpador de para brisa luxcar 100ml",
-      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
-      "precio_ref": 7.55,
+      "busqueda": "finish advanced detergente para lava loucas em po",
+      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+      "precio_ref": 40.66,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
-      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
-      "precio_ref": 19.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "pneu pretinho 1 5l",
-      "nombre": "PNEU PRETINHO 1,5L",
-      "precio_ref": 19.9,
-      "categoria": "Automotivo",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
-      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
-      "precio_ref": 39.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
-      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
-      "precio_ref": 45.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "pack racao umida pedigree sache carne ao molho",
-      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
-      "precio_ref": 46.45,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
-      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
-      "precio_ref": 21.29,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua para purificador electrolux",
-      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
-      "precio_ref": 49.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
-      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
-      "precio_ref": 9.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "creatina pura dark lab monohidratada 100 de pureza",
-      "nombre": "Creatina Pura Dark Lab, Monohidratada 100% de Pureza, Sem Glúten, Sem Sabor (500g)",
-      "precio_ref": 49.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "boni natural creme dental com oleos naturais de",
-      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
-      "precio_ref": 12.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "purina friskies racao umida carne ao molho para",
-      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
-      "precio_ref": 28.49,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "absorvente noturno com abas sempre livre cobertura suave",
-      "nombre": "Absorvente Noturno com Abas Sempre Livre, Cobertura Suave, 32 Unidades | Cobertura Seca, Com Abas, Neutralizador de Odor",
-      "precio_ref": 17.52,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "c3tech suporte para gabinete sc 20bk preto com",
-      "nombre": "C3Tech Suporte Para Gabinete SC-20BK, Preto, com rodas, Tamanho ajustavel",
-      "precio_ref": 28.64,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "omo lava roupas liquido ultra power frasco 1",
-      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
-      "precio_ref": 23.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
-      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
-      "precio_ref": 41.8,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "protetor diario carefree com fragrancia 80 unidades protecao",
-      "nombre": "Protetor Diário Carefree, Com Fragrância, 80 Unidades | Proteção íntima, versão perfume carefree",
-      "precio_ref": 14.99,
-      "categoria": "Perfumes & Fragrâncias",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
-      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
-      "precio_ref": 39.7,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 13.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
-      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
-      "precio_ref": 39.86,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "pato desodorizador sanitario gel adesivo marine com aplicador",
-      "nombre": "Pato Desodorizador Sanitário Gel Adesivo Marine com Aplicador, 6 Discos",
-      "precio_ref": 11.53,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
-      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
-      "precio_ref": 31.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth 5 0 usb receptor dongle para",
-      "nombre": "Adaptador Bluetooth 5.0 USB Receptor Dongle Para PC e Notebook Compatível Com Fone De Ouvido Mouse Teclado Windows Linux",
-      "precio_ref": 19.69,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
-      "nombre": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades",
-      "precio_ref": 26.0,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "tapete higienico para caes good pad 60cmx60cm 50",
-      "nombre": "Tapete Higiênico para Cães Good Pad 60cmx60cm 50 Unidades",
-      "precio_ref": 49.8,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
-      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
-      "precio_ref": 24.22,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
       "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
@@ -409,39 +33,175 @@
       "precio_ref": 23.92,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
-      "busqueda": "protetor solar para brisa quebra sol portatil protecao",
-      "nombre": "Protetor Solar Para-brisa, Quebra Sol Portátil, Proteção Térmica UV, Protetor Solar com Isolamento Térmico, Retrátil, Proteto",
-      "precio_ref": 24.9,
+      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
+      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
+      "precio_ref": 7.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "pato desodorizador sanitario gel adesivo marine com aplicador",
+      "nombre": "Pato Desodorizador Sanitário Gel Adesivo Marine com Aplicador, 6 Discos",
+      "precio_ref": 11.53,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth usb 5 0 para pc e",
+      "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
+      "precio_ref": 15.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "protetor diario carefree com fragrancia 80 unidades protecao",
+      "nombre": "Protetor Diário Carefree, Com Fragrância, 80 Unidades | Proteção íntima, versão perfume carefree",
+      "precio_ref": 14.99,
+      "categoria": "Perfumes & Fragrâncias",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "papel higienico neve folha tripla leve 24 pague",
+      "nombre": "Papel Higiênico Neve Folha Tripla Leve 24 Pague 21 20 Metros",
+      "precio_ref": 41.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina leme aco inox preto 20 pecas",
+      "nombre": "Faqueiro Tramontina Leme Aço Inox Preto 20 Peças",
+      "precio_ref": 29.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "boni natural creme dental com oleos naturais de",
+      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
+      "precio_ref": 12.99,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
-      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
-      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
-      "precio_ref": 49.18,
+      "busqueda": "ype detergente em po para maquina 1kg formula",
+      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
+      "precio_ref": 42.7,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
+      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+      "precio_ref": 31.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "kit 4 unidades forma com tampa gelo ice",
+      "nombre": "Kit 4 Unidades Forma Com Tampa Gelo Ice Flexivel Forminha Fundo Silicone 14 Cubos Alimentos Frutas Papinha",
+      "precio_ref": 17.0,
+      "categoria": "Bebê",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
+      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
+      "precio_ref": 39.86,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
+      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
+      "precio_ref": 34.07,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
-      "busqueda": "racao umida pedigree sache carne cordeiro e frango",
-      "nombre": "Ração Úmida Pedigree Sachê Carne, Cordeiro e Frango para Cães Adultos de Raças Pequenas 100 g - LEVE 9 PAGUE 7",
-      "precio_ref": 20.93,
+      "busqueda": "absorvente noturno com abas sempre livre cobertura suave",
+      "nombre": "Absorvente Noturno com Abas Sempre Livre, Cobertura Suave, 32 Unidades | Cobertura Seca, Com Abas, Neutralizador de Odor",
+      "precio_ref": 17.52,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "papel higienico neve toque das ondas folha tripla",
+      "nombre": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
+      "precio_ref": 18.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
+      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
+      "precio_ref": 19.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
+      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
+      "precio_ref": 19.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "fralda turma da monica baby mega p 62",
+      "nombre": "Fralda Turma da Mônica Baby Mega P 62 Unidades | Proteção e conforto o dia todo – B099KTRZP7",
+      "precio_ref": 36.81,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "lysoform lavanda desinfetante liquido limpeza casa 5l",
+      "nombre": "Lysoform Lavanda, Desinfetante Líquido, Limpeza Casa, 5L",
+      "precio_ref": 39.14,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "omo lava roupas liquido ultra power frasco 1",
+      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
+      "precio_ref": 23.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "purina friskies racao umida frango ao molho para",
+      "nombre": "Purina Friskies Ração Úmida Frango ao Molho Para Gatos Adultos - Leve 15 Pague 12",
+      "precio_ref": 28.49,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 35.54,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "ype detergente neutro 5l",
+      "nombre": "Ypê Detergente Neutro 5L",
+      "precio_ref": 27.39,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
       "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
@@ -449,7 +209,23 @@
       "precio_ref": 29.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "adaptador wifi 6 usb dual band ate 1300mbps",
+      "nombre": "Adaptador WiFi 6 USB Dual Band Até 1300Mbps 2.4GHz e 5GHz com 2 Antenas Wireless para PC Desktop e Notebook Compatível com Wi",
+      "precio_ref": 34.9,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
+      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
+      "precio_ref": 24.22,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
       "busqueda": "cif limpador especialista derrete gordura 500 ml",
@@ -457,15 +233,7 @@
       "precio_ref": 15.86,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
-    },
-    {
-      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
-      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
-      "precio_ref": 9.59,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
       "busqueda": "bepantol baby pomada assadura bebe hipoalergenica 100g 100g",
@@ -473,7 +241,167 @@
       "precio_ref": 43.8,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "pack nestle purina friskies racao umida para gatos",
+      "nombre": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Frango Ao Molho - Com 15 Sachês 85g",
+      "precio_ref": 35.2,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "bepantol baby lenco umedecido hipoalergenico 192 unidades 192",
+      "nombre": "Bepantol Baby Lenço Umedecido Hipoalergênico, 192 Unidades | 192 unidades, Com Pró-Vitamina B5, Hipoalergênico, Dermatologica",
+      "precio_ref": 37.49,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "c3tech suporte para gabinete sc 20bk preto com",
+      "nombre": "C3Tech Suporte Para Gabinete SC-20BK, Preto, com rodas, Tamanho ajustavel",
+      "precio_ref": 28.64,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "bendita canfora pote com 30 tabletes multiuso odorizante",
+      "nombre": "Bendita Cânfora Pote Com 30 Tabletes Multiuso Odorizante Natural | Traças, Mofo, Casa",
+      "precio_ref": 36.89,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 35.54,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "personal papel higienico vip folha tripla com 12",
+      "nombre": "Personal Papel Higiênico Vip Folha Tripla Com 12 Rolos De 20M",
+      "precio_ref": 19.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
+      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+      "precio_ref": 39.7,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "limpador de para brisa luxcar 100ml",
+      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
+      "precio_ref": 7.55,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
+      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
+      "precio_ref": 17.49,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth 5 0 usb receptor dongle para",
+      "nombre": "Adaptador Bluetooth 5.0 USB Receptor Dongle Para PC e Notebook Compatível Com Fone De Ouvido Mouse Teclado Windows Linux",
+      "precio_ref": 19.69,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "pneu pretinho 1 5l",
+      "nombre": "PNEU PRETINHO 1,5L",
+      "precio_ref": 19.9,
+      "categoria": "Automotivo",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "protetor solar para brisa quebra sol portatil protecao",
+      "nombre": "Protetor Solar Para-brisa, Quebra Sol Portátil, Proteção Térmica UV, Protetor Solar com Isolamento Térmico, Retrátil, Proteto",
+      "precio_ref": 24.9,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 13.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
+      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
+      "precio_ref": 9.59,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "purina friskies racao umida carne ao molho para",
+      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
+      "precio_ref": 28.49,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "lava roupas em po omo puro cuidado 2kg",
+      "nombre": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
+      "precio_ref": 23.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
+      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
+      "precio_ref": 21.29,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
+      "nombre": "Scott Duramax Pano Reutilizável em Rolo, Branco, 174 Folhas (3 Unidades de 58 Folhas)",
+      "precio_ref": 32.4,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "huggies fralda descartavel premium natural care hipoalergenica rn",
+      "nombre": "Huggies Fralda Descartável Premium Natural Care Hipoalergênica RN - 34UN | Proteção e conforto o dia todo – Descartável Premi",
+      "precio_ref": 35.5,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "fralda pampers primeiros dias tamanho rn ate 4",
+      "nombre": "Fralda Pampers Primeiros Dias Tamanho RN (Até 4 kg), 36 Unidades",
+      "precio_ref": 45.17,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     },
     {
       "busqueda": "lampada osram standard 7528 p21 5 original",
@@ -481,7 +409,79 @@
       "precio_ref": 10.8,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-24T06:30:55+00:00"
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "adaptador usb wi fi 6 bluetooth 1300mbps internet",
+      "nombre": "Adaptador USB Wi-Fi 6 + Bluetooth 1300Mbps | Internet Ultra Rápida 2.4/5GHz, 2 Antenas.",
+      "precio_ref": 41.99,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
+      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
+      "precio_ref": 9.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "racao umida pedigree sache carne cordeiro e frango",
+      "nombre": "Ração Úmida Pedigree Sachê Carne, Cordeiro e Frango para Cães Adultos de Raças Pequenas 100 g - LEVE 9 PAGUE 7",
+      "precio_ref": 20.93,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
+      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
+      "precio_ref": 26.79,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "cooler fan c3tech storm f7 100bk 120mm silencioso",
+      "nombre": "Cooler Fan C3Tech Storm F7-100BK 120mm Silencioso para PC Gamer | Fluxo de ar 43,2 CFM, 25,4 dBA, rolamento FDB, 1200 RPM, co",
+      "precio_ref": 24.03,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
+      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
+      "precio_ref": 39.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "personal vip papel higienico folha dupla branco 24",
+      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
+      "precio_ref": 46.01,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "scalibor 25g coleira antiparasitaria contra mosquitos vetores da",
+      "nombre": "Scalibor® 25g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte grande 65cm - MSD Saúde Animal",
+      "precio_ref": 43.14,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
+    },
+    {
+      "busqueda": "bellacotton algodao quadrado baby 100 algodao macio 100",
+      "nombre": "Bellacotton Algodão Quadrado Baby 100% Algodão Macio – 100 Unidades",
+      "precio_ref": 26.0,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-24T06:37:46+00:00"
     }
   ]
 }
