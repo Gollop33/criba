@@ -1,103 +1,15 @@
 {
-  "actualizado": "2026-12-25T17:25:45+00:00",
-  "total": 60,
+  "actualizado": "2026-12-25T17:34:48+00:00",
+  "total": 42,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "cif limpador especialista derrete gordura 500 ml",
-      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
-      "precio_ref": 15.9,
+      "busqueda": "finish powerball detergente para lava loucas em tabletes",
+      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
+      "precio_ref": 39.52,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "absorvente com abas sempre livre adapt cobertura suave",
-      "nombre": "Absorvente com Abas Sempre Livre Adapt, Cobertura Suave, 32 Unidades | Hipoalergênico, Algodão, Proteção Confortável",
-      "precio_ref": 9.59,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "personal papel higienico vip folha tripla com 12",
-      "nombre": "Personal Papel Higiênico Vip Folha Tripla Com 12 Rolos De 20M",
-      "precio_ref": 19.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
-      "nombre": "Vonixx SINTRA FAST - Multilimpador flotador universal, bactericida e germicida de pH balanceado, 500ML",
-      "precio_ref": 21.29,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina, Sensação",
-      "precio_ref": 23.92,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "lava roupas em po omo puro cuidado 2kg",
-      "nombre": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
-      "precio_ref": 24.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "absorvente noturno com abas sempre livre cobertura suave",
-      "nombre": "Absorvente Noturno com Abas Sempre Livre, Cobertura Suave, 32 Unidades | Cobertura Seca, Com Abas, Neutralizador de Odor",
-      "precio_ref": 17.52,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 13.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
-      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
-      "precio_ref": 17.49,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "limpador de para brisa luxcar 100ml",
-      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
-      "precio_ref": 7.55,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
-      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
-      "precio_ref": 9.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "cooler fan c3tech storm f7 100bk 120mm silencioso",
-      "nombre": "Cooler Fan C3Tech Storm F7-100BK 120mm Silencioso para PC Gamer | Fluxo de ar 43,2 CFM, 25,4 dBA, rolamento FDB, 1200 RPM, co",
-      "precio_ref": 23.82,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
       "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
@@ -105,31 +17,7 @@
       "precio_ref": 32.4,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "lampada osram standard 7528 p21 5 original",
-      "nombre": "Lâmpada Osram Standard 7528 P21/5 - Original",
-      "precio_ref": 10.8,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "papel higienico neve toque das ondas folha tripla",
-      "nombre": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
-      "precio_ref": 18.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "boni natural creme dental com oleos naturais de",
-      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
-      "precio_ref": 12.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
       "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
@@ -137,119 +25,15 @@
       "precio_ref": 17.64,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
-      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
-      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
-      "precio_ref": 26.79,
+      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
+      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
+      "precio_ref": 9.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 32.33,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
-      "nombre": "Limpador Líquido de Pneus e Borrachas Vonixx Delet, 500ml | Remove Pretinho Antigo, Devolve Originalidade da Borracha, Ação R",
-      "precio_ref": 26.7,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
-      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
-      "precio_ref": 7.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
-      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
-      "precio_ref": 31.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "pato desodorizador sanitario gel adesivo marine com aplicador",
-      "nombre": "Pato Desodorizador Sanitário Gel Adesivo Marine com Aplicador, 6 Discos",
-      "precio_ref": 11.53,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "protetor diario carefree com fragrancia 80 unidades protecao",
-      "nombre": "Protetor Diário Carefree, Com Fragrância, 80 Unidades | Proteção íntima, versão perfume carefree",
-      "precio_ref": 14.99,
-      "categoria": "Perfumes & Fragrâncias",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "c3tech suporte para gabinete sc 20bk preto com",
-      "nombre": "C3Tech Suporte Para Gabinete SC-20BK, Preto, com rodas, Tamanho ajustavel",
-      "precio_ref": 28.64,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
-      "nombre": "JIMO Limpa Vidros Carro Vitrine Janela Espelho Espuma Limpadora Não Escorre Aerossol 400ml",
-      "precio_ref": 23.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "omo lava roupas liquido ultra power frasco 1",
-      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
-      "precio_ref": 23.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "mondial ventilador de mesa 127v 30cm 6 pas",
-      "nombre": "MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W",
-      "precio_ref": 99.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "finish advanced detergente para lava loucas em po",
-      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "precio_ref": 40.66,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "creatina pura dark lab monohidratada 100 de pureza",
-      "nombre": "Creatina Pura Dark Lab, Monohidratada 100% de Pureza, Sem Glúten, Sem Sabor (500g)",
-      "precio_ref": 49.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "god of war hits playstation 4",
-      "nombre": "God Of War Hits - PlayStation 4",
-      "precio_ref": 96.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
       "busqueda": "pasta termica snowdog husky 1g 12 8w m",
@@ -257,151 +41,23 @@
       "precio_ref": 58.81,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
-      "busqueda": "finish powerball detergente para lava loucas em tabletes",
-      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
-      "precio_ref": 39.52,
+      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
+      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
+      "precio_ref": 44.1,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
-      "busqueda": "lysoform lavanda desinfetante liquido limpeza casa 5l",
-      "nombre": "Lysoform Lavanda, Desinfetante Líquido, Limpeza Casa, 5L",
-      "precio_ref": 55.99,
+      "busqueda": "cif limpador especialista derrete gordura 500 ml",
+      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
+      "precio_ref": 15.9,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "pen drive 128 gb usb mini metalico compacto",
-      "nombre": "Pen Drive 128 GB, USB, Mini, Metálico Compacto com Chaveiro, Memória Flash Portátil para Notebook, Computador, Arquivos, Foto",
-      "precio_ref": 78.9,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "cartao presente do xbox r 100 xbox series",
-      "nombre": "Cartão-presente do Xbox - R$ 100 - Xbox Series X|S & Windows - [Código Digital]",
-      "precio_ref": 100.0,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "omo sabao liquido lavagem perfeita 5l tampa pode",
-      "nombre": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
-      "precio_ref": 52.98,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
-      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
-      "precio_ref": 83.93,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
-      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
-      "precio_ref": 79.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "personal vip papel higienico folha dupla branco 24",
-      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
-      "precio_ref": 43.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "wap aspirador de po automotivo car 12v2 portatil",
-      "nombre": "WAP Aspirador de Pó Automotivo Car 12V2, Portátil, 420ml, com Recipiente Removível e Filtro Lavável, 180W 12VDC",
-      "precio_ref": 89.8,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "mondial ventilador de mesa 30cm 110v branco azul",
-      "nombre": "MONDIAL Ventilador de mesa 30cm, 110V, Branco/Azul - V-30-6P",
-      "precio_ref": 90.08,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "bendita canfora pote com 30 tabletes multiuso odorizante",
-      "nombre": "Bendita Cânfora Pote Com 30 Tabletes Multiuso Odorizante Natural | Traças, Mofo, Casa",
-      "precio_ref": 36.89,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
-      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
-      "precio_ref": 45.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "detergente limpador para extratoras concentrado wap limpa e",
-      "nombre": "Detergente Limpador para Extratoras Concentrado WAP Limpa e Extrai, com Fragrância e sem Espuma, 1 Litro",
-      "precio_ref": 50.49,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "papel higienico neve folha tripla leve 24 pague",
-      "nombre": "Papel Higiênico Neve Folha Tripla Leve 24 Pague 21 20 Metros",
-      "precio_ref": 41.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "finish detergente para lava loucas em po 700g",
-      "nombre": "Finish Detergente para Lava Louças em pó 700g",
-      "precio_ref": 39.6,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "finish power powder advanced detergente para lava loucas",
-      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
-      "precio_ref": 99.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
-      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
-      "precio_ref": 39.7,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "ghost of tsushima edicao padrao playstation 4",
-      "nombre": "Ghost Of Tsushima Edição Padrão - PlayStation 4",
-      "precio_ref": 98.72,
-      "categoria": "Games & Gift Cards",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
       "busqueda": "ype detergente em po para maquina 1kg formula",
@@ -409,23 +65,103 @@
       "precio_ref": 43.24,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
-      "busqueda": "gift card digital nintendo cash r 100 nintendo",
-      "nombre": "Gift Card Digital Nintendo Cash - R$ 100 - Nintendo Switch - [Código Digital]",
-      "precio_ref": 100.0,
-      "categoria": "Games & Gift Cards",
+      "busqueda": "c3tech suporte para gabinete sc 20bk preto com",
+      "nombre": "C3Tech Suporte Para Gabinete SC-20BK, Preto, com rodas, Tamanho ajustavel",
+      "precio_ref": 28.64,
+      "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
-      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
-      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
-      "precio_ref": 68.9,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "case externo para ssd m 2 nvme usb",
+      "nombre": "Case Externo Para SSD M.2 NVMe, USB-C 3.1, 10Gbps, Compatível com SSD 2230, 2242, 2260 e 2280, Portátil para Notebook e PC, C",
+      "precio_ref": 59.9,
+      "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "cooler fan c3tech f7 50bk 8cm para gabinete",
+      "nombre": "Cooler Fan C3Tech F7-50BK 8cm para Gabinete Rolamento FDB Preto | refrigeração eficiente e silenciosa: 7 pás, rolamento FDB,",
+      "precio_ref": 19.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "pato desodorizador sanitario gel adesivo marine com aplicador",
+      "nombre": "Pato Desodorizador Sanitário Gel Adesivo Marine com Aplicador, 6 Discos",
+      "precio_ref": 23.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "finish advanced detergente para lava loucas em po",
+      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+      "precio_ref": 40.66,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
+      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
+      "precio_ref": 79.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "pen drive 128 gb usb mini metalico compacto",
+      "nombre": "Pen Drive 128 GB, USB, Mini, Metálico Compacto com Chaveiro, Memória Flash Portátil para Notebook, Computador, Arquivos, Foto",
+      "precio_ref": 78.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "ventilador britania 2 em 1 bvt400 maxx force",
+      "nombre": "Ventilador Britânia 2 em 1 BVT400 Maxx Force 150W 127V | 40 Centímetros",
+      "precio_ref": 129.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "mondial ventilador de mesa 30cm 110v branco azul",
+      "nombre": "MONDIAL Ventilador de mesa 30cm, 110V, Branco/Azul - V-30-6P",
+      "precio_ref": 90.08,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "finish power powder advanced detergente para lava loucas",
+      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
+      "precio_ref": 99.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "mondial ventilador de mesa 127v 30cm 6 pas",
+      "nombre": "MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W",
+      "precio_ref": 99.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
+      "nombre": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
+      "precio_ref": 115.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
       "busqueda": "kingston flash drive exodia m 128gb usb pen",
@@ -433,39 +169,23 @@
       "precio_ref": 109.9,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
-      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
-      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
-      "precio_ref": 41.8,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "processador amd ryzen 5 5500 100100000457box ceramica cinza",
+      "nombre": "Processador AMD Ryzen 5 5500 100100000457BOX, Cerâmica Cinza",
+      "precio_ref": 634.4,
+      "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
-      "busqueda": "tablet lenovo idea tab 11 90hz octa core",
-      "nombre": "Tablet Lenovo Idea Tab 11\" 90Hz - Octa-Core, 4GB RAM, 128GB, Wi-Fi 5, Android 15, Caneta e Capa",
-      "precio_ref": 1591.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "ventilador de coluna mallory eolo 126w silencioso helice",
+      "nombre": "Ventilador de Coluna Mallory Éolo 126W, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo Ruíd",
+      "precio_ref": 186.9,
+      "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "tablet lenovo idea tab 8gb ram 128gb 11",
-      "nombre": "Tablet Lenovo Idea Tab, 8GB RAM, 128GB, 11” 2.5K 90Hz, Android 15, Wi-Fi, com Caneta e Capa, ZAFR0856BR",
-      "precio_ref": 1973.03,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
-    },
-    {
-      "busqueda": "xiaomi redmi pad 2 8gb 256gb tablet com",
-      "nombre": "Xiaomi Redmi Pad 2 8GB + 256GB Tablet com Tela de 11 Polegadas 2.5K 90Hz, Mediatek Helio G100 Ultra, Roxo (Carregador Incluso",
-      "precio_ref": 1754.99,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
       "busqueda": "wap ventilador de coluna 50cm flow turbo com",
@@ -473,7 +193,143 @@
       "precio_ref": 189.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "gabinete gamer redragon wideload pro ca 604b pro",
+      "nombre": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
+      "precio_ref": 449.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "climatizador de ar frio 60w 4 5l midea",
+      "nombre": "Climatizador de Ar Frio, 60W, 4,5L, Midea Branco 127V, AKAF1, 7L",
+      "precio_ref": 609.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "kf432c16bbk2 32 kit de memorias de 32gb 2",
+      "nombre": "KF432C16BBK2/32 - Kit de memórias de 32GB (2 x 16GB) DIMM DDR4 3200Mhz FURY Beast Black 1,35V 1Rx8 288 pinos para desktop/gam",
+      "precio_ref": 1999.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "placa mae asus tuf gaming b550m plus am4",
+      "nombre": "Placa-Mãe ASUS TUF Gaming B550M-PLUS AM4 mATX — Suporte Ryzen, PCIe 4.0, M.2 NVMe, DDR4, HDMI/DP, LAN Gigabit, Durabilidade M",
+      "precio_ref": 841.89,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "mondial ventilador 40cm super turbo 8 pas preto",
+      "nombre": "MONDIAL Ventilador 40cm Super Turbo 8 Pás, Preto/Prata, 140W, 110V - VTX-40-8P",
+      "precio_ref": 169.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "mondial climatizador flash air branco preto 80w 220v",
+      "nombre": "MONDIAL Climatizador Flash Air, Branco/Preto, 80W, 220V - CL-03",
+      "precio_ref": 379.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "processador amd ryzen 7 5700x 3 4ghz turbo",
+      "nombre": "PROCESSADOR AMD RYZEN 7 5700X 3.4GHz (Turbo 4.6GHz) 36MB Cache AM4 100-100000926WOF, Cerâmica Cinza",
+      "precio_ref": 1394.39,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "placa mae gigabyte a520m k v2 am4 2xddr4",
+      "nombre": "Placa Mãe Gigabyte A520M K V2 (AM4/2xDDR4/HDMI/D-Sub/M.2/USB 3.2)",
+      "precio_ref": 411.65,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "placa mae gigabyte b550m aorus elite am4 ddr4",
+      "nombre": "Placa Mãe Gigabyte B550M AORUS ELITE (AM4/DDR4/HDMI/M.2(PCIe,NVMe,SATA3)/VRM Solution/USB3.2) - B550M AORUS ELITE",
+      "precio_ref": 722.09,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "ar condicionado split hw lg ai smart inverter",
+      "nombre": "Ar Condicionado Split HW LG AI Smart Inverter Voice 12000 BTUs Frio 220V S3-Q12JA31E",
+      "precio_ref": 3223.07,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "air cooler gamerstorm x redragon ak400 rd preto",
+      "nombre": "Air Cooler GamerStorm X Redragon AK400 RD Preto 4 Heatpipes Fan 120 mm R-AK400-BKNNMD-AJG",
+      "precio_ref": 223.13,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "placa de video msi rtx 5060 shadow 2x",
+      "nombre": "Placa de Video MSI RTX 5060 Shadow 2X OC, 8GB, GDDR7-912-V537-037 | 8GB GDDR7 (28Gbps/128-bit), PCIe 5.0 - HDMI 2.1b, 3 x Dis",
+      "precio_ref": 3999.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "wap climatizador de ar air fresh 4 em",
+      "nombre": "WAP Climatizador de Ar AIR FRESH 4 em 1, com Reservatório para Essência e 3 Níveis de Velocidades, Baixo Ruído, 90W 127V",
+      "precio_ref": 519.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "ventilador de coluna britania 6 pas de 40cm",
+      "nombre": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V",
+      "precio_ref": 179.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "wap ventilador de mesa e parede 50cm flow",
+      "nombre": "WAP Ventilador de Mesa e Parede 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
+      "precio_ref": 210.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "processador amd ryzen 7 9800x3d am5 8 cores",
+      "nombre": "Processador AMD Ryzen 7 9800X3D (AM5/ 8 Cores/ 16 Threads/ 5.2 GHz/ 104Mb Cache/Radeon Graphics/Sem Cooler)",
+      "precio_ref": 2666.66,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
+    },
+    {
+      "busqueda": "unionsine disco rigido externo portatil ultrafino de 500",
+      "nombre": "UnionSine Disco rígido externo portátil ultrafino de 500 GB, 2,5 polegadas, HDD-USB 3.0 para PC, Mac, laptop, PS4, Xbox one,",
+      "precio_ref": 349.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     },
     {
       "busqueda": "aspirador de po vertical 2 em 1 electrolux",
@@ -481,7 +337,7 @@
       "precio_ref": 199.0,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T17:25:45+00:00"
+      "monitorizado_desde": "2026-12-25T17:34:48+00:00"
     }
   ]
 }
