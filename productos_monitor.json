@@ -1,119 +1,15 @@
 {
-  "actualizado": "2026-12-25T19:46:57+00:00",
+  "actualizado": "2026-12-25T19:51:44+00:00",
   "total": 42,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "cif limpador especialista derrete gordura 500 ml",
-      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
-      "precio_ref": 15.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "pato desodorizador sanitario gel adesivo marine com aplicador",
-      "nombre": "Pato Desodorizador Sanitário Gel Adesivo Marine com Aplicador, 6 Discos",
-      "precio_ref": 23.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "pen drive 128 gb usb mini metalico compacto",
-      "nombre": "Pen Drive 128 GB, USB, Mini, Metálico Compacto com Chaveiro, Memória Flash Portátil para Notebook, Computador, Arquivos, Foto",
-      "precio_ref": 78.9,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "finish advanced detergente para lava loucas em po",
-      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "precio_ref": 40.66,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
-      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
-      "precio_ref": 44.1,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "pasta termica snowdog husky 1g 12 8w m",
-      "nombre": "Pasta Térmica Snowdog Husky 1g 12,8w/m.k Alto Desempenho Prata Alta Condutividade para Processador CPU GPU PC Gamer Notebook",
-      "precio_ref": 58.81,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
-      "nombre": "Pasta Térmica PCYES Nitrogen Basic, 1,5g | Condutividade de 5,5W/mK",
-      "precio_ref": 17.64,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
     {
       "busqueda": "finish powerball detergente para lava loucas em tabletes",
       "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
       "precio_ref": 39.52,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
-      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
-      "precio_ref": 9.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "cooler fan c3tech f7 50bk 8cm para gabinete",
-      "nombre": "Cooler Fan C3Tech F7-50BK 8cm para Gabinete Rolamento FDB Preto | refrigeração eficiente e silenciosa: 7 pás, rolamento FDB,",
-      "precio_ref": 19.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "c3tech suporte para gabinete sc 20bk preto com",
-      "nombre": "C3Tech Suporte Para Gabinete SC-20BK, Preto, com rodas, Tamanho ajustavel",
-      "precio_ref": 28.64,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
-      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
-      "precio_ref": 79.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "ype detergente em po para maquina 1kg formula",
-      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
-      "precio_ref": 43.24,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "case externo para ssd m 2 nvme usb",
-      "nombre": "Case Externo Para SSD M.2 NVMe, USB-C 3.1, 10Gbps, Compatível com SSD 2230, 2242, 2260 e 2280, Portátil para Notebook e PC, C",
-      "precio_ref": 59.9,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
     },
     {
       "busqueda": "scott duramax pano reutilizavel em rolo branco 174",
@@ -121,7 +17,95 @@
       "precio_ref": 32.4,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
+      "nombre": "Pasta Térmica PCYES Nitrogen Basic, 1,5g | Condutividade de 5,5W/mK",
+      "precio_ref": 17.64,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "veja gotas de perfume quartzo rosa jasmim limpador",
+      "nombre": "Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100 ml",
+      "precio_ref": 9.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "pasta termica snowdog husky 1g 12 8w m",
+      "nombre": "Pasta Térmica Snowdog Husky 1g 12,8w/m.k Alto Desempenho Prata Alta Condutividade para Processador CPU GPU PC Gamer Notebook",
+      "precio_ref": 58.81,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
+      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
+      "precio_ref": 44.1,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "cif limpador especialista derrete gordura 500 ml",
+      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
+      "precio_ref": 15.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "ype detergente em po para maquina 1kg formula",
+      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
+      "precio_ref": 43.24,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "c3tech suporte para gabinete sc 20bk preto com",
+      "nombre": "C3Tech Suporte Para Gabinete SC-20BK, Preto, com rodas, Tamanho ajustavel",
+      "precio_ref": 28.64,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "case externo para ssd m 2 nvme usb",
+      "nombre": "Case Externo Para SSD M.2 NVMe, USB-C 3.1, 10Gbps, Compatível com SSD 2230, 2242, 2260 e 2280, Portátil para Notebook e PC, C",
+      "precio_ref": 59.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "cooler fan c3tech f7 50bk 8cm para gabinete",
+      "nombre": "Cooler Fan C3Tech F7-50BK 8cm para Gabinete Rolamento FDB Preto | refrigeração eficiente e silenciosa: 7 pás, rolamento FDB,",
+      "precio_ref": 19.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "pato desodorizador sanitario gel adesivo marine com aplicador",
+      "nombre": "Pato Desodorizador Sanitário Gel Adesivo Marine com Aplicador, 6 Discos",
+      "precio_ref": 23.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "finish advanced detergente para lava loucas em po",
+      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
+      "precio_ref": 40.66,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
     },
     {
       "busqueda": "processador amd ryzen 5 5500 100100000457box ceramica cinza",
@@ -129,151 +113,7 @@
       "precio_ref": 634.4,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "mondial ventilador de mesa 30cm 110v branco azul",
-      "nombre": "MONDIAL Ventilador de mesa 30cm, 110V, Branco/Azul - V-30-6P",
-      "precio_ref": 90.08,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "wap ventilador de mesa e parede 50cm flow",
-      "nombre": "WAP Ventilador de Mesa e Parede 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
-      "precio_ref": 210.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "placa mae asus tuf gaming b550m plus am4",
-      "nombre": "Placa-Mãe ASUS TUF Gaming B550M-PLUS AM4 mATX — Suporte Ryzen, PCIe 4.0, M.2 NVMe, DDR4, HDMI/DP, LAN Gigabit, Durabilidade M",
-      "precio_ref": 841.89,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "mondial ventilador de mesa 127v 30cm 6 pas",
-      "nombre": "MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W",
-      "precio_ref": 99.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "placa mae gigabyte a520m k v2 am4 2xddr4",
-      "nombre": "Placa Mãe Gigabyte A520M K V2 (AM4/2xDDR4/HDMI/D-Sub/M.2/USB 3.2)",
-      "precio_ref": 411.65,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "kingston flash drive exodia m 128gb usb pen",
-      "nombre": "Kingston Flash Drive Exodia M 128GB USB | Pen drive USB 3.2 Geração 1 com tampa móvel e laço de chaveiro para documentos, mús",
-      "precio_ref": 109.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "climatizador de ar frio 60w 4 5l midea",
-      "nombre": "Climatizador de Ar Frio, 60W, 4,5L, Midea Branco 127V, AKAF1, 7L",
-      "precio_ref": 609.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "finish power powder advanced detergente para lava loucas",
-      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
-      "precio_ref": 99.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "ar condicionado split hw lg ai smart inverter",
-      "nombre": "Ar Condicionado Split HW LG AI Smart Inverter Voice 12000 BTUs Frio 220V S3-Q12JA31E",
-      "precio_ref": 3223.07,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "processador amd ryzen 7 9800x3d am5 8 cores",
-      "nombre": "Processador AMD Ryzen 7 9800X3D (AM5/ 8 Cores/ 16 Threads/ 5.2 GHz/ 104Mb Cache/Radeon Graphics/Sem Cooler)",
-      "precio_ref": 2666.66,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "placa mae gigabyte b550m aorus elite am4 ddr4",
-      "nombre": "Placa Mãe Gigabyte B550M AORUS ELITE (AM4/DDR4/HDMI/M.2(PCIe,NVMe,SATA3)/VRM Solution/USB3.2) - B550M AORUS ELITE",
-      "precio_ref": 722.09,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "aspirador de po vertical 2 em 1 electrolux",
-      "nombre": "Aspirador de Pó Vertical 2 em 1 Electrolux STK15, 127V, 1,6L | Com fio, portátil de mão, potente, cabo de 6m e capacidade de",
-      "precio_ref": 199.0,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "placa de video msi rtx 5060 shadow 2x",
-      "nombre": "Placa de Video MSI RTX 5060 Shadow 2X OC, 8GB, GDDR7-912-V537-037 | 8GB GDDR7 (28Gbps/128-bit), PCIe 5.0 - HDMI 2.1b, 3 x Dis",
-      "precio_ref": 3999.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "wap ventilador de coluna 50cm flow turbo com",
-      "nombre": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
-      "precio_ref": 189.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "kf432c16bbk2 32 kit de memorias de 32gb 2",
-      "nombre": "KF432C16BBK2/32 - Kit de memórias de 32GB (2 x 16GB) DIMM DDR4 3200Mhz FURY Beast Black 1,35V 1Rx8 288 pinos para desktop/gam",
-      "precio_ref": 1999.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "ventilador de coluna britania 6 pas de 40cm",
-      "nombre": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V",
-      "precio_ref": 179.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "air cooler gamerstorm x redragon ak400 rd preto",
-      "nombre": "Air Cooler GamerStorm X Redragon AK400 RD Preto 4 Heatpipes Fan 120 mm R-AK400-BKNNMD-AJG",
-      "precio_ref": 223.13,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "mondial ventilador 40cm super turbo 8 pas preto",
-      "nombre": "MONDIAL Ventilador 40cm Super Turbo 8 Pás, Preto/Prata, 140W, 110V - VTX-40-8P",
-      "precio_ref": 169.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
     },
     {
       "busqueda": "wap climatizador de ar air fresh 4 em",
@@ -281,55 +121,7 @@
       "precio_ref": 519.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "gabinete gamer redragon wideload pro ca 604b pro",
-      "nombre": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
-      "precio_ref": 449.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "mondial climatizador flash air branco preto 80w 220v",
-      "nombre": "MONDIAL Climatizador Flash Air, Branco/Preto, 80W, 220V - CL-03",
-      "precio_ref": 379.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "unionsine disco rigido externo portatil ultrafino de 500",
-      "nombre": "UnionSine Disco rígido externo portátil ultrafino de 500 GB, 2,5 polegadas, HDD-USB 3.0 para PC, Mac, laptop, PS4, Xbox one,",
-      "precio_ref": 349.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "processador amd ryzen 7 5700x 3 4ghz turbo",
-      "nombre": "PROCESSADOR AMD RYZEN 7 5700X 3.4GHz (Turbo 4.6GHz) 36MB Cache AM4 100-100000926WOF, Cerâmica Cinza",
-      "precio_ref": 1394.39,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "ventilador de coluna mallory eolo 126w silencioso helice",
-      "nombre": "Ventilador de Coluna Mallory Éolo 126W, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo Ruíd",
-      "precio_ref": 186.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
-    },
-    {
-      "busqueda": "ventilador britania 2 em 1 bvt400 maxx force",
-      "nombre": "Ventilador Britânia 2 em 1 BVT400 Maxx Force 150W 127V | 40 Centímetros",
-      "precio_ref": 129.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
     },
     {
       "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
@@ -337,7 +129,215 @@
       "precio_ref": 115.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-25T19:46:57+00:00"
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
+      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
+      "precio_ref": 79.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "wap ventilador de mesa e parede 50cm flow",
+      "nombre": "WAP Ventilador de Mesa e Parede 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
+      "precio_ref": 210.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "air cooler gamerstorm x redragon ak400 rd preto",
+      "nombre": "Air Cooler GamerStorm X Redragon AK400 RD Preto 4 Heatpipes Fan 120 mm R-AK400-BKNNMD-AJG",
+      "precio_ref": 223.13,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "kingston flash drive exodia m 128gb usb pen",
+      "nombre": "Kingston Flash Drive Exodia M 128GB USB | Pen drive USB 3.2 Geração 1 com tampa móvel e laço de chaveiro para documentos, mús",
+      "precio_ref": 109.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "wap ventilador de coluna 50cm flow turbo com",
+      "nombre": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
+      "precio_ref": 189.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "ventilador britania 2 em 1 bvt400 maxx force",
+      "nombre": "Ventilador Britânia 2 em 1 BVT400 Maxx Force 150W 127V | 40 Centímetros",
+      "precio_ref": 129.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "mondial ventilador de mesa 30cm 110v branco azul",
+      "nombre": "MONDIAL Ventilador de mesa 30cm, 110V, Branco/Azul - V-30-6P",
+      "precio_ref": 90.08,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "pen drive 128 gb usb mini metalico compacto",
+      "nombre": "Pen Drive 128 GB, USB, Mini, Metálico Compacto com Chaveiro, Memória Flash Portátil para Notebook, Computador, Arquivos, Foto",
+      "precio_ref": 78.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "aspirador de po vertical 2 em 1 electrolux",
+      "nombre": "Aspirador de Pó Vertical 2 em 1 Electrolux STK15, 127V, 1,6L | Com fio, portátil de mão, potente, cabo de 6m e capacidade de",
+      "precio_ref": 199.0,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "ar condicionado split hw lg ai smart inverter",
+      "nombre": "Ar Condicionado Split HW LG AI Smart Inverter Voice 12000 BTUs Frio 220V S3-Q12JA31E",
+      "precio_ref": 3223.07,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "placa de video msi rtx 5060 shadow 2x",
+      "nombre": "Placa de Video MSI RTX 5060 Shadow 2X OC, 8GB, GDDR7-912-V537-037 | 8GB GDDR7 (28Gbps/128-bit), PCIe 5.0 - HDMI 2.1b, 3 x Dis",
+      "precio_ref": 3999.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "mondial ventilador 40cm super turbo 8 pas preto",
+      "nombre": "MONDIAL Ventilador 40cm Super Turbo 8 Pás, Preto/Prata, 140W, 110V - VTX-40-8P",
+      "precio_ref": 169.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "processador amd ryzen 7 9800x3d am5 8 cores",
+      "nombre": "Processador AMD Ryzen 7 9800X3D (AM5/ 8 Cores/ 16 Threads/ 5.2 GHz/ 104Mb Cache/Radeon Graphics/Sem Cooler)",
+      "precio_ref": 2666.66,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "placa mae gigabyte a520m k v2 am4 2xddr4",
+      "nombre": "Placa Mãe Gigabyte A520M K V2 (AM4/2xDDR4/HDMI/D-Sub/M.2/USB 3.2)",
+      "precio_ref": 411.65,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "unionsine disco rigido externo portatil ultrafino de 500",
+      "nombre": "UnionSine Disco rígido externo portátil ultrafino de 500 GB, 2,5 polegadas, HDD-USB 3.0 para PC, Mac, laptop, PS4, Xbox one,",
+      "precio_ref": 349.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "ventilador de coluna mallory eolo 126w silencioso helice",
+      "nombre": "Ventilador de Coluna Mallory Éolo 126W, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo Ruíd",
+      "precio_ref": 186.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "mondial ventilador de mesa 127v 30cm 6 pas",
+      "nombre": "MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W",
+      "precio_ref": 99.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "placa mae asus tuf gaming b550m plus am4",
+      "nombre": "Placa-Mãe ASUS TUF Gaming B550M-PLUS AM4 mATX — Suporte Ryzen, PCIe 4.0, M.2 NVMe, DDR4, HDMI/DP, LAN Gigabit, Durabilidade M",
+      "precio_ref": 841.89,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "finish power powder advanced detergente para lava loucas",
+      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
+      "precio_ref": 99.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "gabinete gamer redragon wideload pro ca 604b pro",
+      "nombre": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
+      "precio_ref": 449.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "processador amd ryzen 7 5700x 3 4ghz turbo",
+      "nombre": "PROCESSADOR AMD RYZEN 7 5700X 3.4GHz (Turbo 4.6GHz) 36MB Cache AM4 100-100000926WOF, Cerâmica Cinza",
+      "precio_ref": 1394.39,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "climatizador de ar frio 60w 4 5l midea",
+      "nombre": "Climatizador de Ar Frio, 60W, 4,5L, Midea Branco 127V, AKAF1, 7L",
+      "precio_ref": 609.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "ventilador de coluna britania 6 pas de 40cm",
+      "nombre": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V",
+      "precio_ref": 179.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "kf432c16bbk2 32 kit de memorias de 32gb 2",
+      "nombre": "KF432C16BBK2/32 - Kit de memórias de 32GB (2 x 16GB) DIMM DDR4 3200Mhz FURY Beast Black 1,35V 1Rx8 288 pinos para desktop/gam",
+      "precio_ref": 1999.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "placa mae gigabyte b550m aorus elite am4 ddr4",
+      "nombre": "Placa Mãe Gigabyte B550M AORUS ELITE (AM4/DDR4/HDMI/M.2(PCIe,NVMe,SATA3)/VRM Solution/USB3.2) - B550M AORUS ELITE",
+      "precio_ref": 722.09,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
+    },
+    {
+      "busqueda": "mondial climatizador flash air branco preto 80w 220v",
+      "nombre": "MONDIAL Climatizador Flash Air, Branco/Preto, 80W, 220V - CL-03",
+      "precio_ref": 379.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-25T19:51:44+00:00"
     }
   ]
 }
