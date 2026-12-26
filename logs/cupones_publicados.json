@@ -36,16 +36,6 @@
       "publicado_em": null,
       "motivo": "no está activado en la cuenta del usuario"
     },
-    "CASA50": {
-      "detectado_em": "2026-11-26T21:31:10+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
-    "ACHADINHO": {
-      "detectado_em": "2026-11-26T21:19:23+00:00",
-      "publicado_em": null,
-      "motivo": "no está activado en la cuenta del usuario"
-    },
     "GANHEBLACK": {
       "detectado_em": "2026-11-27T03:00:54+00:00",
       "publicado_em": null,
@@ -621,11 +611,6 @@
       "publicado_em": null,
       "motivo": "detectado hace 160h (> 24h)"
     },
-    "MELHOROFERTA": {
-      "detectado_em": "2026-11-26T21:19:23+00:00",
-      "publicado_em": null,
-      "motivo": "detectado hace 367h (> 24h)"
-    },
     "SEMPREOFF": {
       "detectado_em": "2026-12-12T11:01:13+00:00",
       "publicado_em": null,
@@ -902,5 +887,5 @@
       "motivo": "no está activado en la cuenta del usuario"
     }
   },
-  "actualizado": "2026-12-26T20:38:51+00:00"
+  "actualizado": "2026-12-26T23:20:43+00:00"
 }
