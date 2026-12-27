@@ -1,71 +1,15 @@
 {
-  "actualizado": "2026-12-27T01:46:50+00:00",
+  "actualizado": "2026-12-27T01:53:52+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
-      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
-      "precio_ref": 19.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
     {
       "busqueda": "adaptador bluetooth usb 5 0 para pc e",
       "nombre": "Adaptador Bluetooth USB 5.0 para PC e Notebook, Plug and Play, Conexão Sem Fio Estável para Fones de Ouvido, Caixa de Som, Te",
       "precio_ref": 15.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth 5 0 usb receptor dongle para",
-      "nombre": "Adaptador Bluetooth 5.0 USB Receptor Dongle Para PC e Notebook Compatível Com Fone De Ouvido Mouse Teclado Windows Linux",
-      "precio_ref": 20.73,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
-      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
-      "precio_ref": 19.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "tp link switch gigabit de mesa com 5",
-      "nombre": "TP-Link Switch Gigabit De Mesa Com 5 Portas 10/100/1000 Ls1005G Smb",
-      "precio_ref": 78.99,
-      "categoria": "Casa & Móveis",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "filtro refil original de agua acqua pure para",
-      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
-      "precio_ref": 56.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
-      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
-      "precio_ref": 89.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 54.9,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
       "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
@@ -73,79 +17,23 @@
       "precio_ref": 39.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
-      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte (Azul)",
-      "precio_ref": 49.99,
+      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
+      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
+      "precio_ref": 89.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
-      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
-      "precio_ref": 87.89,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "chaleira eletrica 2 litros 220v 1500w em aco",
-      "nombre": "Chaleira Elétrica 2 Litros 220V 1500W em Aço Inox, Base Giratória 360°, Desligamento Automático, Proteção Contra Superaquecim",
-      "precio_ref": 33.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "electrolux kit 8 potes hermeticos plastico multiuso vedacao",
-      "nombre": "Electrolux Kit 8 Potes Herméticos Plástico Multiuso Vedação Silicone | BPA Free, Porta Mantimentos",
-      "precio_ref": 59.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "kit 10 potes hermeticos de vidro 640ml com",
-      "nombre": "Kit 10 Potes Herméticos de Vidro 640ml com Tampa 4 Travas e Válvula de Respiro para Micro-ondas, Marmitas, Refeições, Armazen",
-      "precio_ref": 85.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "sanduicheira eletrica cadence click 127v",
-      "nombre": "Sanduicheira Elétrica Cadence Click - 127V",
-      "precio_ref": 89.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "copo termico 1 18l em aco inoxidavel com",
-      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Rosa Claro | Tampa antivazamento e isolamento a vácuo de pared",
-      "precio_ref": 44.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "adaptador usb wi fi 6 bluetooth 1300mbps internet",
-      "nombre": "Adaptador USB Wi-Fi 6 + Bluetooth 1300Mbps | Internet Ultra Rápida 2.4/5GHz, 2 Antenas.",
-      "precio_ref": 41.99,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "adaptador wifi 6 usb dual band ate 1300mbps",
-      "nombre": "Adaptador WiFi 6 USB Dual Band Até 1300Mbps 2.4GHz e 5GHz com 2 Antenas Wireless para PC Desktop e Notebook Compatível com Wi",
-      "precio_ref": 37.5,
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 54.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
       "busqueda": "filtro refil original de agua para purificador electrolux",
@@ -153,23 +41,7 @@
       "precio_ref": 49.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina leme aco inox preto 20 pecas",
-      "nombre": "Faqueiro Tramontina Leme Aço Inox Preto 20 Peças",
-      "precio_ref": 40.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
-      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
-      "precio_ref": 61.62,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
       "busqueda": "tp link archer t2u nano adaptador wi fi",
@@ -177,127 +49,135 @@
       "precio_ref": 72.3,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "notebook acer aspire 16 core ultra 5 16gb",
-      "nombre": "Notebook Acer Aspire 16 Core Ultra 5 16GB 1TB SSD Win 11 A16-71M-51UQ | Tela de 16\" WUXGA IPS, processador Intel Core Ultra 5",
-      "precio_ref": 5668.02,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "smartphone poco x8 pro 512gb 12gb ram branco",
-      "nombre": "Smartphone Poco X8 Pro 512GB 12GB RAM - Branco | Mediatek Dimensity 8500 Ultra",
-      "precio_ref": 3233.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "stanley copo quencher rose quartz 1 18l",
-      "nombre": "Stanley Copo Quencher Rose Quartz 1.18L",
-      "precio_ref": 196.68,
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 56.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy a37 5g 256gb 8gb 50mp",
-      "nombre": "Celular Samsung Galaxy A37 5G, 256GB, 8GB, 50MP Tela 6.7\" - Lavanda",
-      "precio_ref": 2210.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "smartphone motorola moto g max 5g 256gb 8gb",
-      "nombre": "Smartphone Motorola Moto G Max 5G - 256GB 8GB RAM + 16GB RAM Boost, câmera 200MP, OIS, Tela 1.5K extreme AMOLED 120hz, IP68 e",
-      "precio_ref": 1959.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "notebook samsung galaxy book4 intel core 3 100u",
-      "nombre": "Notebook Samsung Galaxy Book4 Intel Core 3-100U, Windows 11 Home, 8GB, 256GB SSD, UHD Graphics, 15.6'' Full HD LED, 1.55kg*",
-      "precio_ref": 3525.24,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
-      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
-      "precio_ref": 476.91,
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 61.62,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
-      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Cinza",
-      "precio_ref": 6431.1,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "stanley garrafa termica quick flip black 710ml",
-      "nombre": "Stanley Garrafa Térmica Quick Flip Black 710ml",
-      "precio_ref": 153.56,
+      "busqueda": "chaleira eletrica 2 litros 220v 1500w em aco",
+      "nombre": "Chaleira Elétrica 2 Litros 220V 1500W em Aço Inox, Base Giratória 360°, Desligamento Automático, Proteção Contra Superaquecim",
+      "precio_ref": 33.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy s26 5g 256gb 12gb ram",
-      "nombre": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de 6.3\" - Preto",
-      "precio_ref": 4432.28,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "electrolux kit 8 potes hermeticos plastico multiuso vedacao",
+      "nombre": "Electrolux Kit 8 Potes Herméticos Plástico Multiuso Vedação Silicone | BPA Free, Porta Mantimentos",
+      "precio_ref": 59.9,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "notebook lenovo ideapad slim 3 ryzen 7 8840hs",
-      "nombre": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300",
-      "precio_ref": 3599.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "notebook dell 15 intel core 3 100u 13a",
-      "nombre": "Notebook Dell 15, Intel Core 3 100U 13ª Geração, 8 GB RAM DDR5, 512GB SSD NVMe, Tela 15.6\" Full HD 120 Hz Antirreflexo, Windo",
-      "precio_ref": 4212.04,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "samsung galaxy book4 intel coretm i5 1335u windows",
-      "nombre": "Samsung Galaxy Book4 Intel® Core™ i5-1335U, Windows 11 Home, 8GB, 512GB SSD, Iris Xe, 15.6'' Full HD LED, 1.55kg*.",
-      "precio_ref": 4000.19,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire go 15 core i5 16gb",
-      "nombre": "Notebook Acer Aspire Go 15 Core i5 16GB 512GB SSD Win 11 AG15-71P-53R6 | Tela de 15.6\" Full HD, processador Intel Core i5 13ª",
-      "precio_ref": 5999.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
-      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
-      "precio_ref": 99.0,
+      "busqueda": "kit 10 potes hermeticos de vidro 640ml com",
+      "nombre": "Kit 10 Potes Herméticos de Vidro 640ml com Tampa 4 Travas e Válvula de Respiro para Micro-ondas, Marmitas, Refeições, Armazen",
+      "precio_ref": 85.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "adaptador usb wi fi 6 bluetooth 1300mbps internet",
+      "nombre": "Adaptador USB Wi-Fi 6 + Bluetooth 1300Mbps | Internet Ultra Rápida 2.4/5GHz, 2 Antenas.",
+      "precio_ref": 41.99,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "copo termico 1 18l em aco inoxidavel com",
+      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Rosa Claro | Tampa antivazamento e isolamento a vácuo de pared",
+      "precio_ref": 44.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "adaptador wifi 6 usb dual band ate 1300mbps",
+      "nombre": "Adaptador WiFi 6 USB Dual Band Até 1300Mbps 2.4GHz e 5GHz com 2 Antenas Wireless para PC Desktop e Notebook Compatível com Wi",
+      "precio_ref": 37.5,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc notebook fone mouse teclado",
+      "nombre": "Adaptador Bluetooth para PC, Notebook, Fone, Mouse, Teclado e Controle USB Conecta até 7 Dispositivos Windows 11/10/8.1/7 lap",
+      "precio_ref": 19.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
+      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
+      "precio_ref": 87.89,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth 5 0 usb receptor dongle para",
+      "nombre": "Adaptador Bluetooth 5.0 USB Receptor Dongle Para PC e Notebook Compatível Com Fone De Ouvido Mouse Teclado Windows Linux",
+      "precio_ref": 20.73,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "sanduicheira eletrica cadence click 127v",
+      "nombre": "Sanduicheira Elétrica Cadence Click - 127V",
+      "precio_ref": 89.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina leme aco inox preto 20 pecas",
+      "nombre": "Faqueiro Tramontina Leme Aço Inox Preto 20 Peças",
+      "precio_ref": 40.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
+      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte (Azul)",
+      "precio_ref": 49.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "adaptador bluetooth para pc receptor de dongle bluetooth",
+      "nombre": "Adaptador Bluetooth para PC, Receptor de Dongle Bluetooth 5.0",
+      "precio_ref": 19.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "tp link switch gigabit de mesa com 5",
+      "nombre": "TP-Link Switch Gigabit De Mesa Com 5 Portas 10/100/1000 Ls1005G Smb",
+      "precio_ref": 78.99,
+      "categoria": "Casa & Móveis",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
       "busqueda": "notebook vaio fe16 amd ryzen 5 5625u 16gb",
@@ -305,127 +185,15 @@
       "precio_ref": 3999.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "smartphone motorola moto g06 128gb 4gb ram 8gb",
-      "nombre": "Smartphone Motorola Moto g06 128GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI Bateria de 5200 mAh Tela 6.9\" - Laranja",
-      "precio_ref": 799.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "electrolux purificador de agua gelada fria e natural",
-      "nombre": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel",
-      "precio_ref": 630.52,
+      "busqueda": "stanley garrafa termica quick flip black 710ml",
+      "nombre": "Stanley Garrafa Térmica Quick Flip Black 710ml",
+      "precio_ref": 153.56,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "apple iphone 15 128 gb preto",
-      "nombre": "Apple iPhone 15 (128 GB) — Preto",
-      "precio_ref": 3827.49,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "galaxy book go notebook snapdragon 7c 14 full",
-      "nombre": "Galaxy Book Go Notebook, Snapdragon 7c, 14'' Full HD | Windows 11 Home, 4GB RAM, 128GB UFS, 1.38kg",
-      "precio_ref": 2289.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "notebook asus vivobook 15 amd ryzen 7 8",
-      "nombre": "Notebook ASUS Vivobook 15 AMD Ryzen 7, 8 GB, 512 GB SSD, KeepOS/Linux, 15.6'' FHD, Cool Silver - M1502YA-NJ611",
-      "precio_ref": 3451.24,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "mondial micro ondas preto 1200w 110v mo 01",
-      "nombre": "MONDIAL Micro-Ondas, Preto, 1200W, 110V - MO-01-21-B | Tira Odor",
-      "precio_ref": 399.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "apple iphone 16e de 128 gb preto",
-      "nombre": "Apple iPhone 16e de 128 GB — Preto",
-      "precio_ref": 3348.67,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire 5 ryzen 5 5500u 16gb",
-      "nombre": "Notebook Acer Aspire 5, Ryzen 5 5500U, 16GB, SSD 512GB, 15,6\" | Full HD, Linux, Preto, Alimentação CA, Compatível com Mouse U",
-      "precio_ref": 3866.26,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
-      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI (Azul Escuro)",
-      "precio_ref": 1993.19,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "smartphone xiaomi poco x8 pro preto 512gb 12gb",
-      "nombre": "Smartphone Xiaomi Poco X8 Pro, Preto, 512GB, 12GB RAM GLOBAL COM NFC | Dimensity 8500 Ultra MediaTek",
-      "precio_ref": 3249.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "smartphone motorola razr 60 256gb 12gb ram 12gb",
-      "nombre": "Smartphone Motorola Razr 60-256GB 12GB RAM+12GB Ram Boost Tela dobrável 6,9\" pOLED e externa 3,6” Moto AI camera IP48 - Azul",
-      "precio_ref": 2898.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "tramontina panela de pressao vancouver effect em aluminio",
-      "nombre": "Tramontina Panela de Pressão Vancouver Effect em Alumínio com Revestimento Interno e Externo em Antiaderente Starflon Max Pre",
-      "precio_ref": 156.95,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "notebook yoga slim 7i intel core ultra 5",
-      "nombre": "Notebook Yoga Slim 7i Intel Core Ultra 5, 16GB, 512GB SSD Intel Arc Graphics, 14\" OLED, W11, 1.39kg, 83GM0003BR",
-      "precio_ref": 6613.3,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "smartphone motorola moto g35 5g 128gb 4gb ram",
-      "nombre": "Smartphone Motorola Moto g35 5G - 128GB 4GB RAM+8GB Ram Boost e Camera 50MP com AI NFC Tela 6.7\" com Superbrilho - Verde",
-      "precio_ref": 1426.0,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
-    },
-    {
-      "busqueda": "smartphone xiaomi poco x8 pro 512gb 12gb ram",
-      "nombre": "Smartphone Xiaomi Poco X8 Pro 512GB / 12GB Ram (Verde) | MediaTek Dimensity 8500 Ultra",
-      "precio_ref": 3226.3,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
       "busqueda": "smartphone motorola edge 60 pro 5g 256gb 12gb",
@@ -433,31 +201,143 @@
       "precio_ref": 2698.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "notebook gamer acer nitro v16 anv16 i31 541m",
-      "nombre": "Notebook Gamer Acer Nitro V16 ANV16-I31-541M Intel® Core™ 5 210H 16GB RAM 512GB SSD RTX5060 Windows 11 Home 16\"",
-      "precio_ref": 7799.0,
+      "busqueda": "celular samsung galaxy a57 5g 128gb 8gb ram",
+      "nombre": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Câmera 50MP, IP68, Super AMOLED 6.7\", Recursos AI (Azul Escuro)",
+      "precio_ref": 1993.19,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "apple iphone 17e de 256 gb preto",
-      "nombre": "Apple iPhone 17e de 256 GB — Preto",
-      "precio_ref": 4668.24,
+      "busqueda": "celular samsung galaxy a37 5g 256gb 8gb 50mp",
+      "nombre": "Celular Samsung Galaxy A37 5G, 256GB, 8GB, 50MP Tela 6.7\" - Lavanda",
+      "precio_ref": 2210.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "celular samsung galaxy s25 fe 5g 256gb 8gb",
-      "nombre": "Celular Samsung Galaxy S25 FE 5G, 256GB, 8GB, Câmera Tripla - Jet Black",
-      "precio_ref": 3449.0,
+      "busqueda": "notebook samsung galaxy book4 intel core 3 100u",
+      "nombre": "Notebook Samsung Galaxy Book4 Intel Core 3-100U, Windows 11 Home, 8GB, 256GB SSD, UHD Graphics, 15.6'' Full HD LED, 1.55kg*",
+      "precio_ref": 3525.24,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g35 5g 128gb 4gb ram",
+      "nombre": "Smartphone Motorola Moto g35 5G - 128GB 4GB RAM+8GB Ram Boost e Camera 50MP com AI NFC Tela 6.7\" com Superbrilho - Verde",
+      "precio_ref": 1426.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "apple iphone 15 128 gb preto",
+      "nombre": "Apple iPhone 15 (128 GB) — Preto",
+      "precio_ref": 3827.49,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "notebook lenovo ideapad slim 3 ryzen 7 8840hs",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300",
+      "precio_ref": 3599.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "notebook dell 15 intel core 3 100u 13a",
+      "nombre": "Notebook Dell 15, Intel Core 3 100U 13ª Geração, 8 GB RAM DDR5, 512GB SSD NVMe, Tela 15.6\" Full HD 120 Hz Antirreflexo, Windo",
+      "precio_ref": 4212.04,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s26 5g 256gb 12gb ram",
+      "nombre": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de 6.3\" - Preto",
+      "precio_ref": 4432.28,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "notebook acer aspire go 15 core i5 16gb",
+      "nombre": "Notebook Acer Aspire Go 15 Core i5 16GB 512GB SSD Win 11 AG15-71P-53R6 | Tela de 15.6\" Full HD, processador Intel Core i5 13ª",
+      "precio_ref": 5999.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "mondial micro ondas preto 1200w 110v mo 01",
+      "nombre": "MONDIAL Micro-Ondas, Preto, 1200W, 110V - MO-01-21-B | Tira Odor",
+      "precio_ref": 399.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "smartphone xiaomi poco x8 pro preto 512gb 12gb",
+      "nombre": "Smartphone Xiaomi Poco X8 Pro, Preto, 512GB, 12GB RAM GLOBAL COM NFC | Dimensity 8500 Ultra MediaTek",
+      "precio_ref": 3249.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "samsung galaxy book4 intel coretm i5 1335u windows",
+      "nombre": "Samsung Galaxy Book4 Intel® Core™ i5-1335U, Windows 11 Home, 8GB, 512GB SSD, Iris Xe, 15.6'' Full HD LED, 1.55kg*.",
+      "precio_ref": 4000.19,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g06 128gb 4gb ram 8gb",
+      "nombre": "Smartphone Motorola Moto g06 128GB 4GB RAM + 8GB Ram Boost, Camera 50MP com AI Bateria de 5200 mAh Tela 6.9\" - Laranja",
+      "precio_ref": 799.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "smartphone xiaomi poco x8 pro 512gb 12gb ram",
+      "nombre": "Smartphone Xiaomi Poco X8 Pro 512GB / 12GB Ram (Verde) | MediaTek Dimensity 8500 Ultra",
+      "precio_ref": 3226.3,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "galaxy book go notebook snapdragon 7c 14 full",
+      "nombre": "Galaxy Book Go Notebook, Snapdragon 7c, 14'' Full HD | Windows 11 Home, 4GB RAM, 128GB UFS, 1.38kg",
+      "precio_ref": 2289.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "notebook asus vivobook 15 amd ryzen 7 8",
+      "nombre": "Notebook ASUS Vivobook 15 AMD Ryzen 7, 8 GB, 512 GB SSD, KeepOS/Linux, 15.6'' FHD, Cool Silver - M1502YA-NJ611",
+      "precio_ref": 3451.24,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "tramontina panela de pressao vancouver effect em aluminio",
+      "nombre": "Tramontina Panela de Pressão Vancouver Effect em Alumínio com Revestimento Interno e Externo em Antiaderente Starflon Max Pre",
+      "precio_ref": 156.95,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
       "busqueda": "liquidificador 1400 full oster preto 3 2l 127v",
@@ -465,15 +345,119 @@
       "precio_ref": 149.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
-      "busqueda": "oster sanduicheira eletrica inox 1000w osan500 127v",
-      "nombre": "Oster Sanduicheira Elétrica Inox, 1000W, OSAN500, 127V",
-      "precio_ref": 120.3,
+      "busqueda": "air fryer oven philco 12l 1800w 4 em",
+      "nombre": "Air Fryer Oven Philco 12L 1800W 4 em 1 PFR2200P 127V",
+      "precio_ref": 419.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "apple iphone 16e de 128 gb preto",
+      "nombre": "Apple iPhone 16e de 128 GB — Preto",
+      "precio_ref": 3348.67,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s25 ultra 5g 256gb 12gb",
+      "nombre": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Cinza",
+      "precio_ref": 6431.1,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "stanley copo quencher rose quartz 1 18l",
+      "nombre": "Stanley Copo Quencher Rose Quartz 1.18L",
+      "precio_ref": 196.68,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
+      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
+      "precio_ref": 99.0,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "notebook yoga slim 7i intel core ultra 5",
+      "nombre": "Notebook Yoga Slim 7i Intel Core Ultra 5, 16GB, 512GB SSD Intel Arc Graphics, 14\" OLED, W11, 1.39kg, 83GM0003BR",
+      "precio_ref": 6613.3,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s25 fe 5g 256gb 8gb",
+      "nombre": "Celular Samsung Galaxy S25 FE 5G, 256GB, 8GB, Câmera Tripla - Jet Black",
+      "precio_ref": 3449.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a17 5g 256gb 8gb 50mp",
+      "nombre": "Celular Samsung Galaxy A17 5G, 256GB, 8GB, 50MP Tela 6.7\" - Preto | 256GB, 8GB, 50MP, Tela 6.7\"",
+      "precio_ref": 1998.89,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "smartphone poco x8 pro 512gb 12gb ram branco",
+      "nombre": "Smartphone Poco X8 Pro 512GB 12GB RAM - Branco | Mediatek Dimensity 8500 Ultra",
+      "precio_ref": 3233.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "notebook acer aspire 16 core ultra 5 16gb",
+      "nombre": "Notebook Acer Aspire 16 Core Ultra 5 16GB 1TB SSD Win 11 A16-71M-51UQ | Tela de 16\" WUXGA IPS, processador Intel Core Ultra 5",
+      "precio_ref": 5668.02,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "notebook gamer acer nitro v16 anv16 i31 541m",
+      "nombre": "Notebook Gamer Acer Nitro V16 ANV16-I31-541M Intel® Core™ 5 210H 16GB RAM 512GB SSD RTX5060 Windows 11 Home 16\"",
+      "precio_ref": 7799.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "apple iphone 17e de 256 gb preto",
+      "nombre": "Apple iPhone 17e de 256 GB — Preto",
+      "precio_ref": 4668.24,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "electrolux purificador de agua gelada fria e natural",
+      "nombre": "Electrolux Purificador de Água Gelada Fria e Natural Elétrico Compacto Eletronico placa Filtro refil 6 meses ou 3000l Painel",
+      "precio_ref": 630.52,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g max 5g 256gb 8gb",
+      "nombre": "Smartphone Motorola Moto G Max 5G - 256GB 8GB RAM + 16GB RAM Boost, câmera 200MP, OIS, Tela 1.5K extreme AMOLED 120hz, IP68 e",
+      "precio_ref": 1959.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     },
     {
       "busqueda": "notebook dell 15 intel core i5 1334u 13a",
@@ -481,7 +465,23 @@
       "precio_ref": 5184.89,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-27T01:46:50+00:00"
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "mondial fritadeira air fryer forno oven 12l preto",
+      "nombre": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 110V - AFON-12L-BI",
+      "precio_ref": 476.91,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
+    },
+    {
+      "busqueda": "roteador wi fi 6 dual band w6 1500",
+      "nombre": "Roteador Wi-Fi 6 Dual band W6-1500 Intelbras",
+      "precio_ref": 199.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-27T01:53:52+00:00"
     }
   ]
 }
