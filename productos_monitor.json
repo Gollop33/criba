@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T20:52:47+00:00",
+  "actualizado": "2026-12-28T21:01:07+00:00",
   "total": 23,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,7 +9,7 @@
       "precio_ref": 19.64,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
       "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
@@ -17,7 +17,7 @@
       "precio_ref": 44.43,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
       "busqueda": "finish powerball detergente para lava loucas em tabletes",
@@ -25,7 +25,7 @@
       "precio_ref": 39.52,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
       "busqueda": "finish advanced detergente para lava loucas em po",
@@ -33,7 +33,7 @@
       "precio_ref": 40.96,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
       "busqueda": "cif limpador especialista derrete gordura 500 ml",
@@ -41,7 +41,7 @@
       "precio_ref": 16.02,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
       "busqueda": "ype detergente em po para maquina 1kg formula",
@@ -49,39 +49,7 @@
       "precio_ref": 43.42,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
-      "nombre": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
-      "precio_ref": 115.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "ventilador britania 2 em 1 bvt400 maxx force",
-      "nombre": "Ventilador Britânia 2 em 1 BVT400 Maxx Force 150W 127V | 40 Centímetros",
-      "precio_ref": 139.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "mondial ventilador de mesa 127v 30cm 6 pas",
-      "nombre": "MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W",
-      "precio_ref": 99.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "mondial ventilador de mesa 40cm super power preto",
-      "nombre": "MONDIAL Ventilador de Mesa 40cm Super Power, Preto/Prata, 140W, 220V - VSP-40-B",
-      "precio_ref": 129.0,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
       "busqueda": "mondial ventilador de mesa 30cm super power ii",
@@ -89,7 +57,23 @@
       "precio_ref": 114.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "mondial ventilador de mesa 127v 30cm 6 pas",
+      "nombre": "MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W",
+      "precio_ref": 99.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
+      "nombre": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
+      "precio_ref": 115.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
       "busqueda": "finish power powder advanced detergente para lava loucas",
@@ -97,87 +81,15 @@
       "precio_ref": 126.49,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
-      "busqueda": "ar condicionado portatil hisense com wi fi 12",
-      "nombre": "Ar Condicionado Portátil Hisense com Wi-Fi 12.000 BTUs Frio Evaporação Automática AP-12CWBRNPS01 – 127V",
-      "precio_ref": 3156.84,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "wap ventilador de mesa e parede 50cm flow",
-      "nombre": "WAP Ventilador de Mesa e Parede 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
-      "precio_ref": 198.84,
+      "busqueda": "mondial ventilador de mesa 40cm super power preto",
+      "nombre": "MONDIAL Ventilador de Mesa 40cm Super Power, Preto/Prata, 140W, 220V - VSP-40-B",
+      "precio_ref": 129.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "ar condicionado portatil 12000 btus conectado frio midea",
-      "nombre": "Ar Condicionado Portátil 12000 BTUs Conectado Frio Midea",
-      "precio_ref": 2622.03,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "mondial climatizador flash air branco preto 80w 110v",
-      "nombre": "MONDIAL Climatizador Flash Air, Branco/Preto, 80W, 110V - CL-03",
-      "precio_ref": 429.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "wap ventilador de coluna 50cm flow turbo com",
-      "nombre": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
-      "precio_ref": 273.58,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "ventilador de coluna mallory air timer ts com",
-      "nombre": "Ventilador de Coluna Mallory Air Timer TS+ Com Controle Remoto 126W, Silencioso, Com Hélice de 6 pás, Auto desligamento progr",
-      "precio_ref": 699.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "ventilador de coluna britania 6 pas de 40cm",
-      "nombre": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V",
-      "precio_ref": 209.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "climatizador de ar midea digital 127v 60hz",
-      "nombre": "Climatizador de Ar Midea, Digital, 127V, 60Hz",
-      "precio_ref": 529.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "ventilador de coluna mallory eolo 126w silencioso helice",
-      "nombre": "Ventilador de Coluna Mallory Éolo 126W, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo Ruíd",
-      "precio_ref": 219.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
-    },
-    {
-      "busqueda": "ar condicionado split lg ai smart inverter voice",
-      "nombre": "Ar Condicionado Split LG AI Smart Inverter Voice 9000 BTUs Frio 220V S3-Q09JA31E",
-      "precio_ref": 2219.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     },
     {
       "busqueda": "wap climatizador de ar torre control digital 3",
@@ -185,7 +97,95 @@
       "precio_ref": 549.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T20:52:47+00:00"
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "ventilador de coluna britania 6 pas de 40cm",
+      "nombre": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V",
+      "precio_ref": 209.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "ventilador de coluna mallory eolo 126w silencioso helice",
+      "nombre": "Ventilador de Coluna Mallory Éolo 126W, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo Ruíd",
+      "precio_ref": 219.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "ar condicionado split lg ai smart inverter voice",
+      "nombre": "Ar Condicionado Split LG AI Smart Inverter Voice 9000 BTUs Frio 220V S3-Q09JA31E",
+      "precio_ref": 2219.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "ar condicionado portatil 12000 btus conectado frio midea",
+      "nombre": "Ar Condicionado Portátil 12000 BTUs Conectado Frio Midea",
+      "precio_ref": 2622.03,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "ar condicionado portatil hisense com wi fi 12",
+      "nombre": "Ar Condicionado Portátil Hisense com Wi-Fi 12.000 BTUs Frio Evaporação Automática AP-12CWBRNPS01 – 127V",
+      "precio_ref": 3156.84,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "ventilador britania 2 em 1 bvt400 maxx force",
+      "nombre": "Ventilador Britânia 2 em 1 BVT400 Maxx Force 150W 127V | 40 Centímetros",
+      "precio_ref": 139.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "wap ventilador de coluna 50cm flow turbo com",
+      "nombre": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
+      "precio_ref": 273.58,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "ventilador de coluna mallory air timer ts com",
+      "nombre": "Ventilador de Coluna Mallory Air Timer TS+ Com Controle Remoto 126W, Silencioso, Com Hélice de 6 pás, Auto desligamento progr",
+      "precio_ref": 699.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "climatizador de ar midea digital 127v 60hz",
+      "nombre": "Climatizador de Ar Midea, Digital, 127V, 60Hz",
+      "precio_ref": 529.99,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "mondial climatizador flash air branco preto 80w 110v",
+      "nombre": "MONDIAL Climatizador Flash Air, Branco/Preto, 80W, 110V - CL-03",
+      "precio_ref": 429.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
+    },
+    {
+      "busqueda": "wap ventilador de mesa e parede 50cm flow",
+      "nombre": "WAP Ventilador de Mesa e Parede 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
+      "precio_ref": 198.84,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-28T21:01:07+00:00"
     }
   ]
 }
