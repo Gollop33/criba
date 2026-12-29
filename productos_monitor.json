@@ -1,191 +1,487 @@
 {
-  "actualizado": "2026-12-28T21:19:14+00:00",
-  "total": 23,
+  "actualizado": "2026-12-29T03:25:48+00:00",
+  "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "pato desodorizador sanitario gel adesivo 2 refis marine",
-      "nombre": "Pato Desodorizador Sanitário Gel Adesivo 2 Refis Marine, 12 Discos",
-      "precio_ref": 19.64,
+      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
+      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+      "precio_ref": 31.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "lysoform original desinfetante liquido limpeza casa 5l",
-      "nombre": "Lysoform Original, Desinfetante Líquido, Limpeza Casa, 5L",
-      "precio_ref": 44.43,
+      "busqueda": "protetor diario carefree com fragrancia 80 unidades protecao",
+      "nombre": "Protetor Diário Carefree, Com Fragrância, 80 Unidades | Proteção íntima, versão perfume carefree",
+      "precio_ref": 14.99,
+      "categoria": "Perfumes & Fragrâncias",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
+      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
+      "precio_ref": 41.4,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "kit 4 unidades forma com tampa gelo ice",
+      "nombre": "Kit 4 Unidades Forma Com Tampa Gelo Ice Flexivel Forminha Fundo Silicone 14 Cubos Alimentos Frutas Papinha",
+      "precio_ref": 16.95,
+      "categoria": "Bebê",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "amaciante downy flor de baunilha 1 5l",
+      "nombre": "Amaciante Downy Flor de Baunilha 1.5L",
+      "precio_ref": 28.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "finish powerball detergente para lava loucas em tabletes",
-      "nombre": "Finish Powerball Detergente para Lava Louças em Tabletes 30 unidades",
-      "precio_ref": 39.52,
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 13.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "chaleira eletrica 1 8 litros inox desligamento automatico",
+      "nombre": "Chaleira Elétrica 1.8 Litros Inox Desligamento Automatico Cor Aço 220V Aquecimento Rápido Segura Café Chá Fácil Abertura Prem",
+      "precio_ref": 39.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "brilhante limpeza total sabao em po 2 2kg",
+      "nombre": "Brilhante Limpeza Total - Sabão Em Pó 2 2Kg",
+      "precio_ref": 18.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "finish advanced detergente para lava loucas em po",
-      "nombre": "Finish Advanced Detergente para Lava Louças em Pó, Sabão Limpeza Profunda, 1kg",
-      "precio_ref": 40.96,
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina, Sensação",
+      "precio_ref": 23.92,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "omo lava roupas liquido ultra power frasco 1",
+      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
+      "precio_ref": 39.49,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "cif limpador especialista derrete gordura 500 ml",
-      "nombre": "Cif Limpador Especialista Derrete Gordura 500 Ml",
-      "precio_ref": 16.02,
+      "busqueda": "filtro refil original de agua para purificador electrolux",
+      "nombre": "Filtro/Refil Original de Água para Purificador Electrolux PE11B/PE11X/PC41B/PC41X/PH41B/PH41X",
+      "precio_ref": 49.9,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
+      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
+      "precio_ref": 68.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "personal vip papel higienico folha dupla branco 24",
+      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
+      "precio_ref": 43.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "ype detergente em po para maquina 1kg formula",
-      "nombre": "Ypê Detergente em Pó para Máquina 1Kg | Fórmula 3 em 1 com ação desengordurante, secante e sontrole de odor",
-      "precio_ref": 43.42,
+      "busqueda": "papel higienico neve folha tripla leve 24 pague",
+      "nombre": "Papel Higiênico Neve Folha Tripla Leve 24 Pague 21 20 Metros",
+      "precio_ref": 49.66,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "mondial ventilador de mesa 30cm super power ii",
-      "nombre": "MONDIAL, Ventilador de Mesa 30cm Super Power II,127V - NVSP-30-B2",
-      "precio_ref": 114.0,
+      "busqueda": "copo termico 1 18l em aco inoxidavel com",
+      "nombre": "Copo Térmico 1,18L em Aço Inoxidável com Canudo, Tampa e Alça, Rosa Claro | Tampa antivazamento e isolamento a vácuo de pared",
+      "precio_ref": 44.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "mondial ventilador de mesa 127v 30cm 6 pas",
-      "nombre": "MONDIAL Ventilador de Mesa 127V, 30cm, 6 pás, Super Power - VSP-30-W",
-      "precio_ref": 99.9,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
-    },
-    {
-      "busqueda": "hepta world ventilador de coluna resfriamento silencioso design",
-      "nombre": "HEPTA WORLD Ventilador de Coluna, Resfriamento, Silencioso, Design Slim para Casa Escritório (PRETO, 110V, 1011)",
-      "precio_ref": 115.99,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
-    },
-    {
-      "busqueda": "finish power powder advanced detergente para lava loucas",
-      "nombre": "Finish Power Powder Advanced Detergente para Lava Louças em Pó 2,5kg",
-      "precio_ref": 126.49,
+      "busqueda": "papel higienico neve toque das ondas folha tripla",
+      "nombre": "Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M",
+      "precio_ref": 53.9,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "wap climatizador de ar torre control digital 3",
-      "nombre": "WAP Climatizador de Ar Torre CONTROL DIGITAL 3 em 1 - Climatiza, Umidifica e Ventila, Painel Touch, Controle Remoto e Blocos",
-      "precio_ref": 549.99,
+      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
+      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
+      "precio_ref": 45.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "filtro refil original de agua acqua pure para",
+      "nombre": "Filtro/Refil Original de Água Acqua Pure para Purificador Electrolux PE12A/PE12B/PE12G/PE12V/PE12P",
+      "precio_ref": 56.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "ventilador de coluna britania 6 pas de 40cm",
-      "nombre": "Ventilador de Coluna Britânia 6 Pás de 40cm 160W BVC41A 127V",
-      "precio_ref": 209.9,
+      "busqueda": "garrafa termica 800ml aco inox 304 com 2",
+      "nombre": "Garrafa Térmica 800ml Aço Inox 304 com 2 Formas de Beber para Viagem e Esporte (Azul)",
+      "precio_ref": 44.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "ventilador de coluna mallory eolo 126w silencioso helice",
-      "nombre": "Ventilador de Coluna Mallory Éolo 126W, Silencioso, Hélice de 6 pás, Grade Especial em Sistema TS, Máxima Vazão e Mínimo Ruíd",
-      "precio_ref": 219.9,
+      "busqueda": "personal papel higienico vip folha tripla com 12",
+      "nombre": "Personal Papel Higiênico Vip Folha Tripla Com 12 Rolos De 20M",
+      "precio_ref": 19.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "boni natural creme dental com oleos naturais de",
+      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g, 3 unidad",
+      "precio_ref": 37.0,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "creatina pura dark lab monohidratada 100 de pureza",
+      "nombre": "Creatina Pura Dark Lab, Monohidratada 100% de Pureza, Sem Glúten, Sem Sabor (500g)",
+      "precio_ref": 49.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "chaleira eletrica 2 litros 220v 1500w em aco",
+      "nombre": "Chaleira Elétrica 2 Litros 220V 1500W em Aço Inox, Base Giratória 360°, Desligamento Automático, Proteção Contra Superaquecim",
+      "precio_ref": 33.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "mondial ventilador de mesa 40cm super power preto",
-      "nombre": "MONDIAL Ventilador de Mesa 40cm Super Power, Preto/Prata, 140W, 220V - VSP-40-B",
-      "precio_ref": 129.0,
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 34.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "lava roupas em po omo puro cuidado 2kg",
+      "nombre": "Lava-Roupas em Pó Omo Puro Cuidado, 2kg | Caixa",
+      "precio_ref": 24.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "faqueiro tramontina buzios em aco inox com detalhe",
+      "nombre": "Faqueiro Tramontina Búzios em Aço Inox com Detalhe 24 Peças | com Detalhe, 24 Peças",
+      "precio_ref": 69.9,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "ar condicionado portatil 12000 btus conectado frio midea",
-      "nombre": "Ar Condicionado Portátil 12000 BTUs Conectado Frio Midea",
-      "precio_ref": 2622.03,
-      "categoria": "Ofertas Gerais",
+      "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
+      "nombre": "NIVEA Sabonete Líquido Íntimo Suave 250ml, Limpeza Delicada, Mantém pH Natural, Extrato de Camomila, Cuidado Calmante, Uso Di",
+      "precio_ref": 17.49,
+      "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "ar condicionado portatil hisense com wi fi 12",
-      "nombre": "Ar Condicionado Portátil Hisense com Wi-Fi 12.000 BTUs Frio Evaporação Automática AP-12CWBRNPS01 – 127V",
-      "precio_ref": 3156.84,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
-    },
-    {
-      "busqueda": "ventilador britania 2 em 1 bvt400 maxx force",
-      "nombre": "Ventilador Britânia 2 em 1 BVT400 Maxx Force 150W 127V | 40 Centímetros",
-      "precio_ref": 139.99,
+      "busqueda": "balanca de cozinha digital premium em inox resistente",
+      "nombre": "Balança de Cozinha Digital Premium em Inox Resistente à Água Portátil Base Antiderrapante Visor de Alta Definição Pesagem Pre",
+      "precio_ref": 23.64,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "wap ventilador de coluna 50cm flow turbo com",
-      "nombre": "WAP Ventilador de Coluna 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 220V",
-      "precio_ref": 273.58,
+      "busqueda": "growth supplements creatina monohidratada 250g growth supplements sem",
+      "nombre": "Growth Supplements - Creatina Monohidratada 250g - Growth Supplements - Sem sabor em pó",
+      "precio_ref": 60.99,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "downy amaciante concentrado liquido brisa intenso 3l rende",
+      "nombre": "Downy Amaciante Concentrado Líquido Brisa Intenso 3L – Rende 12L | Fabric Softener com Perfume Intenso de Rosas e Frutas Verm",
+      "precio_ref": 53.85,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "sabao liquido omo lavagem perfeita refil 900ml",
+      "nombre": "Sabão Líquido OMO Lavagem Perfeita, Refil, 900ml",
+      "precio_ref": 12.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
+      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
+      "precio_ref": 97.99,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "oster sanduicheira eletrica inox 1000w osan500 127v",
+      "nombre": "Oster Sanduicheira Elétrica Inox, 1000W, OSAN500, 127V",
+      "precio_ref": 120.3,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "ventilador de coluna mallory air timer ts com",
-      "nombre": "Ventilador de Coluna Mallory Air Timer TS+ Com Controle Remoto 126W, Silencioso, Com Hélice de 6 pás, Auto desligamento progr",
-      "precio_ref": 699.99,
+      "busqueda": "mondial liquidificador turbo power preto 550w 220v l",
+      "nombre": "MONDIAL Liquidificador Turbo Power, Preto, 550W, 220V - L-99 FB",
+      "precio_ref": 99.0,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "ar condicionado split lg ai smart inverter voice",
-      "nombre": "Ar Condicionado Split LG AI Smart Inverter Voice 9000 BTUs Frio 220V S3-Q09JA31E",
-      "precio_ref": 2219.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
-    },
-    {
-      "busqueda": "climatizador de ar midea digital 127v 60hz",
-      "nombre": "Climatizador de Ar Midea, Digital, 127V, 60Hz",
-      "precio_ref": 529.99,
+      "busqueda": "kit 10 potes de vidro hermeticos 640ml com",
+      "nombre": "Kit 10 Potes de Vidro Herméticos 640ml com Tampa e 4 Travas | Marmitas Reutilizáveis | Vedação Total | Refratário para Forno,",
+      "precio_ref": 89.99,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "mondial climatizador flash air branco preto 80w 110v",
-      "nombre": "MONDIAL Climatizador Flash Air, Branco/Preto, 80W, 110V - CL-03",
-      "precio_ref": 429.9,
+      "busqueda": "sanduicheira eletrica cadence click 127v",
+      "nombre": "Sanduicheira Elétrica Cadence Click - 127V",
+      "precio_ref": 78.94,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     },
     {
-      "busqueda": "wap ventilador de mesa e parede 50cm flow",
-      "nombre": "WAP Ventilador de Mesa e Parede 50cm FLOW TURBO, com Tecnologia Silenciosa e Econômica, 8 Pás e 3 Velocidades, 180W 127V",
-      "precio_ref": 198.84,
+      "busqueda": "kit 10 potes de vidro borossilicato 640ml hermeticos",
+      "nombre": "Kit 10 Potes de Vidro Borossilicato 640ml Herméticos com 4 Travas Ideal para Marmitas e Conservação de Alimentos, Vedação Tot",
+      "precio_ref": 87.89,
       "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-28T21:19:14+00:00"
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "omo sabao liquido lavagem perfeita 5l tampa pode",
+      "nombre": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
+      "precio_ref": 76.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "notebook acer aspire 16 core ultra 5 16gb",
+      "nombre": "Notebook Acer Aspire 16 Core Ultra 5 16GB 1TB SSD Win 11 A16-71M-51UQ | Tela de 16\" WUXGA IPS, processador Intel Core Ultra 5",
+      "precio_ref": 5670.78,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "notebook samsung galaxy book4 intel core 3 100u",
+      "nombre": "Notebook Samsung Galaxy Book4 Intel Core 3-100U, Windows 11 Home, 8GB, 256GB SSD, UHD Graphics, 15.6'' Full HD LED, 1.55kg*",
+      "precio_ref": 3899.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "vitafor omegafor plus 240 capsulas pureza e qualidade",
+      "nombre": "Vitafor - Omegafor Plus - 240 Cápsulas | Pureza e qualidade premium | Fonte de ácidos graxos essenciais | Saúde cardiovascula",
+      "precio_ref": 233.59,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "monitor lg fhd home office 22u403a b 22",
+      "nombre": "Monitor LG FHD Home & Office 22U403A-B 22”, 1ms (MBR), 120Hz (O/C), Modo leitura, Flicker Safe, HDMI, Switch, Black Stabilize",
+      "precio_ref": 449.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "notebook yoga slim 7i intel core ultra 5",
+      "nombre": "Notebook Yoga Slim 7i Intel Core Ultra 5, 16GB, 512GB SSD Intel Arc Graphics, 14\" OLED, W11, 1.39kg, 83GM0003BR",
+      "precio_ref": 6614.38,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "notebook lenovo ideapad slim 3 ryzen 7 8840hs",
+      "nombre": "Notebook Lenovo IdeaPad Slim 3 Ryzen 7 8840HS 8GB 256GB SSD 15,3\" Linux 83TYS01300",
+      "precio_ref": 3599.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy s26 5g 256gb 12gb ram",
+      "nombre": "Celular Samsung Galaxy S26 5G, 256GB, 12GB RAM, Câmera Tripla de 50+12+10, Tela Grande de 6.3\" - Preto",
+      "precio_ref": 4432.28,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "stanley copo quencher rose quartz 1 18l",
+      "nombre": "Stanley Copo Quencher Rose Quartz 1.18L",
+      "precio_ref": 198.16,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "apple iphone 17 de 256 gb branco",
+      "nombre": "Apple iPhone 17 de 256 GB — Branco",
+      "precio_ref": 6226.72,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola edge 70 fusion 5g 256gb 8gb",
+      "nombre": "Smartphone Motorola Edge 70 Fusion 5G - 256GB 8GB RAM + 16GB RAM Boost, camera 50MP Sony Lytia 710, Tela 1.5K extreme Amoled",
+      "precio_ref": 2221.11,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "celular samsung galaxy a37 5g 256gb 8gb 50mp",
+      "nombre": "Celular Samsung Galaxy A37 5G, 256GB, 8GB, 50MP Tela 6.7\" - Lavanda",
+      "precio_ref": 2210.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "monitor aoc 21 22b30hm23 fhd 120hz 1ms preto",
+      "nombre": "Monitor AOC 21\" 22B30HM23 FHD, 120Hz, 1MS, Preto",
+      "precio_ref": 449.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "sorveteira ninja creami 7 opcoes diferentes de sorvete",
+      "nombre": "Sorveteira Ninja Creami, 7 Opções Diferentes de Sorvete, 220V | Máquina de Sorvete, Auto-iQ, 7 Programas: Sorvete, Sorvete Li",
+      "precio_ref": 1799.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "apple iphone 16 128 gb preto",
+      "nombre": "Apple iPhone 16 (128 GB) – Preto",
+      "precio_ref": 5221.11,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola edge 60 pro 5g 256gb 12gb",
+      "nombre": "Smartphone Motorola Edge 60 PRO 5G - 256GB 12GB RAM+12GB Ram Boost Tela Quad-Curve moto AI 50MP Sony Camera ultrarresistencia",
+      "precio_ref": 3554.44,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola moto g86 5g 256gb 8gb ram",
+      "nombre": "Smartphone Motorola Moto g86 5G - 256GB 8GB RAM+16GB Ram Boost Tela 1.5K pOLED, 50MP Sony camera OIS Moto AI, videos em 4K, I",
+      "precio_ref": 2133.53,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "monitor gamer aoc agon g50 24 144hz 0",
+      "nombre": "Monitor Gamer AOC AGON G50 24\" 144Hz 0,5ms IPS HDR10 G-SYNC 24G50F",
+      "precio_ref": 692.55,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "monitor lg 24 ips 144hz 1ms 24u411b b",
+      "nombre": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
+      "precio_ref": 569.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "smartphone motorola razr 60 256gb 12gb ram 12gb",
+      "nombre": "Smartphone Motorola Razr 60-256GB 12GB RAM+12GB Ram Boost Tela dobrável 6,9\" pOLED e externa 3,6” Moto AI camera IP48 - Azul",
+      "precio_ref": 2898.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "philips walita fritadeira airfryer serie 1000 xl 6",
+      "nombre": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V | Até 90% Menos Óleo – tecnologia RapidAir, 12 modos de pr",
+      "precio_ref": 367.28,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "notebook acer nitro v 15 rtx 4050 i7",
+      "nombre": "Notebook Acer Nitro V 15 RTX 4050 i7 16GB 512GB SSD Win 11 ANV15-52-77BG",
+      "precio_ref": 8399.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
+    },
+    {
+      "busqueda": "notebook gamer asus tuf gaming a15 rtx3050 amd",
+      "nombre": "Notebook Gamer ASUS TUF Gaming A15, RTX3050 AMD RYZEN 7, 16 GB, 512 GB SSD, W11 Home, 15.6'' IPS 144Hz, Graphite Black - FA50",
+      "precio_ref": 6505.27,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T03:25:48+00:00"
     }
   ]
 }
