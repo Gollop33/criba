@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T08:45:54+00:00",
+  "actualizado": "2026-12-29T08:53:11+00:00",
   "total": 25,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,55 +9,7 @@
       "precio_ref": 9.6,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
-      "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
-      "precio_ref": 12.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
-      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
-      "precio_ref": 23.9,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
-      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
-      "precio_ref": 22.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
-    },
-    {
-      "busqueda": "protetor contra surtos eletricos dps clamper 127 220v",
-      "nombre": "Protetor Contra Surtos Elétricos (DPS) CLAMPER 127/220V, 20 Amperes, 3 Pinos, para PC, PS5, Xbox, Smartphone, Monitor, Impres",
-      "precio_ref": 60.92,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 57.06,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
-      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
-      "precio_ref": 19.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "suporte para notebook e macbook em aluminio com",
@@ -65,23 +17,7 @@
       "precio_ref": 16.0,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
-    },
-    {
-      "busqueda": "cabo usb c em nylon 1 5 m",
-      "nombre": "Cabo USB-C em nylon 1,5 m EUAC 15NB Branco Intelbras",
-      "precio_ref": 20.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
-    },
-    {
-      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
-      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
-      "precio_ref": 45.57,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "tp link ub500 adaptador bluetooth para pc e",
@@ -89,7 +25,71 @@
       "precio_ref": 54.9,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
+    },
+    {
+      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
+      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
+      "precio_ref": 22.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 57.06,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
+      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
+      "precio_ref": 19.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
+    },
+    {
+      "busqueda": "cabo usb c em nylon 1 5 m",
+      "nombre": "Cabo USB-C em nylon 1,5 m EUAC 15NB Branco Intelbras",
+      "precio_ref": 20.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
+    },
+    {
+      "busqueda": "protetor contra surtos eletricos dps clamper 127 220v",
+      "nombre": "Protetor Contra Surtos Elétricos (DPS) CLAMPER 127/220V, 20 Amperes, 3 Pinos, para PC, PS5, Xbox, Smartphone, Monitor, Impres",
+      "precio_ref": 60.92,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
+      "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
+      "precio_ref": 12.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
+      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
+      "precio_ref": 23.9,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
+    },
+    {
+      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
+      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
+      "precio_ref": 45.57,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "tablet samsung galaxy tab a11 64gb 4gb ram",
@@ -97,7 +97,7 @@
       "precio_ref": 1119.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "galaxy tab s10 lite 128gb tela 10 9",
@@ -105,7 +105,7 @@
       "precio_ref": 2539.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "mouse gamer sem fio logitech g305 lightspeed com",
@@ -113,7 +113,7 @@
       "precio_ref": 185.97,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "mouse sem fio logitech pebble 2 m350s com",
@@ -121,7 +121,7 @@
       "precio_ref": 115.28,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "jbl quantum 100m2 fone de ouvido gamer com",
@@ -129,7 +129,7 @@
       "precio_ref": 159.83,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
@@ -137,7 +137,7 @@
       "precio_ref": 521.55,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "havit fone de ouvido headset gamer fuxi h3",
@@ -145,7 +145,7 @@
       "precio_ref": 199.0,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "headset gamer redragon zeus lite preto p3 h510",
@@ -153,7 +153,7 @@
       "precio_ref": 175.87,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
@@ -161,7 +161,7 @@
       "precio_ref": 1129.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "romantic crown mochila masculina de viagem para notebook",
@@ -169,7 +169,7 @@
       "precio_ref": 99.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "headset gamer sem fio redragon zeus pro preto",
@@ -177,7 +177,7 @@
       "precio_ref": 315.06,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "combo de teclado e mouse sem fio logitech",
@@ -185,7 +185,7 @@
       "precio_ref": 136.9,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "elg suporte articulado para monitor 17 a 35",
@@ -193,7 +193,7 @@
       "precio_ref": 149.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     },
     {
       "busqueda": "tablet samsung galaxy tab s10 fe cinza 128gb",
@@ -201,7 +201,7 @@
       "precio_ref": 3029.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T08:45:54+00:00"
+      "monitorizado_desde": "2026-12-29T08:53:11+00:00"
     }
   ]
 }
