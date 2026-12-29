@@ -1,39 +1,15 @@
 {
-  "actualizado": "2026-12-29T19:01:19+00:00",
+  "actualizado": "2026-12-29T19:06:58+00:00",
   "total": 41,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
     {
-      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
-      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
-      "precio_ref": 7.9,
+      "busqueda": "bendita canfora pote com 30 tabletes multiuso odorizante",
+      "nombre": "Bendita Cânfora Pote Com 30 Tabletes Multiuso Odorizante Natural | Traças, Mofo, Casa",
+      "precio_ref": 36.89,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
-      "nombre": "Limpador Líquido de Pneus e Borrachas Vonixx Delet, 500ml | Remove Pretinho Antigo, Devolve Originalidade da Borracha, Ação R",
-      "precio_ref": 26.7,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
-      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
-      "precio_ref": 26.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "limpador de para brisa luxcar 100ml",
-      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
-      "precio_ref": 7.55,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "carregador de bateria automotivo bivolt inteligente 12v 6a",
@@ -41,79 +17,7 @@
       "precio_ref": 44.91,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "cabo usb c em nylon 1 5 m",
-      "nombre": "Cabo USB-C em nylon 1,5 m EUAC 15NB Branco Intelbras",
-      "precio_ref": 20.9,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
-      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
-      "precio_ref": 45.57,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
-      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
-      "precio_ref": 19.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "bendita canfora pote com 30 tabletes multiuso odorizante",
-      "nombre": "Bendita Cânfora Pote Com 30 Tabletes Multiuso Odorizante Natural | Traças, Mofo, Casa",
-      "precio_ref": 36.89,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "protetor contra surtos eletricos dps clamper 127 220v",
-      "nombre": "Protetor Contra Surtos Elétricos (DPS) CLAMPER 127/220V, 20 Amperes, 3 Pinos, para PC, PS5, Xbox, Smartphone, Monitor, Impres",
-      "precio_ref": 60.92,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
-      "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
-      "precio_ref": 12.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "lampada osram standard 7528 p21 5 original",
-      "nombre": "Lâmpada Osram Standard 7528 P21/5 - Original",
-      "precio_ref": 10.8,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 49.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 57.06,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "protetor para sol universal com superficie refletiva tramontina",
@@ -121,23 +25,7 @@
       "precio_ref": 38.67,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
-      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
-      "precio_ref": 23.9,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "cabo usb para lightning reforcado 1m compativel com",
-      "nombre": "Cabo USB para Lightning Reforçado 1M, Compatível com iPhone 6 7 8 X Xs 11 Se 12 Xr 13 14 Pro Max – Carregamento Turbo e Trans",
-      "precio_ref": 9.6,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "jimo limpa vidros carro vitrine janela espelho espuma",
@@ -145,15 +33,15 @@
       "precio_ref": 24.47,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
-      "busqueda": "suporte para notebook e macbook em aluminio com",
-      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
-      "precio_ref": 16.0,
-      "categoria": "Notebooks & PCs",
+      "busqueda": "vonixx limpador de couro higicouro higienizador de couros",
+      "nombre": "vonixx Limpador de Couro - Higicouro - Higienizador de couros | Higienizador de couros",
+      "precio_ref": 26.9,
+      "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "vonixx sintra fast multilimpador flotador universal bactericida e",
@@ -161,15 +49,47 @@
       "precio_ref": 25.71,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
-      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
-      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
-      "precio_ref": 22.9,
-      "categoria": "Periféricos & Setup Gamer",
+      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
+      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
+      "precio_ref": 45.57,
+      "categoria": "Cozinha & Eletro",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
+      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
+      "precio_ref": 19.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "limpador de para brisa luxcar 100ml",
+      "nombre": "Limpador de Para-Brisa Luxcar, 100ml",
+      "precio_ref": 7.55,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "cabo usb c em nylon 1 5 m",
+      "nombre": "Cabo USB-C em nylon 1,5 m EUAC 15NB Branco Intelbras",
+      "precio_ref": 20.9,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
+      "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
+      "precio_ref": 12.99,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "protetor solar para brisa protecao uv dobravel tipo",
@@ -177,7 +97,79 @@
       "precio_ref": 44.21,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 49.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 57.06,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "lampada osram standard 7528 p21 5 original",
+      "nombre": "Lâmpada Osram Standard 7528 P21/5 - Original",
+      "precio_ref": 10.8,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
+      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
+      "precio_ref": 23.9,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "cabo usb para lightning reforcado 1m compativel com",
+      "nombre": "Cabo USB para Lightning Reforçado 1M, Compatível com iPhone 6 7 8 X Xs 11 Se 12 Xr 13 14 Pro Max – Carregamento Turbo e Trans",
+      "precio_ref": 9.6,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "limpador liquido de pneus e borrachas vonixx delet",
+      "nombre": "Limpador Líquido de Pneus e Borrachas Vonixx Delet, 500ml | Remove Pretinho Antigo, Devolve Originalidade da Borracha, Ação R",
+      "precio_ref": 26.7,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "suporte para notebook e macbook em aluminio com",
+      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
+      "precio_ref": 16.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "aromatizante automotivo em gel luxcar new fresh carro",
+      "nombre": "Aromatizante Automotivo em Gel Luxcar New Fresh, Carro Novo, 60g",
+      "precio_ref": 7.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
+      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
+      "precio_ref": 22.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "romantic crown mochila masculina de viagem para notebook",
@@ -185,15 +177,7 @@
       "precio_ref": 99.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "compressor de ar portatil digital com display lcd",
-      "nombre": "Compressor de Ar Portátil Digital com Display LCD e Lanterna LED – Mini Bomba Elétrica Recarregável para Pneus de Carro, Moto",
-      "precio_ref": 67.9,
-      "categoria": "Ferramentas",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "kit shampoo v floc cera tok final revitalizador",
@@ -201,23 +185,7 @@
       "precio_ref": 96.92,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "combo de teclado e mouse sem fio logitech",
-      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
-      "precio_ref": 129.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
-      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
-      "precio_ref": 68.17,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "wap aspirador de po automotivo car 12v2 portatil",
@@ -225,7 +193,39 @@
       "precio_ref": 78.95,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "combo de teclado e mouse sem fio logitech",
+      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
+      "precio_ref": 129.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
+      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
+      "precio_ref": 68.17,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "protetor contra surtos eletricos dps clamper 127 220v",
+      "nombre": "Protetor Contra Surtos Elétricos (DPS) CLAMPER 127/220V, 20 Amperes, 3 Pinos, para PC, PS5, Xbox, Smartphone, Monitor, Impres",
+      "precio_ref": 60.92,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
+    },
+    {
+      "busqueda": "compressor de ar portatil digital com display lcd",
+      "nombre": "Compressor de Ar Portátil Digital com Display LCD e Lanterna LED – Mini Bomba Elétrica Recarregável para Pneus de Carro, Moto",
+      "precio_ref": 67.9,
+      "categoria": "Ferramentas",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "headset gamer redragon zeus lite preto p3 h510",
@@ -233,7 +233,7 @@
       "precio_ref": 175.87,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "jbl quantum 100m2 fone de ouvido gamer com",
@@ -241,7 +241,7 @@
       "precio_ref": 159.83,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "kit completo para estetica automotiva vonixx v floc",
@@ -249,7 +249,7 @@
       "precio_ref": 139.92,
       "categoria": "Automotivo",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "mouse gamer sem fio logitech g305 lightspeed com",
@@ -257,7 +257,7 @@
       "precio_ref": 185.97,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "galaxy tab s10 lite 128gb tela 10 9",
@@ -265,7 +265,7 @@
       "precio_ref": 2539.0,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "elg suporte articulado para monitor 17 a 35",
@@ -273,7 +273,7 @@
       "precio_ref": 149.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
@@ -281,7 +281,7 @@
       "precio_ref": 1129.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "havit fone de ouvido headset gamer fuxi h3",
@@ -289,7 +289,7 @@
       "precio_ref": 166.41,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "headset gamer sem fio redragon zeus pro preto",
@@ -297,7 +297,7 @@
       "precio_ref": 319.8,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "combo teclado e mouse sem fio dell km3322w",
@@ -305,7 +305,7 @@
       "precio_ref": 157.76,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
@@ -313,7 +313,7 @@
       "precio_ref": 521.55,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "tablet samsung galaxy tab a11 64gb 4gb ram",
@@ -321,7 +321,7 @@
       "precio_ref": 1119.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     },
     {
       "busqueda": "tablet samsung galaxy tab s10 fe cinza 128gb",
@@ -329,7 +329,7 @@
       "precio_ref": 3029.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2026-12-29T19:01:19+00:00"
+      "monitorizado_desde": "2026-12-29T19:06:58+00:00"
     }
   ]
 }
