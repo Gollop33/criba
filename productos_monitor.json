@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T02:54:27+00:00",
+  "actualizado": "2027-01-01T03:02:09+00:00",
   "total": 46,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
@@ -9,151 +9,7 @@
       "precio_ref": 9.6,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "scalibor 19g coleira antiparasitaria contra mosquitos vetores da",
-      "nombre": "Scalibor® 19g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte médio 48cm - MSD Saúde Animal",
-      "precio_ref": 56.65,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
-      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
-      "precio_ref": 22.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
-      "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
-      "precio_ref": 12.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
-      "nombre": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
-      "precio_ref": 14.02,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "suporte para notebook e macbook em aluminio com",
-      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
-      "precio_ref": 16.0,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
-      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
-      "precio_ref": 19.0,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache frango ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 49.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
-      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
-      "precio_ref": 52.89,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "cabo usb micro usb v8 pluscable pc usb1804",
-      "nombre": "Cabo USB Micro USB V8 PlusCable PC-USB1804 1,8m USB 2.0 Carregador e Transferência de Dados 480Mbps Celular Android",
-      "precio_ref": 9.29,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "purina friskies racao umida carne ao molho para",
-      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
-      "precio_ref": 28.49,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
-      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
-      "precio_ref": 39.86,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
-      "nombre": "Kädi Areia Biodegradavel, Grãos Finos 4Kg Milho e Mandioca",
-      "precio_ref": 29.85,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache carne ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 51.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
-      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
-      "precio_ref": 23.9,
-      "categoria": "Smartphones & Celulares",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
-      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
-      "precio_ref": 43.69,
-      "categoria": "Cozinha & Eletro",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "pack racao umida pedigree sache carne ao molho",
-      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
-      "precio_ref": 46.7,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "pack nestle purina friskies racao umida para gatos",
-      "nombre": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Atum Ao Molho - Com 15 Sachês 85g",
-      "precio_ref": 34.8,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
-      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
-      "precio_ref": 49.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
       "busqueda": "purina friskies racao umida frango ao molho para",
@@ -161,63 +17,39 @@
       "precio_ref": 28.49,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
-      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
-      "precio_ref": 49.0,
+      "busqueda": "cabo carregador turbo usb c 1 metro trancado",
+      "nombre": "Cabo Carregador Turbo USB-C 1 Metro Trançado De Nylon Branco Compativel Com Iphone 14,13,12,11,X e XR",
+      "precio_ref": 19.0,
+      "categoria": "Smartphones & Celulares",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "suporte para notebook e macbook em aluminio com",
+      "nombre": "Suporte Para Notebook E MacBook em Alumínio com Altura Ajustável",
+      "precio_ref": 16.0,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
-      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
-      "precio_ref": 37.97,
-      "categoria": "Pet Shop",
+      "busqueda": "cabo carregador turbo 2 metros compativel com iphone",
+      "nombre": "Cabo Carregador Turbo 2 Metros Compatível com iPhone 14 13 12 11 X XR | Carregamento Rápido, Nylon Trançado, Resistente, Bran",
+      "precio_ref": 23.9,
+      "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "mouse sem fio logitech pebble 2 m350s com",
-      "nombre": "Mouse sem fio Logitech Pebble 2 M350s com Clique Silencioso, Design Slim Ambidestro, Conexão Bluetooth e Pilha Inclusa - Graf",
-      "precio_ref": 115.28,
-      "categoria": "Periféricos & Setup Gamer",
+      "busqueda": "cabo usb micro usb v8 pluscable pc usb1804",
+      "nombre": "Cabo USB Micro USB V8 PlusCable PC-USB1804 1,8m USB 2.0 Carregador e Transferência de Dados 480Mbps Celular Android",
+      "precio_ref": 9.29,
+      "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "granplus choice racao para gatos adultos frango e",
-      "nombre": "GranPlus Choice - Ração para Gatos Adultos Frango e Carne, 10.1 kg (Pacote de 1), Roxo",
-      "precio_ref": 115.99,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "wanpy truly creamy petisco cremoso para gatos 40",
-      "nombre": "Wanpy/Truly Creamy Petisco Cremoso para Gatos, 40 Sachês, 560g, Frango",
-      "precio_ref": 70.15,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "romantic crown mochila masculina de viagem para notebook",
-      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
-      "precio_ref": 93.39,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
-      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
-      "precio_ref": 68.17,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
       "busqueda": "tapete higienico descartavel para caes blue premium 30",
@@ -225,23 +57,23 @@
       "precio_ref": 65.9,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
-      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
-      "precio_ref": 59.41,
+      "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
+      "nombre": "Kädi Areia Biodegradavel, Grãos Finos 4Kg Milho e Mandioca",
+      "precio_ref": 29.85,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "chalesco tapete higienico premium para caes 90 x",
-      "nombre": "Chalesco Tapete Higiênico Premium para Cães 90 x 60 cm – Super Absorção, Controle de Odores e Base Antivazamento | 50 Unidade",
-      "precio_ref": 117.53,
-      "categoria": "Pet Shop",
+      "busqueda": "mouse sem fio recarregavel wireless bluetooth optico led",
+      "nombre": "Mouse Sem Fio Recarregável Wireless Bluetooth Optico Led Rgb Colorido Ergonômico Usb 2.4 Ghz Notebook Computador Pc Desktop L",
+      "precio_ref": 12.99,
+      "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
       "busqueda": "nexgard antipulgas e carrapatos para caes de 4",
@@ -249,7 +81,143 @@
       "precio_ref": 57.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "pack racao umida pedigree sache carne ao molho",
+      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
+      "precio_ref": 46.7,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m196 com conexao bluetooth",
+      "nombre": "Mouse sem fio Logitech M196 com Conexão Bluetooth, Design Ambidestro Compacto, Rastreamento Preciso, Compatível com PC e Mac,",
+      "precio_ref": 68.17,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
+      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
+      "precio_ref": 59.41,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "pack nestle purina friskies racao umida para gatos",
+      "nombre": "Pack Nestlé Purina Friskies Ração Úmida Para Gatos Adultos Atum Ao Molho - Com 15 Sachês 85g",
+      "precio_ref": 34.8,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "pack racao umida whiskas sache frango ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "precio_ref": 49.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
+      "nombre": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
+      "precio_ref": 14.02,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "philips fone de ouvido com microfone tae1000bk 00",
+      "nombre": "PHILIPS, Fone de Ouvido com Microfone, TAE1000BK/00, Com fio de 1,2 metros, intra-auricular, Preto",
+      "precio_ref": 22.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "garrafa de tinta original epson ecotank t544 preto",
+      "nombre": "Garrafa De Tinta Original Epson Ecotank T544 Preto - T544122",
+      "precio_ref": 43.69,
+      "categoria": "Cozinha & Eletro",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
+      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
+      "precio_ref": 52.89,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
+      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
+      "precio_ref": 39.86,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "mouse sem fio logitech m170 com design ambidestro",
+      "nombre": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
+      "precio_ref": 49.9,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "purina friskies racao umida carne ao molho para",
+      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
+      "precio_ref": 28.49,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
+      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
+      "precio_ref": 37.97,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "tp link ub500 adaptador bluetooth para pc e",
+      "nombre": "TP-Link UB500 Adaptador Bluetooth para PC e Notebook 5.3 Nano USB 2.0, Conecta até 7 Dispositivos, para Fone, Controle, Mouse",
+      "precio_ref": 49.0,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "scalibor 19g coleira antiparasitaria contra mosquitos vetores da",
+      "nombre": "Scalibor® 19g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte médio 48cm - MSD Saúde Animal",
+      "precio_ref": 56.65,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "pack racao umida whiskas sache carne ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "precio_ref": 51.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "wanpy truly creamy petisco cremoso para gatos 40",
+      "nombre": "Wanpy/Truly Creamy Petisco Cremoso para Gatos, 40 Sachês, 560g, Frango",
+      "precio_ref": 70.15,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
       "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
@@ -257,23 +225,7 @@
       "precio_ref": 73.8,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "jbl quantum 100m2 fone de ouvido gamer com",
-      "nombre": "JBL Quantum 100M2 Fone de Ouvido Gamer com Fio e Microfone Removível Preto | Headset Gamer, Drivers de 40 mm, Microfone Boom",
-      "precio_ref": 161.03,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "premier pet golden special racao seca para gatos",
-      "nombre": "PremieR Pet Golden Special Ração Seca para Gatos Castrados Sabor Frango e Carne 10,1kg",
-      "precio_ref": 140.0,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
       "busqueda": "headset gamer redragon zeus lite preto p3 h510",
@@ -281,31 +233,15 @@
       "precio_ref": 143.08,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "tablet samsung galaxy tab s10 fe cinza 128gb",
-      "nombre": "Tablet Samsung Galaxy Tab S10 FE, Cinza, 128GB, 8GB RAM, Tela Imersiva de 10.9\" 90Hz, Camera Traseira de 13MP, Câmera Frontal",
-      "precio_ref": 3109.17,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "granplus choice racao para gatos adultos frango e",
+      "nombre": "GranPlus Choice - Ração para Gatos Adultos Frango e Carne, 10.1 kg (Pacote de 1), Roxo",
+      "precio_ref": 115.99,
+      "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "combo de teclado e mouse sem fio logitech",
-      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
-      "precio_ref": 136.9,
-      "categoria": "Periféricos & Setup Gamer",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "notebook acer aspire go 15 core i5 16gb",
-      "nombre": "Notebook Acer Aspire Go 15 Core i5 16GB 512GB SSD Win 11 AG15-71P-53R6 | Tela de 15.6\" Full HD, processador Intel Core i5 13ª",
-      "precio_ref": 4599.9,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
       "busqueda": "elg suporte articulado para monitor 17 a 35",
@@ -313,47 +249,47 @@
       "precio_ref": 149.0,
       "categoria": "Monitores & Displays",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
-      "nombre": "Monitor Gamer Samsung 24\" FHD, 120 Hz, HDMI, Preto, S3",
-      "precio_ref": 534.0,
-      "categoria": "Monitores & Displays",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
-    },
-    {
-      "busqueda": "havit fone de ouvido headset gamer fuxi h3",
-      "nombre": "Havit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio, Wireless 2,4GHz, Bluetooth, Cabo USB-C",
-      "precio_ref": 206.76,
+      "busqueda": "combo de teclado e mouse sem fio logitech",
+      "nombre": "Combo de Teclado e Mouse sem Fio Logitech MK250, Bluetooth, ABNT2 | Grafite, Design Compacto, Mouse Ambidestro, Construção Du",
+      "precio_ref": 136.9,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "mouse gamer sem fio logitech g305 lightspeed com",
-      "nombre": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED com 6 Botões Programáveis e Até 12.000 DPI - Preto",
-      "precio_ref": 194.31,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "romantic crown mochila masculina de viagem para notebook",
+      "nombre": "Romantic Crown Mochila Masculina de Viagem para Notebook",
+      "precio_ref": 93.39,
+      "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "monitor lg 24 ips 144hz 1ms 24u411b b",
-      "nombre": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
-      "precio_ref": 528.0,
-      "categoria": "Monitores & Displays",
+      "busqueda": "premier pet golden special racao seca para gatos",
+      "nombre": "PremieR Pet Golden Special Ração Seca para Gatos Castrados Sabor Frango e Carne 10,1kg",
+      "precio_ref": 140.0,
+      "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
-      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
-      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
-      "precio_ref": 1129.0,
-      "categoria": "Hardware & Componentes",
+      "busqueda": "mouse sem fio logitech pebble 2 m350s com",
+      "nombre": "Mouse sem fio Logitech Pebble 2 M350s com Clique Silencioso, Design Slim Ambidestro, Conexão Bluetooth e Pilha Inclusa - Graf",
+      "precio_ref": 115.28,
+      "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "chalesco tapete higienico premium para caes 90 x",
+      "nombre": "Chalesco Tapete Higiênico Premium para Cães 90 x 60 cm – Super Absorção, Controle de Odores e Base Antivazamento | 50 Unidade",
+      "precio_ref": 117.53,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
       "busqueda": "galaxy tab s10 lite 128gb tela 10 9",
@@ -361,7 +297,23 @@
       "precio_ref": 2412.05,
       "categoria": "Smartphones & Celulares",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "monitor lg 24 ips 144hz 1ms 24u411b b",
+      "nombre": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
+      "precio_ref": 528.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "ssd kingston nv3 1tb m 2 2280 nvme",
+      "nombre": "SSD Kingston NV3 1TB M.2 2280 NVMe Gen4, Desempenho e Eficiência para Upgrade de PC – SNV3S/1000G",
+      "precio_ref": 1129.0,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     },
     {
       "busqueda": "combo teclado e mouse sem fio dell km3322w",
@@ -369,7 +321,55 @@
       "precio_ref": 164.69,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T02:54:27+00:00"
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "notebook acer aspire go 15 core i5 16gb",
+      "nombre": "Notebook Acer Aspire Go 15 Core i5 16GB 512GB SSD Win 11 AG15-71P-53R6 | Tela de 15.6\" Full HD, processador Intel Core i5 13ª",
+      "precio_ref": 4599.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "monitor gamer samsung 24 fhd 120 hz hdmi",
+      "nombre": "Monitor Gamer Samsung 24\" FHD, 120 Hz, HDMI, Preto, S3",
+      "precio_ref": 534.0,
+      "categoria": "Monitores & Displays",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "tablet samsung galaxy tab s10 fe cinza 128gb",
+      "nombre": "Tablet Samsung Galaxy Tab S10 FE, Cinza, 128GB, 8GB RAM, Tela Imersiva de 10.9\" 90Hz, Camera Traseira de 13MP, Câmera Frontal",
+      "precio_ref": 3109.17,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "mouse gamer sem fio logitech g305 lightspeed com",
+      "nombre": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED com 6 Botões Programáveis e Até 12.000 DPI - Preto",
+      "precio_ref": 194.31,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "havit fone de ouvido headset gamer fuxi h3",
+      "nombre": "Havit Fone de Ouvido Headset Gamer Fuxi-H3 Black Com Fio e Sem Fio, Wireless 2,4GHz, Bluetooth, Cabo USB-C",
+      "precio_ref": 206.76,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
+    },
+    {
+      "busqueda": "jbl quantum 100m2 fone de ouvido gamer com",
+      "nombre": "JBL Quantum 100M2 Fone de Ouvido Gamer com Fio e Microfone Removível Preto | Headset Gamer, Drivers de 40 mm, Microfone Boom",
+      "precio_ref": 161.03,
+      "categoria": "Periféricos & Setup Gamer",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T03:02:09+00:00"
     }
   ]
 }
