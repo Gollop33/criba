@@ -1,175 +1,15 @@
 {
-  "actualizado": "2027-01-01T23:45:20+00:00",
+  "actualizado": "2027-01-01T23:53:13+00:00",
   "total": 60,
   "nota": "Productos que se están publicando. bot_precios.py los vigila en ML y Shopee para poder comparar precios.",
   "productos": [
-    {
-      "busqueda": "omo lava roupas liquido ultra power frasco 1",
-      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
-      "precio_ref": 24.23,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
-      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
-      "precio_ref": 16.41,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
-      "nombre": "Pasta Térmica PCYES Nitrogen Basic, 1,5g | Condutividade de 5,5W/mK",
-      "precio_ref": 17.64,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
     {
       "busqueda": "personal papel higienico vip folha tripla com 12",
       "nombre": "Personal Papel Higiênico Vip Folha Tripla Com 12 Rolos De 20M",
       "precio_ref": 19.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "pen drive chaveiro metalico usb 2 0 4gb",
-      "nombre": "Pen Drive Chaveiro Metálico USB 2.0 – 4GB, 8GB, 16GB, 32GB ou 64GB Portátil Compatível PC Notebook TV e Carro (4, GB)",
-      "precio_ref": 31.99,
-      "categoria": "Notebooks & PCs",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "colgate total gengiva saudavel creme dental anticarie com",
-      "nombre": "Colgate Total Gengiva Saudável Creme Dental Anticárie com Flúor, 3 x 90 g | Prevenção Ativa de Problemas na Gengiva, Proteção",
-      "precio_ref": 21.83,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "purina friskies racao umida frango ao molho para",
-      "nombre": "Purina Friskies Ração Úmida Frango ao Molho Para Gatos Adultos - Leve 15 Pague 12",
-      "precio_ref": 28.49,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
-      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
-      "precio_ref": 37.95,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "cooler fan c3tech storm f7 100bk 120mm silencioso",
-      "nombre": "Cooler Fan C3Tech Storm F7-100BK 120mm Silencioso para PC Gamer | Fluxo de ar 43,2 CFM, 25,4 dBA, rolamento FDB, 1200 RPM, co",
-      "precio_ref": 21.98,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
-      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina, Sensação",
-      "precio_ref": 23.92,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "amaciante downy flor de baunilha 1 5l",
-      "nombre": "Amaciante Downy Flor de Baunilha 1.5L",
-      "precio_ref": 26.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "boni natural creme dental com oleos naturais de",
-      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
-      "precio_ref": 12.99,
-      "categoria": "Beleza & Higiene",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "lava roupas liquido omo ciclo rapido acao antiodor",
-      "nombre": "Lava-Roupas Líquido Omo Ciclo Rápido Ação Antiodor Frasco 1,4l",
-      "precio_ref": 25.9,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
-      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
-      "precio_ref": 39.86,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "purina friskies racao umida carne ao molho para",
-      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
-      "precio_ref": 28.49,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
-      "nombre": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
-      "precio_ref": 14.13,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
-      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
-      "precio_ref": 24.23,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "c3tech suporte para gabinete sc 20bk preto com",
-      "nombre": "C3Tech Suporte Para Gabinete SC-20BK, Preto, com rodas, Tamanho ajustavel",
-      "precio_ref": 30.0,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
-      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
-      "precio_ref": 34.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
-      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
-      "precio_ref": 38.25,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "arctic mx 4 4 g pasta termica de",
-      "nombre": "ARCTIC MX-4 (4 g) - Pasta térmica de desempenho premium para todos os processadores (CPU, GPU - PC), condutividade térmica mu",
-      "precio_ref": 38.81,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "colgate tripla acao menta original creme dental 6",
@@ -177,7 +17,23 @@
       "precio_ref": 24.6,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "boni natural creme dental com oleos naturais de",
+      "nombre": "BONI NATURAL - Creme Dental com óleos naturais de Menta e Melaleuca Vegano e Natural, Sem Flúor, Sem Triclosan, 90g",
+      "precio_ref": 12.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "c3tech suporte para gabinete sc 20bk preto com",
+      "nombre": "C3Tech Suporte Para Gabinete SC-20BK, Preto, com rodas, Tamanho ajustavel",
+      "precio_ref": 30.0,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "kadi areia biodegradavel graos finos 4kg milho e",
@@ -185,7 +41,7 @@
       "precio_ref": 29.85,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "nivea sabonete liquido intimo suave 250ml limpeza delicada",
@@ -193,15 +49,63 @@
       "precio_ref": 17.49,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "fio dental reach 50m menta 1 unidade branco",
-      "nombre": "Fio Dental Reach, 50m, Menta, 1 Unidade | Branco, Para Higiene Bucal",
-      "precio_ref": 10.99,
+      "busqueda": "cooler fan c3tech storm f7 100bk 120mm silencioso",
+      "nombre": "Cooler Fan C3Tech Storm F7-100BK 120mm Silencioso para PC Gamer | Fluxo de ar 43,2 CFM, 25,4 dBA, rolamento FDB, 1200 RPM, co",
+      "precio_ref": 21.98,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "fio dental reach essencial 100m menta 1 unidade",
+      "nombre": "Fio Dental Reach Essencial, 100m, Menta, 1 Unidade | Limpeza entre dentes mentolada",
+      "precio_ref": 16.41,
       "categoria": "Beleza & Higiene",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "integralmedica creatina em po hardcore 100 pura e",
+      "nombre": "Integralmedica Creatina em Pó Hardcore 100% Pura e Monohidratada 300g | Auxilia no ganho de força",
+      "precio_ref": 34.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "colgate total gengiva saudavel creme dental anticarie com",
+      "nombre": "Colgate Total Gengiva Saudável Creme Dental Anticárie com Flúor, 3 x 90 g | Prevenção Ativa de Problemas na Gengiva, Proteção",
+      "precio_ref": 21.83,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "colgate sensitive pro alivio imediato creme dental 3",
+      "nombre": "Colgate Sensitive Pro Alívio Imediato Creme Dental, 3 x 90 g | Ação Contra Sensibilidade com Tecnologia de Arginina, Sensação",
+      "precio_ref": 23.92,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "dreamies petisco carne tentadora gatos adultos 150g",
+      "nombre": "Dreamies Petisco Carne Tentadora Gatos Adultos 150G",
+      "precio_ref": 14.13,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "lava roupas liquido omo ciclo rapido acao antiodor",
+      "nombre": "Lava-Roupas Líquido Omo Ciclo Rápido Ação Antiodor Frasco 1,4l",
+      "precio_ref": 25.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "pack nestle purina friskies racao umida para gatos",
@@ -209,191 +113,71 @@
       "precio_ref": 34.8,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "pen drive 128 gb usb mini metalico compacto",
-      "nombre": "Pen Drive 128 GB, USB, Mini, Metálico Compacto com Chaveiro, Memória Flash Portátil para Notebook, Computador, Arquivos, Foto",
-      "precio_ref": 78.9,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "pack racao umida whiskas sache carne ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 51.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
-      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
-      "precio_ref": 52.89,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "personal vip papel higienico folha dupla branco 24",
-      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
-      "precio_ref": 43.99,
+      "busqueda": "omo lava roupas liquido ultra power frasco 1",
+      "nombre": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
+      "precio_ref": 24.23,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "omo sabao liquido lavagem perfeita 5l tampa pode",
-      "nombre": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
-      "precio_ref": 53.53,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
-      "nombre": "NexGard Spectra Antipulgas e Vermífugo para Cães de 7,6 a 15 kg - 1 Tablete Mastigável",
-      "precio_ref": 73.6,
-      "categoria": "Ofertas Gerais",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "wanpy truly creamy petisco cremoso para gatos 40",
-      "nombre": "Wanpy/Truly Creamy Petisco Cremoso para Gatos, 40 Sachês, 560g, Frango + Frango e Caranguejo",
-      "precio_ref": 69.48,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "chalesco tapete higienico premium para caes 90 x",
-      "nombre": "Chalesco Tapete Higiênico Premium para Cães 90 x 60 cm – Super Absorção, Controle de Odores e Base Antivazamento | 50 Unidade",
-      "precio_ref": 109.9,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "papel higienico neve folha tripla leve 24 pague",
-      "nombre": "Papel Higiênico Neve Folha Tripla Leve 24 Pague 21 20 Metros",
-      "precio_ref": 54.99,
-      "categoria": "Casa & Limpeza",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "granplus choice racao para gatos adultos frango e",
-      "nombre": "GranPlus Choice - Ração para Gatos Adultos Frango e Carne, 10.1 kg (Pacote de 1), Roxo",
-      "precio_ref": 115.99,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
-      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
-      "precio_ref": 75.9,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "racao special dog carne 15kg alimento completo e",
-      "nombre": "Ração Special Dog Carne 15Kg | Alimento Completo e Balanceado, Elaborado por Veterinários",
-      "precio_ref": 89.47,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "scalibor 19g coleira antiparasitaria contra mosquitos vetores da",
-      "nombre": "Scalibor® 19g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte médio 48cm - MSD Saúde Animal",
-      "precio_ref": 56.24,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
-      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
-      "precio_ref": 42.18,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
-      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
-      "precio_ref": 99.25,
-      "categoria": "Suplementos & Saúde",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "pack racao umida pedigree sache carne ao molho",
-      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
-      "precio_ref": 46.7,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "pasta termica snowdog husky 1g 12 8w m",
-      "nombre": "Pasta Térmica Snowdog Husky 1g 12,8w/m.k Alto Desempenho Prata Alta Condutividade para Processador CPU GPU PC Gamer Notebook",
-      "precio_ref": 58.81,
+      "busqueda": "pen drive chaveiro metalico usb 2 0 4gb",
+      "nombre": "Pen Drive Chaveiro Metálico USB 2.0 – 4GB, 8GB, 16GB, 32GB ou 64GB Portátil Compatível PC Notebook TV e Carro (4, GB)",
+      "precio_ref": 31.99,
       "categoria": "Notebooks & PCs",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
-      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
-      "precio_ref": 45.9,
+      "busqueda": "amaciante downy flor de baunilha 1 5l",
+      "nombre": "Amaciante Downy Flor de Baunilha 1.5L",
+      "precio_ref": 26.99,
       "categoria": "Casa & Limpeza",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "omo sabao liquido puro cuidado 5l tampa pode",
-      "nombre": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
-      "precio_ref": 85.97,
-      "categoria": "Casa & Limpeza",
+      "busqueda": "purina friskies racao umida frango ao molho para",
+      "nombre": "Purina Friskies Ração Úmida Frango ao Molho Para Gatos Adultos - Leve 15 Pague 12",
+      "precio_ref": 28.49,
+      "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "nexgard antipulgas e carrapatos para caes de 4",
-      "nombre": "NexGard Antipulgas e Carrapatos para Cães de 4,1 a 10kg, 1 tablete | Antipulgas",
-      "precio_ref": 57.9,
+      "busqueda": "pasta termica pcyes nitrogen basic 1 5g condutividade",
+      "nombre": "Pasta Térmica PCYES Nitrogen Basic, 1,5g | Condutividade de 5,5W/mK",
+      "precio_ref": 17.64,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "pack racao umida whiskas sache frango ao molho",
-      "nombre": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos - Leve 20 Pague 16",
-      "precio_ref": 49.9,
+      "busqueda": "fio dental reach 50m menta 1 unidade branco",
+      "nombre": "Fio Dental Reach, 50m, Menta, 1 Unidade | Branco, Para Higiene Bucal",
+      "precio_ref": 10.99,
+      "categoria": "Beleza & Higiene",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "brilhante limpeza total lava roupas liquido 3l",
+      "nombre": "Brilhante Limpeza Total - Lava Roupas Líquido 3L",
+      "precio_ref": 24.23,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "purina friskies racao umida carne ao molho para",
+      "nombre": "Purina Friskies Ração Úmida Carne ao Molho Para Gatos Adultos - Leve 15 Pague 12",
+      "precio_ref": 28.49,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "kingston flash drive exodia m 128gb usb pen",
-      "nombre": "Kingston Flash Drive Exodia M 128GB USB | Pen drive USB 3.2 Geração 1 com tampa móvel e laço de chaveiro para documentos, mús",
-      "precio_ref": 108.25,
-      "categoria": "Pet Shop",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
-    },
-    {
-      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
-      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
-      "precio_ref": 79.99,
-      "categoria": "Hardware & Componentes",
-      "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "case externo para ssd m 2 nvme usb",
@@ -401,23 +185,71 @@
       "precio_ref": 59.9,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "tapete higienico descartavel para caes blue premium 30",
-      "nombre": "Tapete Higiênico Descartável para Cães Blue Premium, 30 Unidades",
-      "precio_ref": 62.0,
+      "busqueda": "scalibor 19g coleira antiparasitaria contra mosquitos vetores da",
+      "nombre": "Scalibor® 19g - Coleira Antiparasitária contra mosquitos vetores da Leishmaniose - Cães porte médio 48cm - MSD Saúde Animal",
+      "precio_ref": 56.24,
       "categoria": "Pet Shop",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
-      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
-      "precio_ref": 59.49,
+      "busqueda": "whiskas racao carne gatos adultos castrados 2 7",
+      "nombre": "WHISKAS Ração Carne Gatos Adultos Castrados 2,7 kg",
+      "precio_ref": 38.25,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "personal vip papel higienico folha dupla branco 24",
+      "nombre": "Personal VIP - Papel Higiênico Folha Dupla, Branco 24 unidades (Embalagem pode variar)",
+      "precio_ref": 43.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "nexgard antipulgas e carrapatos para caes de 4",
+      "nombre": "NexGard Antipulgas e Carrapatos para Cães de 4,1 a 10kg, 1 tablete | Antipulgas",
+      "precio_ref": 57.9,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "pasta termica snowdog husky 1g 12 8w m",
+      "nombre": "Pasta Térmica Snowdog Husky 1g 12,8w/m.k Alto Desempenho Prata Alta Condutividade para Processador CPU GPU PC Gamer Notebook",
+      "precio_ref": 58.81,
+      "categoria": "Notebooks & PCs",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "wanpy truly creamy petisco cremoso para gatos 40",
+      "nombre": "Wanpy/Truly Creamy Petisco Cremoso para Gatos, 40 Sachês, 560g, Frango + Frango e Caranguejo",
+      "precio_ref": 69.48,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada 1kg 100 pura importada soldiers nutrition",
+      "nombre": "Creatina Monohidratada 1Kg - 100% Pura Importada - Soldiers Nutrition | Creatina",
+      "precio_ref": 75.9,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "max titanium creatina monohidratada pote 300g 100 pura",
+      "nombre": "Max Titanium Creatina Monohidratada Pote 300g | 100% Pura",
+      "precio_ref": 37.95,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "creatina pura dark lab monohidratada 100 de pureza",
@@ -425,7 +257,167 @@
       "precio_ref": 49.9,
       "categoria": "Suplementos & Saúde",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "tapete higienico descartavel para caes blue premium 30",
+      "nombre": "Tapete Higiênico Descartável para Cães Blue Premium, 30 Unidades",
+      "precio_ref": 62.0,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "viva verde areia higienica biodegradavel para gatos graos",
+      "nombre": "Viva Verde Areia Higiênica Biodegradável para Gatos Grãos Finos 4kg",
+      "precio_ref": 59.49,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "racao special dog carne 15kg alimento completo e",
+      "nombre": "Ração Special Dog Carne 15Kg | Alimento Completo e Balanceado, Elaborado por Veterinários",
+      "precio_ref": 89.47,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "downy amaciante concentrado brisa de verao 3l rende",
+      "nombre": "Downy Amaciante Concentrado Brisa de Verão 3L Rende 12L",
+      "precio_ref": 45.9,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "omo sabao liquido puro cuidado 5l tampa pode",
+      "nombre": "Omo Sabão Líquido Puro Cuidado 5L - Tampa pode Variar",
+      "precio_ref": 85.97,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "cooler master hyper 212 spectrum v3 argb cpu",
+      "nombre": "Cooler Master Hyper 212 Spectrum V3 ARGB CPU Air Cooler, ventoinha PWM de 120 mm, 4 tubos de calor, cobre niquelado prateado,",
+      "precio_ref": 79.99,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "bionature areia higienica para gatos biodegradavel wisecat 4kg",
+      "nombre": "Bionature Areia Higiênica para Gatos Biodegradável Wisecat 4kg",
+      "precio_ref": 39.86,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "papel higienico neve folha tripla leve 24 pague",
+      "nombre": "Papel Higiênico Neve Folha Tripla Leve 24 Pague 21 20 Metros",
+      "precio_ref": 54.99,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "pack racao umida pedigree sache carne ao molho",
+      "nombre": "Pack Ração Úmida Pedigree Sachê Carne ao Molho para Cães Adultos de Raças Pequenas - Leve 18 Pague 15",
+      "precio_ref": 46.7,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "kingston flash drive exodia m 128gb usb pen",
+      "nombre": "Kingston Flash Drive Exodia M 128GB USB | Pen drive USB 3.2 Geração 1 com tampa móvel e laço de chaveiro para documentos, mús",
+      "precio_ref": 108.25,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "arctic mx 4 4 g pasta termica de",
+      "nombre": "ARCTIC MX-4 (4 g) - Pasta térmica de desempenho premium para todos os processadores (CPU, GPU - PC), condutividade térmica mu",
+      "precio_ref": 38.81,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "pen drive 128 gb usb mini metalico compacto",
+      "nombre": "Pen Drive 128 GB, USB, Mini, Metálico Compacto com Chaveiro, Memória Flash Portátil para Notebook, Computador, Arquivos, Foto",
+      "precio_ref": 78.9,
+      "categoria": "Hardware & Componentes",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "pack racao umida whiskas sache frango ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Frango ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "precio_ref": 49.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "tapete higienico premium para caes petlike ultrapads aroma",
+      "nombre": "Tapete Higiênico Premium para cães Petlike Ultrapads Aroma Lavanda 80cmx60cm 30 unid.",
+      "precio_ref": 52.89,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "creatina monohidratada sem sabor pote 300g suplementacao treino",
+      "nombre": "Creatina Monohidratada Sem Sabor - Pote 300g - Suplementação Treino Academia, Ganho Muscular Hipertrofia, Força Energia Resis",
+      "precio_ref": 42.18,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "omo sabao liquido lavagem perfeita 5l tampa pode",
+      "nombre": "Omo Sabão Líquido Lavagem Perfeita 5l - Tampa pode Variar",
+      "precio_ref": 53.53,
+      "categoria": "Casa & Limpeza",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "chalesco tapete higienico premium para caes 90 x",
+      "nombre": "Chalesco Tapete Higiênico Premium para Cães 90 x 60 cm – Super Absorção, Controle de Odores e Base Antivazamento | 50 Unidade",
+      "precio_ref": 109.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "omega 3 epa dha 1g 120 caps vitafor",
+      "nombre": "Ômega 3 EPA DHA 1g (120 Caps), VitaFor | Fonte de Ômega 3 TG Certificado IFOS",
+      "precio_ref": 99.25,
+      "categoria": "Suplementos & Saúde",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "pack racao umida whiskas sache carne ao molho",
+      "nombre": "Pack Ração Úmida Whiskas Sachê Carne ao Molho para Gatos Adultos - Leve 20 Pague 16",
+      "precio_ref": 51.9,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "nexgard spectra antipulgas e vermifugo para caes de",
+      "nombre": "NexGard Spectra Antipulgas e Vermífugo para Cães de 7,6 a 15 kg - 1 Tablete Mastigável",
+      "precio_ref": 73.6,
+      "categoria": "Ofertas Gerais",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "apple 2024 ipad air de 11 polegadas wi",
@@ -433,15 +425,15 @@
       "precio_ref": 12999.0,
       "categoria": "Ofertas Gerais",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
-      "busqueda": "vitafor omegafor plus 240 capsulas pureza e qualidade",
-      "nombre": "Vitafor - Omegafor Plus - 240 Cápsulas | Pureza e qualidade premium | Fonte de ácidos graxos essenciais | Saúde cardiovascula",
-      "precio_ref": 229.0,
-      "categoria": "Suplementos & Saúde",
+      "busqueda": "smartphone motorola moto g37 5g 128gb 4gb ram",
+      "nombre": "Smartphone Motorola Moto G37 5G - 128GB 4GB RAM + 8GB RAM Boost, Camera 50MP com editor magico, Bateria de 5200 mAh e tela 6.",
+      "precio_ref": 1099.0,
+      "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "tablet vaio tl10 4gb ram 128gb 4g teclado",
@@ -449,7 +441,7 @@
       "precio_ref": 1379.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "placa de video msi rtx 5060 shadow 2x",
@@ -457,7 +449,7 @@
       "precio_ref": 3869.99,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "tablet positivo vision tab 7 processador octa core",
@@ -465,7 +457,7 @@
       "precio_ref": 479.0,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "notebook acer aspire 16 core ultra 5 16gb",
@@ -473,7 +465,7 @@
       "precio_ref": 5683.22,
       "categoria": "Hardware & Componentes",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     },
     {
       "busqueda": "tablet vaio tl10 8gb 128gb octa core tela",
@@ -481,7 +473,15 @@
       "precio_ref": 1614.05,
       "categoria": "Periféricos & Setup Gamer",
       "tienda_origen": "Amazon",
-      "monitorizado_desde": "2027-01-01T23:45:20+00:00"
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
+    },
+    {
+      "busqueda": "granplus choice racao para gatos adultos frango e",
+      "nombre": "GranPlus Choice - Ração para Gatos Adultos Frango e Carne, 10.1 kg (Pacote de 1), Roxo",
+      "precio_ref": 115.99,
+      "categoria": "Pet Shop",
+      "tienda_origen": "Amazon",
+      "monitorizado_desde": "2027-01-01T23:53:13+00:00"
     }
   ]
 }
